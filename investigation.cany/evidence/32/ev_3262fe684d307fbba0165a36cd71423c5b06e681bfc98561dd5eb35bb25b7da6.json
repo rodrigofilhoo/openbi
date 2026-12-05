@@ -1,0 +1,395 @@
+{
+  "id": "ev_3262fe684d307fbba0165a36cd71423c5b06e681bfc98561dd5eb35bb25b7da6",
+  "subject": {
+    "kind": "pe",
+    "sha256": "f71b381764721eed28bd731240ea22528f922f01efc23f11744b26cad23fd3c7",
+    "name": "msmdsrv.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 30,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "XPress9"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x102e63750",
+        "references": [
+          {
+            "from": "0x10067bffa",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10070e429",
+            "function": "sub_10070e363"
+          }
+        ],
+        "section": ".rdata",
+        "text": "This backup was created using XPress9 compression."
+      },
+      {
+        "address": "0x102e647a0",
+        "references": [
+          {
+            "from": "0x1042680c8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "PXExpress9CompressionTask"
+      },
+      {
+        "address": "0x102e73930",
+        "references": [
+          {
+            "from": "0x10067bc7e",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067bf74",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067bfcb",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067c122",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067c79e",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067c993",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067c9ed",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067ca47",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067cb39",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageSave::CompressUsingXPress9"
+      },
+      {
+        "address": "0x102e739b0",
+        "references": [
+          {
+            "from": "0x10067c9bc",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067ca16",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067ca70",
+            "function": "sub_10067bb50"
+          },
+          {
+            "from": "0x10067cb62",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageSave::CompressUsingXPress9"
+      },
+      {
+        "address": "0x102e73a10",
+        "references": [
+          {
+            "from": "0x10067bc8a",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": ".ABF compression was skipped as non-compressed data size is below the config setting Feature->SkipXPress9CompressionSizeMB=%d in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73b30",
+        "references": [
+          {
+            "from": "0x10067bfa2",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "MultiThreaded Xpress9: enabled=%d, compressionThreshold=%d MBs, force parallel=%d, scoped PBIP=%d, uncomprABFsize=%llu, logicalCores=%td, comprTasks=%u in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73c80",
+        "references": [
+          {
+            "from": "0x10067bfd5",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Xpress9 single-threaded compression started in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73d00",
+        "references": [
+          {
+            "from": "0x10067c0a3",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Xpress9 single-threaded compression finished in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73d80",
+        "references": [
+          {
+            "from": "0x10067c129",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Xpress9 multi-threaded compression started in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73eb0",
+        "references": [
+          {
+            "from": "0x10067c7a5",
+            "function": "sub_10067bb50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Xpress9 multi-threaded compression finished in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e73f28",
+        "references": [
+          {
+            "from": "0x10067cfa3",
+            "function": "sub_10067cb80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageSave::CompressUsingXPress9Impl"
+      },
+      {
+        "address": "0x102e73fa0",
+        "references": [
+          {
+            "from": "0x10067cfcc",
+            "function": "sub_10067cb80"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageSave::CompressUsingXPress9Impl"
+      },
+      {
+        "address": "0x102e74100",
+        "references": [
+          {
+            "from": "0x10068130a",
+            "function": "sub_100681260"
+          },
+          {
+            "from": "0x100681599",
+            "function": "sub_100681260"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageLoad::DecompressSequentiallyCompressedXPress9Stream"
+      },
+      {
+        "address": "0x102e74150",
+        "references": [
+          {
+            "from": "0x100681311",
+            "function": "sub_100681260"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Decompression of sequentially compressed ABF (Xpress9) started. in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e741f0",
+        "references": [
+          {
+            "from": "0x1006815a0",
+            "function": "sub_100681260"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Decompression of sequentially compressed ABF (Xpress9) finished. in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e742a0",
+        "references": [
+          {
+            "from": "0x100680e7a",
+            "function": "sub_100680dd0"
+          },
+          {
+            "from": "0x10068114a",
+            "function": "sub_100680dd0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageLoad::DecompressMultiThreadedCompressedXPress9Stream"
+      },
+      {
+        "address": "0x102e742f0",
+        "references": [
+          {
+            "from": "0x100680e84",
+            "function": "sub_100680dd0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Decompression of multi-threded Xpress9 compressed ABF started. in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102e743f0",
+        "references": [
+          {
+            "from": "0x1006811f6",
+            "function": "sub_100680dd0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "PCASTDDLRootImageLoad::DecompressMultiThreadedCompressedXPress9Stream"
+      },
+      {
+        "address": "0x102e74480",
+        "references": [
+          {
+            "from": "0x100681151",
+            "function": "sub_100680dd0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Decompression of multi-threded Xpress9 compressed ABF finished. in %S [%S @ %d]"
+      },
+      {
+        "address": "0x102eca8b0",
+        "references": [
+          {
+            "from": "0x10426c7a0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "ConfigurationSettings\\Feature\\UseXPress9Compression"
+      },
+      {
+        "address": "0x102eca920",
+        "references": [
+          {
+            "from": "0x10426c7c0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "ConfigurationSettings\\Feature\\SkipXPress9CompressionSizeMB"
+      },
+      {
+        "address": "0x102eca9a0",
+        "references": [
+          {
+            "from": "0x10426c7e0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "ConfigurationSettings\\Feature\\ParallelizeXPress9Compression"
+      },
+      {
+        "address": "0x102ecaa20",
+        "references": [
+          {
+            "from": "0x10426c800",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "ConfigurationSettings\\Feature\\ParallelizeXPress9CompressionThresholdMBs"
+      },
+      {
+        "address": "0x103231640",
+        "references": [],
+        "section": ".rdata",
+        "text": "\\Sql\\Picasso\\Engine\\src\\pf\\XPress9\\pfXPress9Wrapper.cpp"
+      },
+      {
+        "address": "0x103231678",
+        "references": [],
+        "section": ".rdata",
+        "text": "PFXPress9Wrapper::InitForCompression"
+      },
+      {
+        "address": "0x1032316f0",
+        "references": [],
+        "section": ".rdata",
+        "text": "PFXPress9Wrapper::InitForCompression"
+      },
+      {
+        "address": "0x103231740",
+        "references": [],
+        "section": ".rdata",
+        "text": "\\Sql\\Picasso\\Engine\\src\\pf\\XPress9\\pfXPress9Wrapper.cpp"
+      },
+      {
+        "address": "0x1032317b0",
+        "references": [],
+        "section": ".rdata",
+        "text": "PFXPress9Wrapper::Compress"
+      },
+      {
+        "address": "0x103231840",
+        "references": [],
+        "section": ".rdata",
+        "text": "PFXPress9Wrapper::Compress"
+      },
+      {
+        "address": "0x103231878",
+        "references": [],
+        "section": ".rdata",
+        "text": "PFXPress9Wrapper::InitForDecompression"
+      }
+    ],
+    "total": 33
+  },
+  "summary": "33 strings match \"XPress9\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 30,
+    "total": 33,
+    "next_offset": 30
+  },
+  "locations": [],
+  "links": []
+}

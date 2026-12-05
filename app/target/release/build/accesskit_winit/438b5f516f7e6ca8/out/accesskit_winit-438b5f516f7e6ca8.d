@@ -1,0 +1,9 @@
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\accesskit_winit/438b5f516f7e6ca8\out\accesskit_winit-438b5f516f7e6ca8.d: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\accesskit_winit/438b5f516f7e6ca8\out\libaccesskit_winit-438b5f516f7e6ca8.rlib: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\accesskit_winit/438b5f516f7e6ca8\out\libaccesskit_winit-438b5f516f7e6ca8.rmeta: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs:

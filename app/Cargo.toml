@@ -1,0 +1,21 @@
+[package]
+name = "open-bi-ribbon"
+version = "0.1.0"
+edition = "2021"
+description = "Ribbon explorer: every Power BI Desktop ribbon command, its handler chain and engine, with a simulated model and report"
+
+[[bin]]
+name = "open-bi-ribbon"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+flate2 = "1"
+crc32fast = "1"
+
+[profile.release]
+opt-level = 2

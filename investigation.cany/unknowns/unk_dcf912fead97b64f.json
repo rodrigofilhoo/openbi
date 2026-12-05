@@ -1,0 +1,16 @@
+{
+  "id": "unk_dcf912fead97b64f",
+  "revision": 2,
+  "question": "Are measure/column/table name uniqueness checks case-insensitive in makeName/validation?",
+  "severity": "low",
+  "domain": "naming",
+  "status": "resolved",
+  "probes": [
+    "Inspect comparison function used by QN.makeName in desktop.min.js"
+  ],
+  "evidence_for": [
+    "ev_bf04529744a2ece2e41d54d2a707f5171d027c9735a5b6b9ced67cff7f08d923"
+  ],
+  "evidence_against": [],
+  "resolution": "areNamesEquivalentInModel (desktop.min.js:333451) uses localeCompare with sensitivity 'base': case- and accent-insensitive. 'Measures' restriction is an exact === compare."
+}

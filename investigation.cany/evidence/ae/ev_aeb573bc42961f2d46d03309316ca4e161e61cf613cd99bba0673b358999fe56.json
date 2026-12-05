@@ -1,0 +1,153 @@
+{
+  "id": "ev_aeb573bc42961f2d46d03309316ca4e161e61cf613cd99bba0673b358999fe56",
+  "subject": {
+    "kind": "pe",
+    "sha256": "5c9f92b0de4d4b095588c2e4962d772bebb9e44f9b153f3c693f51ddb15d1d4c",
+    "name": "msasxpress.dll"
+  },
+  "operation": "native_functions_decompile",
+  "params": {
+    "addresses": [
+      "0x1004030f0",
+      "0x100402f40",
+      "0x100402ffa",
+      "0x100403064",
+      "0x100401010",
+      "0x100401020"
+    ]
+  },
+  "result": {
+    "failed": 0,
+    "items": [
+      {
+        "entry": "0x1004030f0",
+        "input": "0x1004030f0",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_1004030f0()\n{\n    eax = 1;\n    return eax;\n}\n",
+        "signature": "int32_t sub_1004030f0()",
+        "structured": true
+      },
+      {
+        "entry": "0x100402f40",
+        "input": "0x100402f40",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_100402f40(int64_t rcx, int64_t rdx, int64_t r8, int64_t r9)\n{\n    stack_10 = rbx;\n    stack_18 = rbp;\n    rax = *(uint64_t*)0x100407340;\n    rax ^= rsp;\n    stack_1a0 = rax;\n    rbx = &stack_20;\n    edi = r8d;\n    rbx &= -0x100;\n    rbx += 0x100;\n    r10 = rcx;\n    edi = r9d;\n    r9 = stack_1e8;\n    *(uint64_t*)(rbx + 0x30) = rcx;\n    if (r9d == r8d) {\nlabel_1004030ad:\n        eax = edi;\nlabel_1004030af:\n        rcx = stack_1a0;\n        rcx ^= rsp;\n        sub_1004039a0();\n        r11 = &stack_1b0;\n        rbx = *(uint64_t*)(r11 + 0x18);\n        return rax;\n    } else {\n        if (edi == 0) {\n            goto label_1004030ad;\n        } else {\n            if (r8d < r9d) {\nlabel_1004030a6:\n                eax = 0xffffffff;\n                goto label_1004030af;\n            } else {\n                if (r9d < 0) {\n                    goto label_1004030a6;\n                } else {\n                    if (r8d <= 8) {\n                        goto label_1004030a6;\n                    } else {\n                        if (r9d < 8) {\n                            goto label_1004030a6;\n                        } else {\n                            if (r8d > 0x10000) {\n                                goto label_1004030a6;\n                            } else {\n                                if (edi < 0) {\n                                    goto label_1004030a6;\n                                } else {\n                                    rax = r8d;\n                                    r8 = r9;\n                                    r9 = stack_1e0;\n                                    rax += rdx;\n                                    *(uint64_t*)(rbx) = rax;\n                                    *(uint64_t*)(rbx + 8) = rdx;\n                                    rdx = edi;\n                                }\n                            }\n                        }\n                    }\n                }\n            }\n        }\n    }\n}\n",
+        "signature": "int64_t sub_100402f40(int64_t rcx, int64_t rdx, int64_t r8, int64_t r9)",
+        "structured": false
+      },
+      {
+        "entry": "0x100402ffa",
+        "input": "0x100402ffa",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_100402ffa(int64_t rdx, int64_t r8, int64_t r9)\n{\n    stack_1c0 = rsi;\n    r11 = r8 + r9;\n    *(uint64_t*)(rbx + 0x28) = r11;\n    rax = r11 - 3;\n    *(uint64_t*)(rbx + 0x48) = rax;\n    rcx = r11 - 1;\n    *(uint64_t*)(rbx + 0x40) = rcx;\n    rax = &data_100407200;\n    *(uint64_t*)(rbx + 0x78) = rax;\n    rsi = rdx + rbp;\n    *(uint64_t*)(rbx + 0x18) = rsi;\n    *(uint64_t*)(rbx + 0x50) = rcx;\n    *(uint64_t*)(rbx + 16) = rbp;\n    if (rdx > 0x108 /* unsigned */) {\n        rax = rsi - 0x108;\n        *(uint64_t*)(rbx + 16) = rax;\n    }\n    rsi = stack_1c0;\n    r8 -= r10;\n    r8 += r9;\n    *(uint64_t*)(rbx + 0x38) = r10;\n    if (r8 > 0xe8 /* unsigned */) {\n        rax = r11 - 0xe8;\n        *(uint64_t*)(rbx + 0x38) = rax;\n    }\n    eax = 0;\n    *(uint64_t*)(rbx + 0x30) = r9;\n    *(uint64_t*)(rbx + 0x60) = rax;\n    sub_100403100(rbx);\n    if (*(uint32_t*)(rbx + 0x60) == 0) {\nlabel_1004030a6:\n        eax = 0xffffffff;\n    } else {\n        rcx = *(uint64_t*)(rbx + 0x18);\n        if (*(uint64_t*)(rbx + 0x20) > rcx /* unsigned */) {\n            goto label_1004030a6;\n        } else {\n            rax = *(uint64_t*)(rbx + 0x28);\n            if (*(uint64_t*)(rbx + 0x58) > rax /* unsigned */) {\n                goto label_1004030a6;\n            } else {\n                if (rcx != *(uint64_t*)(rbx)) {\nlabel_1004030ad:\n                    eax = edi;\n                } else {\n                    if (*(uint32_t*)(rbx + 0x64) != 0) {\n                        goto label_1004030ad;\n                    } else {\n                        goto label_1004030a6;\n                    }\n                }\n            }\n        }\n    }\n    rcx = stack_1a0;\n    rcx ^= rsp;\n    sub_1004039a0();\n    r11 = &stack_1b0;\n    rbx = *(uint64_t*)(r11 + 0x18);\n    return rax;\n}\n",
+        "signature": "int64_t sub_100402ffa(int64_t rdx, int64_t r8, int64_t r9)",
+        "structured": false
+      },
+      {
+        "entry": "0x100403064",
+        "input": "0x100403064",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_100403064(int64_t r9)\n{\n    rax = r11 - 0xe8;\n    *(uint64_t*)(rbx + 0x38) = rax;\n    eax = 0;\n    *(uint64_t*)(rbx + 0x30) = r9;\n    *(uint64_t*)(rbx + 0x60) = rax;\n    sub_100403100(rbx);\n    if (*(uint32_t*)(rbx + 0x60) == 0) {\nlabel_1004030a6:\n        eax = 0xffffffff;\n    } else {\n        rcx = *(uint64_t*)(rbx + 0x18);\n        if (*(uint64_t*)(rbx + 0x20) > rcx /* unsigned */) {\n            goto label_1004030a6;\n        } else {\n            rax = *(uint64_t*)(rbx + 0x28);\n            if (*(uint64_t*)(rbx + 0x58) > rax /* unsigned */) {\n                goto label_1004030a6;\n            } else {\n                if (rcx != *(uint64_t*)(rbx)) {\nlabel_1004030ad:\n                    eax = edi;\n                } else {\n                    if (*(uint32_t*)(rbx + 0x64) != 0) {\n                        goto label_1004030ad;\n                    } else {\n                        goto label_1004030a6;\n                    }\n                }\n            }\n        }\n    }\n    rcx = stack_1a0;\n    rcx ^= rsp;\n    sub_1004039a0();\n    r11 = &stack_1b0;\n    rbx = *(uint64_t*)(r11 + 0x18);\n    return rax;\n}\n",
+        "signature": "int64_t sub_100403064(int64_t r9)",
+        "structured": false
+      },
+      {
+        "entry": "0x100401010",
+        "input": "0x100401010",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "void sub_100401010(int64_t rdx)\n{\n    rcx = edx;\n    return malloc(); /* tail call */\n}\n",
+        "signature": "void sub_100401010(int64_t rdx)",
+        "structured": true
+      },
+      {
+        "entry": "0x100401020",
+        "input": "0x100401020",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "void sub_100401020(int64_t rdx)\n{\n    rcx = rdx;\n    return free(); /* tail call */\n}\n",
+        "signature": "void sub_100401020(int64_t rdx)",
+        "structured": true
+      }
+    ],
+    "succeeded": 6
+  },
+  "summary": "Decompiled 6 of 6 functions.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pseudo_code_inferred",
+      "message": "pseudo-C from the clean-room lifter is register-level and approximate"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 6,
+    "total": 6
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1004030f0"
+    },
+    {
+      "kind": "address",
+      "value": "0x100402f40"
+    },
+    {
+      "kind": "address",
+      "value": "0x100402ffa"
+    },
+    {
+      "kind": "address",
+      "value": "0x100403064"
+    },
+    {
+      "kind": "address",
+      "value": "0x100401010"
+    },
+    {
+      "kind": "address",
+      "value": "0x100401020"
+    }
+  ],
+  "links": []
+}

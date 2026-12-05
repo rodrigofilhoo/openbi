@@ -1,0 +1,1974 @@
+{
+  "id": "ev_103d62c81611d9f47eafcec500e13f9d9fabeed84c8542e6f2e20752e0fda1dd",
+  "subject": {
+    "kind": "managed",
+    "sha256": "b54ab4698fda8cb6125c0cf344d020c12fcd37dbbcd7ccfdeb292023f3bf8d5c",
+    "name": "Microsoft.PowerBI.Client.Windows.dll"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "part",
+      "name": "types"
+    },
+    "source": {
+      "evidence_id": "ev_873fe4787a89792814c87d8dae4aea6073933ca25cd9a3ea1b51ddf7e3320177",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 1,
+      "next_offset": null,
+      "status": "all-in-view",
+      "total": 1
+    },
+    "from_evidence": "ev_873fe4787a89792814c87d8dae4aea6073933ca25cd9a3ea1b51ddf7e3320177",
+    "from_tool": "managed_members_list",
+    "shown": {
+      "part": "types",
+      "value": [
+        {
+          "enclosing_type": null,
+          "events": [],
+          "extends": "Microsoft.PowerBI.Client.Windows.HostService",
+          "fields": [
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "applicationCommands",
+              "token": "0x040007d6",
+              "type": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "exceptionHandler",
+              "token": "0x040007d7",
+              "type": "Microsoft.Mashup.DocumentServices.IExceptionHandler",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "windowService",
+              "token": "0x040007d8",
+              "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "owner",
+              "token": "0x040007d9",
+              "type": "Microsoft.PowerBI.Client.Windows.IOwnerForm",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "queryServicesProvider",
+              "token": "0x040007da",
+              "type": "Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "clientServicesProvider",
+              "token": "0x040007db",
+              "type": "Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "telemetryService",
+              "token": "0x040007dc",
+              "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBITelemetryService",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "interopCommands",
+              "token": "0x040007dd",
+              "type": "System.Lazy<System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>>",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "reportManager",
+              "token": "0x040007de",
+              "type": "Microsoft.PowerBI.Client.Windows.Services.IReportManager",
+              "visibility": "private"
+            },
+            {
+              "modifiers": [
+                "readonly"
+              ],
+              "name": "serviceDatasetSelector",
+              "token": "0x040007df",
+              "type": "Microsoft.PowerBI.Client.Windows.IServiceDatasetSelector",
+              "visibility": "private"
+            }
+          ],
+          "full_name": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService",
+          "generic_params": [],
+          "interfaces": [],
+          "kind": "class",
+          "methods": [
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.HostService::.ctor()",
+                    "token": "0x0600102e"
+                  },
+                  {
+                    "offset": 77,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::InitializeInteropCommands()",
+                    "token": "0x06000ef2"
+                  },
+                  {
+                    "offset": 83,
+                    "opcode": "newobj",
+                    "target": "System.Func<System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>>::.ctor(object, nint)",
+                    "token": "0x0a000458"
+                  },
+                  {
+                    "offset": 88,
+                    "opcode": "newobj",
+                    "target": "System.Lazy<System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>>::.ctor(System.Func<!0>)",
+                    "token": "0x0a000459"
+                  }
+                ],
+                "code_size": 99,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 8,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::exceptionHandler",
+                    "token": "0x040007d7"
+                  },
+                  {
+                    "offset": 22,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::windowService",
+                    "token": "0x040007d8"
+                  },
+                  {
+                    "offset": 30,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::owner",
+                    "token": "0x040007d9"
+                  },
+                  {
+                    "offset": 38,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::queryServicesProvider",
+                    "token": "0x040007da"
+                  },
+                  {
+                    "offset": 46,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::clientServicesProvider",
+                    "token": "0x040007db"
+                  },
+                  {
+                    "offset": 54,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::telemetryService",
+                    "token": "0x040007dc"
+                  },
+                  {
+                    "offset": 62,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::reportManager",
+                    "token": "0x040007de"
+                  },
+                  {
+                    "offset": 70,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::serviceDatasetSelector",
+                    "token": "0x040007df"
+                  },
+                  {
+                    "offset": 93,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::interopCommands",
+                    "token": "0x040007dd"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "76a9771640f1f8f9049c2ffbe0fd4df5a972607b2779a685ac73157a644fd3eb",
+                "il_shape_hash": "9f0e5daef72ad5da323cab5d1449f7372fbf8aefc6fb8b6c3aa63dabdc0f380e",
+                "init_locals": true,
+                "instruction_count": 36,
+                "locals": [],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::.ctor(Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands, Microsoft.Mashup.DocumentServices.IExceptionHandler, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.PowerBI.Client.Windows.Services.IPowerBITelemetryService, Microsoft.PowerBI.Client.Windows.Services.IReportManager, Microsoft.PowerBI.Client.Windows.IServiceDatasetSelector, Microsoft.PowerBI.Client.Windows.IOwnerForm, Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider, Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider):void",
+              "modifiers": [],
+              "name": ".ctor",
+              "params": [
+                {
+                  "name": "applicationCommands",
+                  "type": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands"
+                },
+                {
+                  "name": "exceptionHandler",
+                  "type": "Microsoft.Mashup.DocumentServices.IExceptionHandler"
+                },
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                },
+                {
+                  "name": "telemetryService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBITelemetryService"
+                },
+                {
+                  "name": "reportManager",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IReportManager"
+                },
+                {
+                  "name": "serviceDatasetSelector",
+                  "type": "Microsoft.PowerBI.Client.Windows.IServiceDatasetSelector"
+                },
+                {
+                  "name": "owner",
+                  "type": "Microsoft.PowerBI.Client.Windows.IOwnerForm"
+                },
+                {
+                  "name": "queryServicesProvider",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider"
+                },
+                {
+                  "name": "clientServicesProvider",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 148312,
+              "signature": "public CommandStoreHostService(Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands applicationCommands, Microsoft.Mashup.DocumentServices.IExceptionHandler exceptionHandler, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, Microsoft.PowerBI.Client.Windows.Services.IPowerBITelemetryService telemetryService, Microsoft.PowerBI.Client.Windows.Services.IReportManager reportManager, Microsoft.PowerBI.Client.Windows.IServiceDatasetSelector serviceDatasetSelector, Microsoft.PowerBI.Client.Windows.IOwnerForm owner, Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider queryServicesProvider, Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider clientServicesProvider)",
+              "token": "0x06000ef0",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "System.Lazy<System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>>::get_Value()",
+                    "token": "0x0a00045a"
+                  }
+                ],
+                "code_size": 12,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::interopCommands",
+                    "token": "0x040007dd"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "84dcf35d0966de436b728280860886a9fd36a53181a3683aa19932ab842b215f",
+                "il_shape_hash": "bcac129ca23ac9bed9688857a6806f82c3dad2d451d0a9f99d6a803a5af6c6ff",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::get_InteropCommands():System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>",
+              "modifiers": [],
+              "name": "get_InteropCommands",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>",
+              "rva": 148423,
+              "signature": "public System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand> get_InteropCommands()",
+              "token": "0x06000ef1",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 0,
+                    "opcode": "newobj",
+                    "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>::.ctor()",
+                    "token": "0x0a00045b"
+                  },
+                  {
+                    "offset": 49,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::.ctor(Microsoft.Mashup.DocumentServices.IExceptionHandler, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.Mashup.Client.UI.Shared.IWindowHandle, Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider, Microsoft.PowerBI.Client.Windows.Services.IReportManager, Microsoft.PowerBI.Client.Windows.IServiceDatasetSelector, Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider, System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>)",
+                    "token": "0x06005844"
+                  },
+                  {
+                    "offset": 57,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::InitializeCommands(Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory)",
+                    "token": "0x06000ef3"
+                  }
+                ],
+                "code_size": 64,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::exceptionHandler",
+                    "token": "0x040007d7"
+                  },
+                  {
+                    "offset": 13,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::windowService",
+                    "token": "0x040007d8"
+                  },
+                  {
+                    "offset": 19,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::owner",
+                    "token": "0x040007d9"
+                  },
+                  {
+                    "offset": 25,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::queryServicesProvider",
+                    "token": "0x040007da"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::reportManager",
+                    "token": "0x040007de"
+                  },
+                  {
+                    "offset": 37,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::serviceDatasetSelector",
+                    "token": "0x040007df"
+                  },
+                  {
+                    "offset": 43,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::clientServicesProvider",
+                    "token": "0x040007db"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "94457563a2fbdd6fdc80b9c368acc2ad828b42ace209ae96c21089ac509b3804",
+                "il_shape_hash": "f13c722382d88d9b4d1aaac2b81511d04fcc9060a7b51df44fdc97c49e807a33",
+                "init_locals": true,
+                "instruction_count": 24,
+                "locals": [
+                  "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>",
+                  "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory"
+                ],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::InitializeInteropCommands():System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>",
+              "modifiers": [],
+              "name": "InitializeInteropCommands",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>",
+              "rva": 148436,
+              "signature": "private System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand> InitializeInteropCommands()",
+              "token": "0x06000ef2",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 12,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 17,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_ShowManageRoles()",
+                    "token": "0x060044a8"
+                  },
+                  {
+                    "offset": 22,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 44,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_ShowEmulateRole()",
+                    "token": "0x060044aa"
+                  },
+                  {
+                    "offset": 49,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 66,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 71,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_ChangeCacheMode()",
+                    "token": "0x060044a2"
+                  },
+                  {
+                    "offset": 76,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<Microsoft.PowerBI.Client.Windows.Modeling.ChangeCacheModeCommandParameter>",
+                    "token": "0x2b000091"
+                  },
+                  {
+                    "offset": 93,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 98,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_ManageIncrementalRefreshPolicy()",
+                    "token": "0x060044a6"
+                  },
+                  {
+                    "offset": 103,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<string>",
+                    "token": "0x2b000092"
+                  },
+                  {
+                    "offset": 120,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 125,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_ManageAggregations()",
+                    "token": "0x060044a4"
+                  },
+                  {
+                    "offset": 130,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<string>",
+                    "token": "0x2b000092"
+                  },
+                  {
+                    "offset": 147,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Modeling()",
+                    "token": "0x06004472"
+                  },
+                  {
+                    "offset": 152,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ModelingApplicationCommands::get_MapParameter()",
+                    "token": "0x060044ac"
+                  },
+                  {
+                    "offset": 157,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.MapParameterCommandParameter>",
+                    "token": "0x2b000093"
+                  },
+                  {
+                    "offset": 174,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Translations()",
+                    "token": "0x06004475"
+                  },
+                  {
+                    "offset": 179,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.TranslationsApplicationCommands::get_ExportTranslationsToFile()",
+                    "token": "0x060044f1"
+                  },
+                  {
+                    "offset": 184,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<System.Collections.Generic.IEnumerable<string>>",
+                    "token": "0x2b000094"
+                  },
+                  {
+                    "offset": 207,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 212,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_Connect()",
+                    "token": "0x060043de"
+                  },
+                  {
+                    "offset": 217,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportConnect(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ConnectParameters>>)",
+                    "token": "0x06005852"
+                  },
+                  {
+                    "offset": 229,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 234,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_ConnectFromRecent()",
+                    "token": "0x060043e0"
+                  },
+                  {
+                    "offset": 239,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportConnectFromRecent(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ConnectFromRecentParameters>>)",
+                    "token": "0x06005853"
+                  },
+                  {
+                    "offset": 251,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 256,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_ShowManageRecentDataSourcesDialog()",
+                    "token": "0x060043e4"
+                  },
+                  {
+                    "offset": 261,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportConnectFromRecentMore(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportParameters>>)",
+                    "token": "0x06005854"
+                  },
+                  {
+                    "offset": 273,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 278,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_ConnectFromSample()",
+                    "token": "0x060043e2"
+                  },
+                  {
+                    "offset": 283,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportConnectFromSample(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportParameters>>)",
+                    "token": "0x06005855"
+                  },
+                  {
+                    "offset": 295,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 300,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_RefreshAllQueries()",
+                    "token": "0x060043e6"
+                  },
+                  {
+                    "offset": 305,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportRefresh(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.RefreshAllQueriesParameters>>)",
+                    "token": "0x0600584e"
+                  },
+                  {
+                    "offset": 317,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 322,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_EditQueries()",
+                    "token": "0x060043d8"
+                  },
+                  {
+                    "offset": 327,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportEditQueries(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.EditQueriesParameters>>)",
+                    "token": "0x0600584f"
+                  },
+                  {
+                    "offset": 339,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 344,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_ShowDataSourceSettingsDialog()",
+                    "token": "0x060043dc"
+                  },
+                  {
+                    "offset": 349,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportEditDataSourceSettings(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ShowDataSourceSettingsDialogParameters>>)",
+                    "token": "0x06005851"
+                  },
+                  {
+                    "offset": 366,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 371,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_EditParameters()",
+                    "token": "0x060043ec"
+                  },
+                  {
+                    "offset": 376,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportEditParameters(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportParameters>>)",
+                    "token": "0x06005850"
+                  },
+                  {
+                    "offset": 393,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 398,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_EditVariables()",
+                    "token": "0x060043ee"
+                  },
+                  {
+                    "offset": 403,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddDataImportEditParameters(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportParameters>>)",
+                    "token": "0x06005850"
+                  },
+                  {
+                    "offset": 420,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_DataImport()",
+                    "token": "0x0600446d"
+                  },
+                  {
+                    "offset": 425,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.DataImportApplicationCommands::get_ConvertLiveConnectToProxyModel()",
+                    "token": "0x060043f0"
+                  },
+                  {
+                    "offset": 431,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_0()",
+                    "token": "0x06000ef6"
+                  },
+                  {
+                    "offset": 437,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryErrorEditor>::.ctor(object, nint)",
+                    "token": "0x0a00045c"
+                  },
+                  {
+                    "offset": 442,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>, System.Func<T>)<Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryErrorEditor>",
+                    "token": "0x2b000095"
+                  },
+                  {
+                    "offset": 459,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Insert()",
+                    "token": "0x06004470"
+                  },
+                  {
+                    "offset": 464,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.InsertApplicationCommands::get_InsertImage()",
+                    "token": "0x06004478"
+                  },
+                  {
+                    "offset": 469,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.CommandParameter>)",
+                    "token": "0x06005848"
+                  },
+                  {
+                    "offset": 497,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 502,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_Open()",
+                    "token": "0x0600444e"
+                  },
+                  {
+                    "offset": 509,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddOpen(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.OpenFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584b"
+                  },
+                  {
+                    "offset": 526,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 531,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_OpenFromReportServer()",
+                    "token": "0x06004450"
+                  },
+                  {
+                    "offset": 538,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddOpen(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.OpenFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584b"
+                  },
+                  {
+                    "offset": 555,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 560,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_OpenFromOdsp()",
+                    "token": "0x06004451"
+                  },
+                  {
+                    "offset": 567,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddOpen(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.OpenFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584b"
+                  },
+                  {
+                    "offset": 584,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 589,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_SaveAs()",
+                    "token": "0x06004454"
+                  },
+                  {
+                    "offset": 596,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddSaveAs(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.SaveFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584c"
+                  },
+                  {
+                    "offset": 613,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 618,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_SaveToReportServer()",
+                    "token": "0x06004455"
+                  },
+                  {
+                    "offset": 625,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddSaveAs(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.SaveFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584c"
+                  },
+                  {
+                    "offset": 642,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 647,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_SaveToOdsp()",
+                    "token": "0x06004456"
+                  },
+                  {
+                    "offset": 654,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddSaveAs(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.SaveFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584c"
+                  },
+                  {
+                    "offset": 671,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 676,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_QuickSaveAs()",
+                    "token": "0x06004457"
+                  },
+                  {
+                    "offset": 683,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddSaveAs(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.SaveFileCommandParameter>>, Microsoft.PowerBI.Client.Telemetry.PowerBITelemetryUserActionId)",
+                    "token": "0x0600584c"
+                  },
+                  {
+                    "offset": 695,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_File()",
+                    "token": "0x0600446e"
+                  },
+                  {
+                    "offset": 700,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.FileApplicationCommands::get_Publish()",
+                    "token": "0x06004452"
+                  },
+                  {
+                    "offset": 705,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAddPublish(Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<Microsoft.PowerBI.Client.Windows.PublishCommandParameter>>)",
+                    "token": "0x0600584d"
+                  },
+                  {
+                    "offset": 722,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_LinguisticSchema()",
+                    "token": "0x06004471"
+                  },
+                  {
+                    "offset": 727,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.LinguisticSchemaApplicationCommands::get_ExplainLinguisticSchema()",
+                    "token": "0x06004482"
+                  },
+                  {
+                    "offset": 732,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 749,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_LinguisticSchema()",
+                    "token": "0x06004471"
+                  },
+                  {
+                    "offset": 754,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.LinguisticSchemaApplicationCommands::get_ExportLinguisticSchema()",
+                    "token": "0x06004480"
+                  },
+                  {
+                    "offset": 759,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 776,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_LinguisticSchema()",
+                    "token": "0x06004471"
+                  },
+                  {
+                    "offset": 781,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.LinguisticSchemaApplicationCommands::get_ImportLinguisticSchema()",
+                    "token": "0x0600447e"
+                  },
+                  {
+                    "offset": 787,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_1()",
+                    "token": "0x06000ef7"
+                  },
+                  {
+                    "offset": 793,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Client.Windows.IReportViewClientHost>::.ctor(object, nint)",
+                    "token": "0x0a00045d"
+                  },
+                  {
+                    "offset": 798,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>, System.Func<T>)<Microsoft.PowerBI.Client.Windows.IReportViewClientHost>",
+                    "token": "0x2b000096"
+                  },
+                  {
+                    "offset": 815,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_LinguisticSchema()",
+                    "token": "0x06004471"
+                  },
+                  {
+                    "offset": 820,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.LinguisticSchemaApplicationCommands::get_SetLinguisticSchemaLanguage()",
+                    "token": "0x06004484"
+                  },
+                  {
+                    "offset": 825,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<string>",
+                    "token": "0x2b000092"
+                  },
+                  {
+                    "offset": 842,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_LinguisticSchema()",
+                    "token": "0x06004471"
+                  },
+                  {
+                    "offset": 847,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.LinguisticSchemaApplicationCommands::get_ShowQnaToolingDialog()",
+                    "token": "0x0600447c"
+                  },
+                  {
+                    "offset": 853,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_2()",
+                    "token": "0x06000ef8"
+                  },
+                  {
+                    "offset": 859,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Client.Windows.IReportViewClientHost>::.ctor(object, nint)",
+                    "token": "0x0a00045d"
+                  },
+                  {
+                    "offset": 864,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>, System.Func<T>)<Microsoft.PowerBI.Client.Windows.IReportViewClientHost>",
+                    "token": "0x2b000096"
+                  },
+                  {
+                    "offset": 881,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Help()",
+                    "token": "0x0600446f"
+                  },
+                  {
+                    "offset": 886,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.HelpApplicationCommands::get_About()",
+                    "token": "0x0600445a"
+                  },
+                  {
+                    "offset": 891,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 908,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Help()",
+                    "token": "0x0600446f"
+                  },
+                  {
+                    "offset": 913,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.HelpApplicationCommands::get_Documentation()",
+                    "token": "0x0600445c"
+                  },
+                  {
+                    "offset": 918,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter<T>>)<string>",
+                    "token": "0x2b000092"
+                  },
+                  {
+                    "offset": 935,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Help()",
+                    "token": "0x0600446f"
+                  },
+                  {
+                    "offset": 940,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.HelpApplicationCommands::get_GuidedLearning()",
+                    "token": "0x0600445e"
+                  },
+                  {
+                    "offset": 945,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 962,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Help()",
+                    "token": "0x0600446f"
+                  },
+                  {
+                    "offset": 967,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.HelpApplicationCommands::get_TrainingVideos()",
+                    "token": "0x06004462"
+                  },
+                  {
+                    "offset": 972,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 989,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Help()",
+                    "token": "0x0600446f"
+                  },
+                  {
+                    "offset": 994,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.HelpApplicationCommands::get_Support()",
+                    "token": "0x06004460"
+                  },
+                  {
+                    "offset": 999,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1016,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1021,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_Community()",
+                    "token": "0x060043be"
+                  },
+                  {
+                    "offset": 1026,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1043,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1048,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_Gallery()",
+                    "token": "0x060043c0"
+                  },
+                  {
+                    "offset": 1053,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1070,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1075,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_PowerBIBlog()",
+                    "token": "0x060043c2"
+                  },
+                  {
+                    "offset": 1080,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1097,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1102,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_PowerBIForDevelopers()",
+                    "token": "0x060043c4"
+                  },
+                  {
+                    "offset": 1107,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1124,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1129,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_Samples()",
+                    "token": "0x060043c6"
+                  },
+                  {
+                    "offset": 1134,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1151,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1156,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_SubmitAnIdea()",
+                    "token": "0x060043c8"
+                  },
+                  {
+                    "offset": 1161,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1178,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Community()",
+                    "token": "0x0600446c"
+                  },
+                  {
+                    "offset": 1183,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.CommunityApplicationCommands::get_DownloadTools()",
+                    "token": "0x060043ca"
+                  },
+                  {
+                    "offset": 1188,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1205,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Resource()",
+                    "token": "0x06004474"
+                  },
+                  {
+                    "offset": 1210,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ResourceApplicationCommands::get_Consulting()",
+                    "token": "0x060044de"
+                  },
+                  {
+                    "offset": 1215,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1232,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Resource()",
+                    "token": "0x06004474"
+                  },
+                  {
+                    "offset": 1237,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ResourceApplicationCommands::get_PartnerShowcase()",
+                    "token": "0x060044e0"
+                  },
+                  {
+                    "offset": 1242,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  },
+                  {
+                    "offset": 1259,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.IApplicationCommands::get_Resource()",
+                    "token": "0x06004474"
+                  },
+                  {
+                    "offset": 1264,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Commands.ApplicationCommands.ResourceApplicationCommands::get_TemplateApps()",
+                    "token": "0x060044e2"
+                  },
+                  {
+                    "offset": 1269,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory::CreateAndAdd(string, Microsoft.PowerBI.Client.Windows.Commands.ICompositeCommand<Microsoft.PowerBI.Client.Windows.Commands.UICommandParameter>)",
+                    "token": "0x06005846"
+                  }
+                ],
+                "code_size": 1275,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 34,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 61,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 88,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 115,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 142,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 169,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 190,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::queryServicesProvider",
+                    "token": "0x040007da"
+                  },
+                  {
+                    "offset": 202,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 224,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 246,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 268,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 290,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 312,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 334,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 361,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 388,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 415,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 454,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 475,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::clientServicesProvider",
+                    "token": "0x040007db"
+                  },
+                  {
+                    "offset": 492,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 521,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 550,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 579,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 608,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 637,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 666,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 690,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 717,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 744,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 771,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 810,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 837,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 876,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 903,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 930,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 957,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 984,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1011,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1038,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1065,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1092,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1119,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1146,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1173,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1200,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1227,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  },
+                  {
+                    "offset": 1254,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::applicationCommands",
+                    "token": "0x040007d6"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "df7d67276a44089c220c35e8cfe11cedc0327ca82f6338f421b40c1c5c2ba8a9",
+                "il_shape_hash": "e11813ef8acfe70c9d820ed1dc80aa7688a4b660978e2d941b6597011ab2e441",
+                "init_locals": true,
+                "instruction_count": 337,
+                "locals": [],
+                "max_stack": 5,
+                "strings": [
+                  "Modeling.ShowManageRoles",
+                  "Modeling.ShowEmulateRole",
+                  "Modeling.ChangeCacheMode",
+                  "Modeling.ManageIncrementalRefreshPolicy",
+                  "Modeling.ManageAggregations",
+                  "Modeling.MapParameter",
+                  "Translations.ExportTranslationsToFile",
+                  "DataImport.EditParameters",
+                  "DataImport.EditVariables",
+                  "DataImport.ConvertLiveConnectToProxyModel",
+                  "Insert.InsertImage",
+                  "File.Open",
+                  "File.OpenFromReportServer",
+                  "File.OpenFromOdsp",
+                  "File.SaveAs",
+                  "File.SaveToReportServer",
+                  "File.SaveToOdsp",
+                  "File.QuickSaveAs",
+                  "LinguisticSchema.ExplainLinguisticSchema",
+                  "LinguisticSchema.ExportLinguisticSchema",
+                  "LinguisticSchema.ImportLinguisticSchema",
+                  "LinguisticSchema.SetLinguisticSchemaLanguage",
+                  "LinguisticSchema.ShowQnaToolingDialog",
+                  "Help.About",
+                  "Help.Documentation",
+                  "Help.GuidedLearning",
+                  "Help.TrainingVideos",
+                  "Help.Support",
+                  "Community.Community",
+                  "Community.Gallery",
+                  "Community.PowerBIBlog",
+                  "Community.PowerBIForDevelopers",
+                  "Community.Samples",
+                  "Community.SubmitAnIdea",
+                  "Community.DownloadTools",
+                  "Resource.Consulting",
+                  "Resource.PartnerShowcase",
+                  "Resource.TemplateApps"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::InitializeCommands(Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory):void",
+              "modifiers": [],
+              "name": "InitializeCommands",
+              "params": [
+                {
+                  "name": "factory",
+                  "type": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 148512,
+              "signature": "private void InitializeCommands(Microsoft.PowerBI.Client.Windows.CommandStoreHostService/InteropCommandFactory factory)",
+              "token": "0x06000ef3",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Create()",
+                    "token": "0x0a0001ea"
+                  },
+                  {
+                    "offset": 53,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Start(ref !!0)<Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15>",
+                    "token": "0x2b000097"
+                  },
+                  {
+                    "offset": 65,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder::get_Task()",
+                    "token": "0x0a0001f0"
+                  }
+                ],
+                "code_size": 71,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::<>t__builder",
+                    "token": "0x04002ce5"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::<>4__this",
+                    "token": "0x04002ce6"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::commandId",
+                    "token": "0x04002ce7"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::parameterJson",
+                    "token": "0x04002ce8"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::<>1__state",
+                    "token": "0x04002ce4"
+                  },
+                  {
+                    "offset": 46,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::<>t__builder",
+                    "token": "0x04002ce5"
+                  },
+                  {
+                    "offset": 60,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15::<>t__builder",
+                    "token": "0x04002ce5"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "678f5d10f927cf00ad4956510cbb89a6477e3afb1dcc79c021d352f23dfb4cd6",
+                "il_shape_hash": "85954592aef95b2fce0146266c1c4537f713560b1d0d9e846e6c9fa9c905490d",
+                "init_locals": true,
+                "instruction_count": 23,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/<Execute>d__15"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::Execute(string, string):System.Threading.Tasks.Task",
+              "modifiers": [],
+              "name": "Execute",
+              "params": [
+                {
+                  "name": "commandId",
+                  "type": "string"
+                },
+                {
+                  "name": "parameterJson",
+                  "type": "string"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task",
+              "rva": 149800,
+              "signature": "public System.Threading.Tasks.Task Execute(string commandId, string parameterJson)",
+              "token": "0x06000ef4",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::get_InteropCommands()",
+                    "token": "0x06000ef1"
+                  },
+                  {
+                    "offset": 9,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>::TryGetValue(!0, ref !1)",
+                    "token": "0x0a00045e"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand::CanExecute(string)",
+                    "token": "0x06005873"
+                  }
+                ],
+                "code_size": 26,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "ed78f8e732498c446fe32f2f7ae937ad9a3d51924cad00ce8d0f8573b3025ee0",
+                "il_shape_hash": "0d4d4d63844547e76b20a7d17e5fdf0c5dad5a51b61965aa847e94d5e21be035",
+                "init_locals": true,
+                "instruction_count": 12,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::CanExecute(string, string):bool",
+              "modifiers": [],
+              "name": "CanExecute",
+              "params": [
+                {
+                  "name": "commandId",
+                  "type": "string"
+                },
+                {
+                  "name": "parameterJson",
+                  "type": "string"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "bool",
+              "rva": 149884,
+              "signature": "public bool CanExecute(string commandId, string parameterJson)",
+              "token": "0x06000ef5",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Services.IQueryServicesProvider::get_QueryErrorEditor()",
+                    "token": "0x06004bfc"
+                  }
+                ],
+                "code_size": 12,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::queryServicesProvider",
+                    "token": "0x040007da"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "70c6939c0519c7055be6d21972b3bde6799cc6d38c3e840f70a36141d384d62d",
+                "il_shape_hash": "b070d4ae3443baccd1bfac5d64c88b9334b262806a7a27d4c2cf5704070c563d",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_0():Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryErrorEditor",
+              "modifiers": [],
+              "name": "<InitializeCommands>b__14_0",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryErrorEditor",
+              "rva": 149922,
+              "signature": "private Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryErrorEditor <InitializeCommands>b__14_0()",
+              "token": "0x06000ef6",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider::get_ReportViewClientHost()",
+                    "token": "0x060046d8"
+                  }
+                ],
+                "code_size": 12,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::clientServicesProvider",
+                    "token": "0x040007db"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "255a3f75e591289cf1a73e0e91fec0b82598b9874309677bf4f6147719949d23",
+                "il_shape_hash": "1b0240be1622d8873e6ef9357a2443ba496da57f60542d2e0e3a72388f2c8433",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_1():Microsoft.PowerBI.Client.Windows.IReportViewClientHost",
+              "modifiers": [],
+              "name": "<InitializeCommands>b__14_1",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Client.Windows.IReportViewClientHost",
+              "rva": 149935,
+              "signature": "private Microsoft.PowerBI.Client.Windows.IReportViewClientHost <InitializeCommands>b__14_1()",
+              "token": "0x06000ef7",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Services.IClientServicesProvider::get_ReportViewClientHost()",
+                    "token": "0x060046d8"
+                  }
+                ],
+                "code_size": 12,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::clientServicesProvider",
+                    "token": "0x040007db"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "255a3f75e591289cf1a73e0e91fec0b82598b9874309677bf4f6147719949d23",
+                "il_shape_hash": "1b0240be1622d8873e6ef9357a2443ba496da57f60542d2e0e3a72388f2c8433",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.CommandStoreHostService::<InitializeCommands>b__14_2():Microsoft.PowerBI.Client.Windows.IReportViewClientHost",
+              "modifiers": [],
+              "name": "<InitializeCommands>b__14_2",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Client.Windows.IReportViewClientHost",
+              "rva": 149948,
+              "signature": "private Microsoft.PowerBI.Client.Windows.IReportViewClientHost <InitializeCommands>b__14_2()",
+              "token": "0x06000ef8",
+              "visibility": "private"
+            }
+          ],
+          "modifiers": [],
+          "name": "CommandStoreHostService",
+          "namespace": "Microsoft.PowerBI.Client.Windows",
+          "properties": [
+            {
+              "name": "InteropCommands",
+              "type": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.CommandStoreHostService/IInteropCommand>"
+            }
+          ],
+          "token": "0x02000177",
+          "visibility": "public"
+        }
+      ]
+    }
+  },
+  "summary": "Part of managed_members_list evidence (all-in-view).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": [
+    "ev_873fe4787a89792814c87d8dae4aea6073933ca25cd9a3ea1b51ddf7e3320177"
+  ]
+}

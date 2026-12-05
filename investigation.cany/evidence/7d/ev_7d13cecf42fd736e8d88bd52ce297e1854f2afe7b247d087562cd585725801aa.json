@@ -1,0 +1,3440 @@
+{
+  "id": "ev_7d13cecf42fd736e8d88bd52ce297e1854f2afe7b247d087562cd585725801aa",
+  "subject": {
+    "kind": "managed",
+    "sha256": "b54ab4698fda8cb6125c0cf344d020c12fcd37dbbcd7ccfdeb292023f3bf8d5c",
+    "name": "Microsoft.PowerBI.Client.Windows.dll"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "fields": [
+        "name",
+        "token",
+        "methods"
+      ],
+      "kind": "rows",
+      "limit": 1,
+      "list": "types"
+    },
+    "source": {
+      "evidence_id": "ev_68aa9de107bb8116c69e63719b5ba5cf5ef5aba1e8426a9a85786223598dc599",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 1,
+      "next_offset": null,
+      "status": "page",
+      "total": 1
+    },
+    "from_evidence": "ev_68aa9de107bb8116c69e63719b5ba5cf5ef5aba1e8426a9a85786223598dc599",
+    "from_tool": "managed_members_list",
+    "shown": {
+      "items": [
+        {
+          "methods": [
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 25,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::.ctor(System.Threading.SynchronizationContext, Microsoft.PowerBI.Client.Shared.IPowerBISettings, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory, Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory, Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService, Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager, Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator, Microsoft.PowerBI.Modeling.Engine.IModelingEngine, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies)",
+                    "token": "0x060036dd"
+                  }
+                ],
+                "code_size": 31,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "bcb73d83bd9cdfca913a0b546be5a3470335572dd7ac2adf2cc62d3a284544d2",
+                "il_shape_hash": "d996f5d0b02dd3664f131d8713b1e9d586a0921458748597bba6baac738d44fa",
+                "init_locals": true,
+                "instruction_count": 17,
+                "locals": [],
+                "max_stack": 15,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::.ctor(System.Threading.SynchronizationContext, Microsoft.PowerBI.Client.Shared.IPowerBISettings, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory, Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory, Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService, Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager, Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies):void",
+              "modifiers": [],
+              "name": ".ctor",
+              "params": [
+                {
+                  "name": "uiThreadContext",
+                  "type": "System.Threading.SynchronizationContext"
+                },
+                {
+                  "name": "powerBISettings",
+                  "type": "Microsoft.PowerBI.Client.Shared.IPowerBISettings"
+                },
+                {
+                  "name": "modelingTelemetryServiceFactory",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory"
+                },
+                {
+                  "name": "changeScopeProviderFactory",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory"
+                },
+                {
+                  "name": "loadToModelEvaluationContextFactory",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory"
+                },
+                {
+                  "name": "featureSwitchService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService"
+                },
+                {
+                  "name": "queryAnalysisManager",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager"
+                },
+                {
+                  "name": "queryExtensionsLoader",
+                  "type": "Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader"
+                },
+                {
+                  "name": "queryServices",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices"
+                },
+                {
+                  "name": "mashupDiscoveryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService"
+                },
+                {
+                  "name": "foldedArtifactsGenerator",
+                  "type": "Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator"
+                },
+                {
+                  "name": "modelingQueriesGenerator",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator"
+                },
+                {
+                  "name": "dataModelDependencies",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 531960,
+              "signature": "public DesktopModelingHost(System.Threading.SynchronizationContext uiThreadContext, Microsoft.PowerBI.Client.Shared.IPowerBISettings powerBISettings, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory modelingTelemetryServiceFactory, Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory changeScopeProviderFactory, Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory loadToModelEvaluationContextFactory, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService featureSwitchService, Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager queryAnalysisManager, Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader queryExtensionsLoader, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices queryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService mashupDiscoveryService, Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator foldedArtifactsGenerator, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator modelingQueriesGenerator, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies dataModelDependencies)",
+              "token": "0x060036dc",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "call",
+                    "target": "object::.ctor()",
+                    "token": "0x0a000137"
+                  },
+                  {
+                    "offset": 12,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<System.Threading.SynchronizationContext>",
+                    "token": "0x2b000552"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Shared.IPowerBISettings>",
+                    "token": "0x2b00008d"
+                  },
+                  {
+                    "offset": 34,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory>",
+                    "token": "0x2b0003eb"
+                  },
+                  {
+                    "offset": 46,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory>",
+                    "token": "0x2b0005f9"
+                  },
+                  {
+                    "offset": 58,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory>",
+                    "token": "0x2b0005fa"
+                  },
+                  {
+                    "offset": 70,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService>",
+                    "token": "0x2b000596"
+                  },
+                  {
+                    "offset": 82,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices>",
+                    "token": "0x2b0005fb"
+                  },
+                  {
+                    "offset": 94,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService>",
+                    "token": "0x2b0005fc"
+                  },
+                  {
+                    "offset": 106,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator>",
+                    "token": "0x2b0005fd"
+                  },
+                  {
+                    "offset": 118,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator>",
+                    "token": "0x2b0005fe"
+                  },
+                  {
+                    "offset": 130,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies>",
+                    "token": "0x2b0005ff"
+                  },
+                  {
+                    "offset": 213,
+                    "opcode": "newobj",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::.ctor()",
+                    "token": "0x0a001755"
+                  },
+                  {
+                    "offset": 245,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.HostServices::.ctor(Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService)",
+                    "token": "0x0a001756"
+                  },
+                  {
+                    "offset": 259,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.ModelingEngine::Create(Microsoft.PowerBI.Modeling.Engine.HostServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator)",
+                    "token": "0x0a001757"
+                  }
+                ],
+                "code_size": 270,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 137,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::uiThreadContext",
+                    "token": "0x04001b8a"
+                  },
+                  {
+                    "offset": 144,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::powerBISettings",
+                    "token": "0x04001b8b"
+                  },
+                  {
+                    "offset": 151,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 159,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::changeScopeProviderFactory",
+                    "token": "0x04001b8d"
+                  },
+                  {
+                    "offset": 167,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::loadToModelEvaluationContextFactory",
+                    "token": "0x04001b8e"
+                  },
+                  {
+                    "offset": 175,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::featureSwitchService",
+                    "token": "0x04001b8f"
+                  },
+                  {
+                    "offset": 183,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::queryAnalysisManager",
+                    "token": "0x04001b90"
+                  },
+                  {
+                    "offset": 191,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::queryExtensionsLoader",
+                    "token": "0x04001b91"
+                  },
+                  {
+                    "offset": 199,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingQueryServices",
+                    "token": "0x04001b92"
+                  },
+                  {
+                    "offset": 207,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::foldedArtifactsGenerator",
+                    "token": "0x04001b94"
+                  },
+                  {
+                    "offset": 218,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  },
+                  {
+                    "offset": 226,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  },
+                  {
+                    "offset": 234,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dataModelDependencies",
+                    "token": "0x04001b95"
+                  },
+                  {
+                    "offset": 264,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "9f682fd38aded814a40f287ed05bc7c36fdfc729c2475b60a990ab7c3a802755",
+                "il_shape_hash": "3dacc11b107306ccf5dfba400eddbff77511e07c65f329e66d2b8300ce8b883b",
+                "init_locals": true,
+                "instruction_count": 87,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Engine.HostServices"
+                ],
+                "max_stack": 5,
+                "strings": [
+                  "uiThreadContext",
+                  "powerBISettings",
+                  "modelingTelemetryServiceFactory",
+                  "changeScopeProviderFactory",
+                  "loadToModelEvaluationContextFactory",
+                  "featureSwitchService",
+                  "queryServices",
+                  "mashupDiscoveryService",
+                  "foldedArtifactsGenerator",
+                  "modelingQueriesGenerator",
+                  "dataModelDependencies"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::.ctor(System.Threading.SynchronizationContext, Microsoft.PowerBI.Client.Shared.IPowerBISettings, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory, Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory, Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService, Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager, Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator, Microsoft.PowerBI.Modeling.Engine.IModelingEngine, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies):void",
+              "modifiers": [],
+              "name": ".ctor",
+              "params": [
+                {
+                  "name": "uiThreadContext",
+                  "type": "System.Threading.SynchronizationContext"
+                },
+                {
+                  "name": "powerBISettings",
+                  "type": "Microsoft.PowerBI.Client.Shared.IPowerBISettings"
+                },
+                {
+                  "name": "modelingTelemetryServiceFactory",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory"
+                },
+                {
+                  "name": "changeScopeProviderFactory",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory"
+                },
+                {
+                  "name": "loadToModelEvaluationContextFactory",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory"
+                },
+                {
+                  "name": "featureSwitchService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService"
+                },
+                {
+                  "name": "queryAnalysisManager",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager"
+                },
+                {
+                  "name": "queryExtensionsLoader",
+                  "type": "Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader"
+                },
+                {
+                  "name": "queryServices",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices"
+                },
+                {
+                  "name": "mashupDiscoveryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService"
+                },
+                {
+                  "name": "foldedArtifactsGenerator",
+                  "type": "Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator"
+                },
+                {
+                  "name": "modelingEngine",
+                  "type": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine"
+                },
+                {
+                  "name": "modelingQueriesGenerator",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator"
+                },
+                {
+                  "name": "dataModelDependencies",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 532004,
+              "signature": "internal DesktopModelingHost(System.Threading.SynchronizationContext uiThreadContext, Microsoft.PowerBI.Client.Shared.IPowerBISettings powerBISettings, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory modelingTelemetryServiceFactory, Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory changeScopeProviderFactory, Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory loadToModelEvaluationContextFactory, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService featureSwitchService, Microsoft.PowerBI.Client.Windows.Services.IPowerBIQueryAnalysisManager queryAnalysisManager, Microsoft.PowerBI.Client.Windows.IPowerQueryExtensionsLoader queryExtensionsLoader, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices queryServices, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService mashupDiscoveryService, Microsoft.PowerBI.Client.Windows.QueryFolding.IFoldedArtifactsGenerator foldedArtifactsGenerator, Microsoft.PowerBI.Modeling.Engine.IModelingEngine modelingEngine, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueriesGenerator modelingQueriesGenerator, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies dataModelDependencies)",
+              "token": "0x060036dd",
+              "visibility": "internal"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 0,
+                    "opcode": "call",
+                    "target": "Microsoft.Mashup.Host.Document.DependencyInjectionService::Get()",
+                    "token": "0x0a00023d"
+                  },
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.Mashup.Host.Document.DependencyInjectionService::Resolve(string)<Microsoft.PowerBI.Modeling.Engine.Loader.QueryLoadCalculator>",
+                    "token": "0x2b000600"
+                  },
+                  {
+                    "offset": 12,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHostExtensions::GetUIModelingSession(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x06003700"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingDocumentAdapter(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x060037c4"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "call",
+                    "target": "Microsoft.Mashup.Host.Document.DependencyInjectionService::Get()",
+                    "token": "0x0a00023d"
+                  },
+                  {
+                    "offset": 29,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.Mashup.Host.Document.DependencyInjectionService::Resolve(string)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.MashupDiscoveryService>",
+                    "token": "0x2b0001c8"
+                  },
+                  {
+                    "offset": 38,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingQueries(System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>)",
+                    "token": "0x060037be"
+                  },
+                  {
+                    "offset": 44,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_Queries()",
+                    "token": "0x060013ce"
+                  },
+                  {
+                    "offset": 49,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.Mashup.Host.Document.Model.Queries::get_IsRelationshipImportEnabled()",
+                    "token": "0x0a001758"
+                  },
+                  {
+                    "offset": 55,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_Queries()",
+                    "token": "0x060013ce"
+                  },
+                  {
+                    "offset": 60,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.Mashup.Host.Document.Model.Queries::get_IsRelationshipRefreshEnabled()",
+                    "token": "0x0a001759"
+                  },
+                  {
+                    "offset": 75,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Loader.QueryLoadCalculator::CalculateLoadOperations(Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Modeling.Contracts.QueryLoadStages, System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery>, bool, bool, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.DataModel.ITable>)",
+                    "token": "0x0a00175a"
+                  },
+                  {
+                    "offset": 82,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.QueryLoadOperationPayload::get_IsLoadRequired()",
+                    "token": "0x0a00175b"
+                  },
+                  {
+                    "offset": 96,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.AnalysisServices.LoadToModelRetryToken::.ctor(bool)",
+                    "token": "0x0a00175c"
+                  },
+                  {
+                    "offset": 116,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.ILoadToModelEvaluationContextFactory::Create(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.Mashup.DocumentServices.IExceptionHandler, Microsoft.PowerBI.Modeling.Engine.AnalysisServices.LoadToModelRetryToken, bool)",
+                    "token": "0x06003570"
+                  },
+                  {
+                    "offset": 123,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.LoadToModelEvaluationContext::get_ProgressCollector()",
+                    "token": "0x0600356c"
+                  },
+                  {
+                    "offset": 129,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.ILoadToModelProgressCollector::Init(Microsoft.PowerBI.Modeling.Contracts.QueryLoadOperationPayload)",
+                    "token": "0x0a00175d"
+                  },
+                  {
+                    "offset": 145,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.QueryLoadStages::get_DataRefresh()",
+                    "token": "0x0a00175e"
+                  },
+                  {
+                    "offset": 154,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext::.ctor(Microsoft.PowerBI.Modeling.Contracts.QueryLoadOperationPayload, Microsoft.PowerBI.Client.Windows.Modeling.LoadToModelEvaluationContext, Microsoft.PowerBI.Client.Windows.Report, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>, string, bool, Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ILoadToModelRetryToken)",
+                    "token": "0x06003716"
+                  }
+                ],
+                "code_size": 162,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 68,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingQueryServices",
+                    "token": "0x04001b92"
+                  },
+                  {
+                    "offset": 103,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::loadToModelEvaluationContextFactory",
+                    "token": "0x04001b8e"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "5f277bb575543e5f053057b1f339544213d39fdcafb09bad3d3de708116533d9",
+                "il_shape_hash": "d77130a0ac2e200181ea7bc835aa87cf60ded755f0f6011cadeea209b507fc02",
+                "init_locals": true,
+                "instruction_count": 65,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.QueryLoadOperationPayload",
+                  "Microsoft.PowerBI.Modeling.Engine.AnalysisServices.LoadToModelRetryToken",
+                  "Microsoft.PowerBI.Client.Windows.Modeling.LoadToModelEvaluationContext"
+                ],
+                "max_stack": 11,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::TryPrepareLoadToModel(Microsoft.PowerBI.Client.Windows.Report, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>, string, Microsoft.PowerBI.Modeling.Contracts.QueryLoadStages, Microsoft.Mashup.DocumentServices.IExceptionHandler, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, ref Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext, bool, System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.DataModel.ITable>):bool",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "TryPrepareLoadToModel",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "beforeSchemaSyncCallback",
+                  "type": "System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>"
+                },
+                {
+                  "name": "afterSchemaSyncCallback",
+                  "type": "System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>"
+                },
+                {
+                  "name": "loadReason",
+                  "type": "string"
+                },
+                {
+                  "name": "queryLoadStages",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.QueryLoadStages"
+                },
+                {
+                  "name": "exceptionHandler",
+                  "type": "Microsoft.Mashup.DocumentServices.IExceptionHandler"
+                },
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                },
+                {
+                  "name": "queries",
+                  "type": "System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>"
+                },
+                {
+                  "name": "telemetryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                },
+                {
+                  "name": "loadToModelContext",
+                  "type": "ref Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext"
+                },
+                {
+                  "name": "throwOnFirstLoadFailure",
+                  "type": "bool"
+                },
+                {
+                  "name": "mashupIneligibleTablesToRefreshData",
+                  "type": "System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.DataModel.ITable>"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "bool",
+              "rva": 532288,
+              "signature": "public virtual sealed bool TryPrepareLoadToModel(Microsoft.PowerBI.Client.Windows.Report report, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope> beforeSchemaSyncCallback, System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope> afterSchemaSyncCallback, string loadReason, Microsoft.PowerBI.Modeling.Contracts.QueryLoadStages queryLoadStages, Microsoft.Mashup.DocumentServices.IExceptionHandler exceptionHandler, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query> queries, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService telemetryService, ref Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext loadToModelContext, bool throwOnFirstLoadFailure, System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.DataModel.ITable> mashupIneligibleTablesToRefreshData)",
+              "token": "0x060036de",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult>::Create()",
+                    "token": "0x0a00175f"
+                  },
+                  {
+                    "offset": 88,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult>::Start(ref !!0)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17>",
+                    "token": "0x2b000601"
+                  },
+                  {
+                    "offset": 100,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult>::get_Task()",
+                    "token": "0x0a001761"
+                  }
+                ],
+                "code_size": 106,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::<>t__builder",
+                    "token": "0x04003e53"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::<>4__this",
+                    "token": "0x04003e58"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::context",
+                    "token": "0x04003e54"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::windowService",
+                    "token": "0x04003e5a"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::cancellationToken",
+                    "token": "0x04003e55"
+                  },
+                  {
+                    "offset": 48,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::skipImpactAnalysisWarning",
+                    "token": "0x04003e56"
+                  },
+                  {
+                    "offset": 57,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::modelingTelemetryService",
+                    "token": "0x04003e59"
+                  },
+                  {
+                    "offset": 66,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::preEvaluatedResult",
+                    "token": "0x04003e57"
+                  },
+                  {
+                    "offset": 74,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::<>1__state",
+                    "token": "0x04003e52"
+                  },
+                  {
+                    "offset": 81,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::<>t__builder",
+                    "token": "0x04003e53"
+                  },
+                  {
+                    "offset": 95,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17::<>t__builder",
+                    "token": "0x04003e53"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "47b8a1e1d9e6ad47a522065afa4048987d06c9f3e8ad7fed939150bd066644d7",
+                "il_shape_hash": "3832d7851380bccd5686fdfac53cadb60fa6060b0382b522056dae7c35d7ee18",
+                "init_locals": true,
+                "instruction_count": 35,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<LoadToModel>d__17"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::LoadToModel(Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, System.Threading.CancellationToken, bool, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, Microsoft.PowerBI.Modeling.Contracts.Evaluation.LoadToModelEvaluationResult):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "LoadToModel",
+              "params": [
+                {
+                  "name": "context",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext"
+                },
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                },
+                {
+                  "name": "cancellationToken",
+                  "type": "System.Threading.CancellationToken"
+                },
+                {
+                  "name": "skipImpactAnalysisWarning",
+                  "type": "bool"
+                },
+                {
+                  "name": "modelingTelemetryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                },
+                {
+                  "name": "preEvaluatedResult",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Evaluation.LoadToModelEvaluationResult"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult>",
+              "rva": 532464,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.LoadToModelResult> LoadToModel(Microsoft.PowerBI.Client.Windows.Modeling.Hosting.LoadToModelContext context, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, System.Threading.CancellationToken cancellationToken, bool skipImpactAnalysisWarning, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService modelingTelemetryService, Microsoft.PowerBI.Modeling.Contracts.Evaluation.LoadToModelEvaluationResult preEvaluatedResult)",
+              "token": "0x060036df",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult>::Create()",
+                    "token": "0x0a001762"
+                  },
+                  {
+                    "offset": 61,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult>::Start(ref !!0)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18>",
+                    "token": "0x2b000602"
+                  },
+                  {
+                    "offset": 73,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult>::get_Task()",
+                    "token": "0x0a001764"
+                  }
+                ],
+                "code_size": 79,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::<>t__builder",
+                    "token": "0x04003e6d"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::<>4__this",
+                    "token": "0x04003e70"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::report",
+                    "token": "0x04003e71"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::embeddedValueUpgrader",
+                    "token": "0x04003e6e"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::forceUpgrade",
+                    "token": "0x04003e6f"
+                  },
+                  {
+                    "offset": 47,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::<>1__state",
+                    "token": "0x04003e6c"
+                  },
+                  {
+                    "offset": 54,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::<>t__builder",
+                    "token": "0x04003e6d"
+                  },
+                  {
+                    "offset": 68,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18::<>t__builder",
+                    "token": "0x04003e6d"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "f07669aeb416f5acbe26d436fcad82d884559dfa0f543ad0fbd15dfcdf50dfc4",
+                "il_shape_hash": "d4419f7c3f7047cd1555c840ff5e94ae9196b8d17d01ae10ede01e2f1e08b8a9",
+                "init_locals": true,
+                "instruction_count": 26,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<UpgradeModel>d__18"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::UpgradeModel(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Contracts.IEmbeddedValueUpgrader, bool):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "UpgradeModel",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "embeddedValueUpgrader",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.IEmbeddedValueUpgrader"
+                },
+                {
+                  "name": "forceUpgrade",
+                  "type": "bool"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult>",
+              "rva": 532584,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Engine.Upgrade.ModelUpgradeResult> UpgradeModel(Microsoft.PowerBI.Client.Windows.Report report, Microsoft.PowerBI.Modeling.Contracts.IEmbeddedValueUpgrader embeddedValueUpgrader, bool forceUpgrade)",
+              "token": "0x060036e0",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 17,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState>",
+                    "token": "0x2b000589"
+                  },
+                  {
+                    "offset": 24,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::SupportsModelingChanges(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fc"
+                  },
+                  {
+                    "offset": 33,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::GetModelingDatabaseInfo()",
+                    "token": "0x060053e1"
+                  },
+                  {
+                    "offset": 43,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::get_ModelManagerFactory()",
+                    "token": "0x060053c0"
+                  },
+                  {
+                    "offset": 59,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::Assert(bool, string)",
+                    "token": "0x0a00098c"
+                  },
+                  {
+                    "offset": 65,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::get_ModelManagerFactory()",
+                    "token": "0x060053c0"
+                  },
+                  {
+                    "offset": 70,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionFactory::.ctor(Microsoft.PowerBI.Modeling.Engine.ILocalModelManagerFactory)",
+                    "token": "0x0a001765"
+                  },
+                  {
+                    "offset": 77,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingSessionCapabilities::.ctor(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060037e1"
+                  },
+                  {
+                    "offset": 97,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 103,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionFactory::Create(Microsoft.PowerBI.Modeling.Engine.Session.IDatabaseInfo, Microsoft.PowerBI.Modeling.Contracts.IModelingSessionCapabilities, Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState, Microsoft.PowerBI.Modeling.Contracts.DataModel.DataModelDependencies, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, Microsoft.PowerBI.Modeling.Contracts.IModelVersionProvider)",
+                    "token": "0x0a001766"
+                  },
+                  {
+                    "offset": 117,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::TryAdd(!0, !1)",
+                    "token": "0x0a001767"
+                  },
+                  {
+                    "offset": 122,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.PowerBIApplicationOptions::get_EnableTraceEventForExternalChange()",
+                    "token": "0x0a001768"
+                  },
+                  {
+                    "offset": 130,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession::get_TomDatabase()",
+                    "token": "0x0a001769"
+                  },
+                  {
+                    "offset": 138,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession::get_TomDatabase()",
+                    "token": "0x0a001769"
+                  },
+                  {
+                    "offset": 143,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ITomDatabase::get_Server()",
+                    "token": "0x0a001735"
+                  },
+                  {
+                    "offset": 151,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::StartASTraceEventListener(Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ITomServer)",
+                    "token": "0x060053f5"
+                  },
+                  {
+                    "offset": 161,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::Assert(bool, string)",
+                    "token": "0x0a00098c"
+                  }
+                ],
+                "code_size": 167,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 84,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dataModelDependencies",
+                    "token": "0x04001b95"
+                  },
+                  {
+                    "offset": 90,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 110,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "5c56cb3f0c3e99b4255d0c120e8eb43af070f726562dd714ea5777b1c8a30db3",
+                "il_shape_hash": "adb31e4aaa01da08ff129eeb091840a5f851a29be0ac352e5bee1e0fec4efa9f",
+                "init_locals": true,
+                "instruction_count": 61,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Engine.Session.IDatabaseInfo",
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+                  "Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ITomServer"
+                ],
+                "max_stack": 8,
+                "strings": [
+                  "analysisServicesDatabase",
+                  "sessionState",
+                  "We expect the AnalysisServicesDatabase to provide a ModelManagerFactory and ModelingDatabaseInfo.",
+                  "A new modeling session could not be added because one already exists for the database"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::CreateSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "CreateSession",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "sessionState",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 532676,
+              "signature": "public virtual sealed void CreateSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState sessionState)",
+              "token": "0x060036e1",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 13,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::SupportsModelingChanges(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fc"
+                  },
+                  {
+                    "offset": 27,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::ContainsKey(!0)",
+                    "token": "0x0a00176a"
+                  },
+                  {
+                    "offset": 37,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::Assert(bool, string)",
+                    "token": "0x0a00098c"
+                  }
+                ],
+                "code_size": 43,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 21,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "a715aa01f92cb99eee1029a9dffc1a51bdee3939ca21ad06e15165acfb41c412",
+                "il_shape_hash": "9d1d55e40a7ad7db5155f3ce3025fa9a4e08d4678d74e192989367a2acf771fe",
+                "init_locals": false,
+                "instruction_count": 14,
+                "locals": [],
+                "max_stack": 8,
+                "strings": [
+                  "analysisServicesDatabase",
+                  "A ModelingSession was expected to be present for the AS database but none was found."
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::AssertActiveSessionExists(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "AssertActiveSessionExists",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 532855,
+              "signature": "public virtual sealed void AssertActiveSessionExists(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036e2",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 13,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036f9"
+                  },
+                  {
+                    "offset": 19,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession::CloneWithOverrides(Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState)",
+                    "token": "0x0a00176b"
+                  },
+                  {
+                    "offset": 33,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::set_Item(!0, !1)",
+                    "token": "0x0a00176c"
+                  }
+                ],
+                "code_size": 39,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 26,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "84825fb381ae7dd1e4025053db643452d8abe06ed287b866827a819b3e1ad174",
+                "il_shape_hash": "c01ae0c7936d36e98030ab19d64d5806ebc8e971860989661e3b784368c3bc58",
+                "init_locals": true,
+                "instruction_count": 15,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": [
+                  "analysisServicesDatabase"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::SynchronizeSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "SynchronizeSession",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "sessionState",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 532900,
+              "signature": "public virtual sealed void SynchronizeSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState sessionState)",
+              "token": "0x060036e3",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 20,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::TryGetValue(!0, ref !1)",
+                    "token": "0x0a00176d"
+                  },
+                  {
+                    "offset": 30,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::GetPersistedModelingState(Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession)",
+                    "token": "0x0a00176e"
+                  }
+                ],
+                "code_size": 36,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 12,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "9b115dd31523eb112f62decd229679984c0b4247ab7605c3cd70f06bfa51bfb1",
+                "il_shape_hash": "c601c345ecb077f7dfe5d0d3b771f37485edfaf2477d7f6a43ef41532167a32a",
+                "init_locals": true,
+                "instruction_count": 14,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": [
+                  "analysisServicesDatabase"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetPersistedModelingState(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "GetPersistedModelingState",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState",
+              "rva": 532952,
+              "signature": "public virtual sealed Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState GetPersistedModelingState(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036e4",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 20,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::TryRemove(!0, ref !1)",
+                    "token": "0x0a00176f"
+                  },
+                  {
+                    "offset": 28,
+                    "opcode": "callvirt",
+                    "target": "System.IDisposable::Dispose()",
+                    "token": "0x0a000028"
+                  }
+                ],
+                "code_size": 34,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 12,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "78c2cda74ddf282729bdd776418f9ccc9af496dbe31799902b6865c9a03b4e14",
+                "il_shape_hash": "f557381ab150f1fade8d502b967be69dff805e3a6098ab918a7dc1d9e24292a2",
+                "init_locals": true,
+                "instruction_count": 12,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": [
+                  "analysisServicesDatabase"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::DiscardSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "DiscardSession",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 533000,
+              "signature": "public virtual sealed void DiscardSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036e5",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 0,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass24_0::.ctor()",
+                    "token": "0x060063be"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 29,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 42,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass24_0::<RunOutOfBandExtendedModelChange>b__0(Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope)",
+                    "token": "0x060063bf"
+                  },
+                  {
+                    "offset": 48,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope, System.Threading.Tasks.Task>::.ctor(object, nint)",
+                    "token": "0x0a001770"
+                  },
+                  {
+                    "offset": 70,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.IModelAuthoringChangeScopeProviderFactory::CreateOutOfBandProvider(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession)",
+                    "token": "0x06003744"
+                  },
+                  {
+                    "offset": 76,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.AnalysisServicesExtensions::IsInEmulationMode(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060052f6"
+                  },
+                  {
+                    "offset": 94,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::RunExtendedModelChangeAsync(System.Func<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope, System.Threading.Tasks.Task>, Microsoft.PowerBI.Modeling.Contracts.IModelingSession, string, bool, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument, Microsoft.PowerBI.Modeling.Contracts.IModelAuthoringChangeScopeProvider, bool, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, System.Threading.CancellationToken, Microsoft.PowerBI.Modeling.Contracts.ModelSyncImpact, bool)",
+                    "token": "0x0a001771"
+                  }
+                ],
+                "code_size": 100,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 8,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass24_0::extendedModelChange",
+                    "token": "0x04003e36"
+                  },
+                  {
+                    "offset": 22,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 36,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  },
+                  {
+                    "offset": 63,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::changeScopeProviderFactory",
+                    "token": "0x04001b8d"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "5f760361701a54ce402382e0443072b146171d9c3a17ae19790ba2ad11bf89b3",
+                "il_shape_hash": "67e3185f55b10f10dae247d9947884ef8115598a54358fad4785a832fab3fc35",
+                "init_locals": true,
+                "instruction_count": 40,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass24_0",
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+                  "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService",
+                  "System.Threading.CancellationToken"
+                ],
+                "max_stack": 13,
+                "strings": [
+                  "__PBI__SkipVersionValidation"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::RunOutOfBandExtendedModelChange(System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>, Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "RunOutOfBandExtendedModelChange",
+              "params": [
+                {
+                  "name": "extendedModelChange",
+                  "type": "System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope>"
+                },
+                {
+                  "name": "database",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "refreshPolicyUpdater",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater"
+                },
+                {
+                  "name": "mashupDocument",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "rva": 533048,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult> RunOutOfBandExtendedModelChange(System.Action<Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope> extendedModelChange, Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase database, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater refreshPolicyUpdater, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument mashupDocument)",
+              "token": "0x060036e6",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 0,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass25_0::.ctor()",
+                    "token": "0x060063c0"
+                  },
+                  {
+                    "offset": 20,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass25_0::<ExecuteSynchronizedWithModelChanges>b__0()",
+                    "token": "0x060063c1"
+                  },
+                  {
+                    "offset": 26,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::.ctor(object, nint)",
+                    "token": "0x0a001772"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::ExecuteSynchronizedWithModelChanges(System.Func<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>)",
+                    "token": "0x0a001773"
+                  }
+                ],
+                "code_size": 37,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 8,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass25_0::action",
+                    "token": "0x04003e37"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "ddcfc44ef22c3e2d5012171cb3a055b0fe1a1a7268553f6cd61552118c39a125",
+                "il_shape_hash": "7710242e564f6669f59f834af6e8f79dbb145a0c7c7bd24fe5cfed274546e39f",
+                "init_locals": true,
+                "instruction_count": 12,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass25_0"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::ExecuteSynchronizedWithModelChanges(System.Action):System.Threading.Tasks.Task",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "ExecuteSynchronizedWithModelChanges",
+              "params": [
+                {
+                  "name": "action",
+                  "type": "System.Action"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task",
+              "rva": 533160,
+              "signature": "public virtual sealed System.Threading.Tasks.Task ExecuteSynchronizedWithModelChanges(System.Action action)",
+              "token": "0x060036e7",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 0,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass26_0::.ctor()",
+                    "token": "0x060063c2"
+                  },
+                  {
+                    "offset": 12,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass26_0::<ExecuteSynchronizedWithModelChanges>b__0()",
+                    "token": "0x060063c3"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::.ctor(object, nint)",
+                    "token": "0x0a001772"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::ExecuteSynchronizedWithModelChanges(System.Func<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>)",
+                    "token": "0x0a001773"
+                  }
+                ],
+                "code_size": 37,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c__DisplayClass26_0::action",
+                    "token": "0x04003e38"
+                  },
+                  {
+                    "offset": 25,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "cd72f612b47994a438c836a7c85fb883c9756d3894f52a16a071e3ba1e886b99",
+                "il_shape_hash": "1f07191b447e31b8c80a66e407666db2758c8a868fde69c560850b215c3b4b48",
+                "init_locals": true,
+                "instruction_count": 12,
+                "locals": [
+                  "System.Func<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::ExecuteSynchronizedWithModelChanges(System.Func<System.Threading.Tasks.Task>):System.Threading.Tasks.Task",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "ExecuteSynchronizedWithModelChanges",
+              "params": [
+                {
+                  "name": "action",
+                  "type": "System.Func<System.Threading.Tasks.Task>"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task",
+              "rva": 533212,
+              "signature": "public virtual sealed System.Threading.Tasks.Task ExecuteSynchronizedWithModelChanges(System.Func<System.Threading.Tasks.Task> action)",
+              "token": "0x060036e8",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::LastQueuedTask()",
+                    "token": "0x0a001774"
+                  }
+                ],
+                "code_size": 12,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "4899b739072290bf0ee0ec0c0c4551d8acfe31788e78a307e012f4d770ce75f0",
+                "il_shape_hash": "37aba3f9e07d283917ad4e4b8de12da4baf7149fd3e125760b4f0ce72fc5729b",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::LastQueuedTask():System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "LastQueuedTask",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "rva": 533261,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult> LastQueuedTask()",
+              "token": "0x060036e9",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingSettings(Microsoft.PowerBI.Client.Shared.IPowerBISettings)",
+                    "token": "0x060037c5"
+                  },
+                  {
+                    "offset": 28,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 45,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::GetModelingAssistance(Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceRequest, System.Threading.CancellationToken, Microsoft.PowerBI.Modeling.Contracts.DataModel.IDataModelHostSettings, Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService)",
+                    "token": "0x0a001775"
+                  }
+                ],
+                "code_size": 51,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 9,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::powerBISettings",
+                    "token": "0x04001b8b"
+                  },
+                  {
+                    "offset": 21,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 35,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "2174b5225bb48740e34e465f9979f83f726ae4c98960e0262d3aec7aedbcd927",
+                "il_shape_hash": "99a8591c889b4ce70b787c872e5ce9a57fa00faad53d24d992a5e0ccf5bbf735",
+                "init_locals": true,
+                "instruction_count": 23,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+                  "Microsoft.PowerBI.Modeling.Contracts.DataModel.IDataModelHostSettings",
+                  "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                ],
+                "max_stack": 6,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetModelingAssistance(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceRequest, System.Threading.CancellationToken):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "GetModelingAssistance",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "modelingAssistanceRequest",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceRequest"
+                },
+                {
+                  "name": "cancellationToken",
+                  "type": "System.Threading.CancellationToken"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceResult>",
+              "rva": 533276,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceResult> GetModelingAssistance(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.ModelingAssistanceRequest modelingAssistanceRequest, System.Threading.CancellationToken cancellationToken)",
+              "token": "0x060036ea",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 16,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::ExecuteDataQueries(Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.DataQueries, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService)",
+                    "token": "0x0a001776"
+                  }
+                ],
+                "code_size": 37,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 9,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "26c50951bbd6a8074d8dea7dbbc466335f25f96ba72c89ed7cd4114a4e91b962",
+                "il_shape_hash": "2fb2e7ac6954e2cefac9f3fd00bc0f5dc5c4bb8fe429ce00d120e020a2fd5850",
+                "init_locals": true,
+                "instruction_count": 17,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+                  "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                ],
+                "max_stack": 4,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::ExecuteDataQueries(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.DataQueries):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.DataQueriesResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "ExecuteDataQueries",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "dataQueries",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.DataQueries"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.DataQueriesResult>",
+              "rva": 533340,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.DataQueriesResult> ExecuteDataQueries(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.DataQueries dataQueries)",
+              "token": "0x060036eb",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 16,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 30,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.IModelingEngine::GetServicePingTime(Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService)",
+                    "token": "0x0a001777"
+                  }
+                ],
+                "code_size": 36,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 9,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingEngine",
+                    "token": "0x04001b93"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "65ebdab2b439a499ce74e2262c1b68f0e5ce1d12da46e9fc1b064b22971e8508",
+                "il_shape_hash": "1332c11a26a04610bacf0e471f1d6217a12c98d45da63eb6eeab9d6515bad915",
+                "init_locals": true,
+                "instruction_count": 16,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+                  "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetServicePingTime(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):System.Threading.Tasks.Task<double>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "GetServicePingTime",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<double>",
+              "rva": 533392,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<double> GetServicePingTime(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036ec",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.RefreshPolicyUpdater::.ctor(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x060035cf"
+                  }
+                ],
+                "code_size": 7,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "tiny",
+                "il_hash": "70a11c4f3d68eeb280da4e0f01ee7d585cc7ed3c37c1ae488a35bd71cc05f692",
+                "il_shape_hash": "6000f63f9cdb926c0b8c981ddc40862ec288831bca2e444246e91448857b5a12",
+                "init_locals": false,
+                "instruction_count": 3,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::CreateRefreshPolicyUpdater(Microsoft.PowerBI.Client.Windows.Report):Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater",
+              "modifiers": [],
+              "name": "CreateRefreshPolicyUpdater",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater",
+              "rva": 533440,
+              "signature": "private Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IRefreshPolicyUpdater CreateRefreshPolicyUpdater(Microsoft.PowerBI.Client.Windows.Report report)",
+              "token": "0x060036ed",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 7,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Relationships.DesktopRelationshipLoadContextFactory::.ctor(System.Threading.SynchronizationContext, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService)",
+                    "token": "0x060036bd"
+                  }
+                ],
+                "code_size": 13,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::uiThreadContext",
+                    "token": "0x04001b8a"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "56183e10cbc5a5d8406881dcb9507040cb279b6c2f510d78452d206c3f9a700e",
+                "il_shape_hash": "d527c9a6ee2dfb1c813fb42a2be4bad21baefed5929306b3708c01c5da491bb2",
+                "init_locals": false,
+                "instruction_count": 5,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::CreateRelationshipLoadContextFactory(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService):Microsoft.PowerBI.Modeling.Engine.Relationships.IRelationshipLoadContextFactory",
+              "modifiers": [],
+              "name": "CreateRelationshipLoadContextFactory",
+              "params": [
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Engine.Relationships.IRelationshipLoadContextFactory",
+              "rva": 533448,
+              "signature": "private Microsoft.PowerBI.Modeling.Engine.Relationships.IRelationshipLoadContextFactory CreateRelationshipLoadContextFactory(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService)",
+              "token": "0x060036ee",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 8,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryServiceFactory::Create(string, Microsoft.PowerBI.Modeling.Contracts.Hosting.IModelTelemetryValuesProvider)",
+                    "token": "0x0a0004e9"
+                  },
+                  {
+                    "offset": 16,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 21,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 27,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingDocumentAdapter(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x060037c4"
+                  },
+                  {
+                    "offset": 50,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Loader.PowerQueryToModelSchemaSynchronizer::ApplyQuerySchemaToModel(Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IModelingQueryServices, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService, Microsoft.PowerBI.Modeling.Contracts.Hosting.IFeatureSwitchService, Microsoft.PowerBI.Modeling.Engine.Loader.IModelInput, Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope, bool, System.Func<string>)",
+                    "token": "0x0a001778"
+                  }
+                ],
+                "code_size": 56,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingTelemetryServiceFactory",
+                    "token": "0x04001b8c"
+                  },
+                  {
+                    "offset": 33,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::modelingQueryServices",
+                    "token": "0x04001b92"
+                  },
+                  {
+                    "offset": 40,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::featureSwitchService",
+                    "token": "0x04001b8f"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "5001c27e677ea31460051b238ad7d44c6a00bd0030c652200ac330548d8d5b5b",
+                "il_shape_hash": "1107581726fb0388b052a7a17a589b393887faa5bdb6ba915a3e08cb955b62f8",
+                "init_locals": true,
+                "instruction_count": 23,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                ],
+                "max_stack": 9,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::ApplyQuerySchemaToModel(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Engine.Loader.IModelInput, Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope, bool):Microsoft.PowerBI.Modeling.Engine.Loader.QueryToModelSyncResult",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "ApplyQuerySchemaToModel",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "modelInput",
+                  "type": "Microsoft.PowerBI.Modeling.Engine.Loader.IModelInput"
+                },
+                {
+                  "name": "modelChangeScope",
+                  "type": "Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope"
+                },
+                {
+                  "name": "requireFullDataRefresh",
+                  "type": "bool"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Engine.Loader.QueryToModelSyncResult",
+              "rva": 533464,
+              "signature": "public virtual sealed Microsoft.PowerBI.Modeling.Engine.Loader.QueryToModelSyncResult ApplyQuerySchemaToModel(Microsoft.PowerBI.Client.Windows.Report report, Microsoft.PowerBI.Modeling.Engine.Loader.IModelInput modelInput, Microsoft.PowerBI.Modeling.Engine.InternalContracts.IExtendedModelChangeScope modelChangeScope, bool requireFullDataRefresh)",
+              "token": "0x060036ef",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingDocumentAdapter(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x060037c4"
+                  },
+                  {
+                    "offset": 9,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::UpdateQueryOriginalNameToRuntimeIdMap(Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument, Microsoft.PowerBI.Modeling.Contracts.TwoWayDictionary<System.Guid, string>)",
+                    "token": "0x0a001779"
+                  },
+                  {
+                    "offset": 29,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 35,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::GetPersistedModelingState(Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession)",
+                    "token": "0x0a00176e"
+                  },
+                  {
+                    "offset": 40,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::SynchronizeUIModelingSession(Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState)",
+                    "token": "0x060053d1"
+                  }
+                ],
+                "code_size": 46,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "28c9de0641c90841515619d56bc15a1e0f1269347c07cab27e7428e4231efc31",
+                "il_shape_hash": "e56bc9c8fd22fca9b9cf0e9612cff91378ee0174ba6070a4a0d41d0f5c9244d0",
+                "init_locals": true,
+                "instruction_count": 18,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument",
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::UpdateQueryOriginalNameToRuntimeIdMap(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Contracts.TwoWayDictionary<System.Guid, string>):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "UpdateQueryOriginalNameToRuntimeIdMap",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "customOriginalNameToRuntimeId",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.TwoWayDictionary<System.Guid, string>"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 533532,
+              "signature": "public virtual sealed void UpdateQueryOriginalNameToRuntimeIdMap(Microsoft.PowerBI.Client.Windows.Report report, Microsoft.PowerBI.Modeling.Contracts.TwoWayDictionary<System.Guid, string> customOriginalNameToRuntimeId)",
+              "token": "0x060036f0",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToModelingDocumentAdapter(Microsoft.PowerBI.Client.Windows.Report)",
+                    "token": "0x060037c4"
+                  },
+                  {
+                    "offset": 9,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 20,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::UpdateCommitPointForLastSync(Microsoft.PowerBI.Modeling.Contracts.IModelingSession, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument)",
+                    "token": "0x0a00177a"
+                  }
+                ],
+                "code_size": 26,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "42f35de79fbfa41ea95b4ed070da22d6fc233ecf3b8f66e340cf2ec2d90dbda1",
+                "il_shape_hash": "5277c8f0bc82760120a6d3461433571eb3c0c49f6b009a643cfdb42e0019e086",
+                "init_locals": true,
+                "instruction_count": 10,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::UpdateCommitPointForLastSync(Microsoft.PowerBI.Client.Windows.Report):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "UpdateCommitPointForLastSync",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 533592,
+              "signature": "public virtual sealed void UpdateCommitPointForLastSync(Microsoft.PowerBI.Client.Windows.Report report)",
+              "token": "0x060036f1",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 7,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession::DiscardPendingConceptualSchemaSettings()",
+                    "token": "0x0a00177b"
+                  },
+                  {
+                    "offset": 20,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 26,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::GetPersistedModelingState(Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession)",
+                    "token": "0x0a00176e"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::SynchronizeUIModelingSession(Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState)",
+                    "token": "0x060053d1"
+                  }
+                ],
+                "code_size": 37,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "831042e60823759046225666475b2d9f8054f9635eb29d2759cf94315fc4dc5f",
+                "il_shape_hash": "29f0d977e51b4b1b55375306d05206950393b0882d2150ba14e7c821d086d7d5",
+                "init_locals": true,
+                "instruction_count": 13,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::DiscardPendingConceptualSchemaSettings(Microsoft.PowerBI.Client.Windows.Report):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "DiscardPendingConceptualSchemaSettings",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 533632,
+              "signature": "public virtual sealed void DiscardPendingConceptualSchemaSettings(Microsoft.PowerBI.Client.Windows.Report report)",
+              "token": "0x060036f2",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  },
+                  {
+                    "offset": 11,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession::RegisterPendingConceptualSchemaSettings(string, Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ConceptualSchemaSettings)",
+                    "token": "0x0a00177c"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Engine.Session.ModelingSessionExtensions::GetPersistedModelingState(Microsoft.PowerBI.Modeling.Contracts.IReadOnlyModelingSession)",
+                    "token": "0x0a00176e"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::SynchronizeUIModelingSession(Microsoft.PowerBI.Modeling.Contracts.PersistedModelingState)",
+                    "token": "0x060053d1"
+                  }
+                ],
+                "code_size": 29,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "45f7ee01cb992246b96b3e37d5c400afc3ade556dc794412d67c9fb87fd7e7e6",
+                "il_shape_hash": "90f97ff62633a36d7ca1a50956b407ca43cac59e9899a50c23d2c776b79de913",
+                "init_locals": true,
+                "instruction_count": 13,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::RegisterPendingConceptualSchemaSettings(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, string, Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ConceptualSchemaSettings):void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "RegisterPendingConceptualSchemaSettings",
+              "params": [
+                {
+                  "name": "database",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                },
+                {
+                  "name": "queryName",
+                  "type": "string"
+                },
+                {
+                  "name": "settings",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ConceptualSchemaSettings"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 533684,
+              "signature": "public virtual sealed void RegisterPendingConceptualSchemaSettings(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase database, string queryName, Microsoft.PowerBI.Modeling.Contracts.AnalysisServices.ConceptualSchemaSettings settings)",
+              "token": "0x060036f3",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::Create()",
+                    "token": "0x0a0005e1"
+                  },
+                  {
+                    "offset": 106,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::Start(ref !!0)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38>",
+                    "token": "0x2b000604"
+                  },
+                  {
+                    "offset": 118,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::get_Task()",
+                    "token": "0x0a0005e3"
+                  }
+                ],
+                "code_size": 124,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::<>t__builder",
+                    "token": "0x04003e5f"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::<>4__this",
+                    "token": "0x04003e60"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::report",
+                    "token": "0x04003e62"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::schemaChangeRoutingHost",
+                    "token": "0x04003e61"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::change",
+                    "token": "0x04003e63"
+                  },
+                  {
+                    "offset": 48,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::cancellationToken",
+                    "token": "0x04003e64"
+                  },
+                  {
+                    "offset": 57,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::blockUI",
+                    "token": "0x04003e68"
+                  },
+                  {
+                    "offset": 66,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::rollBackChanges",
+                    "token": "0x04003e65"
+                  },
+                  {
+                    "offset": 75,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::rootActivityId",
+                    "token": "0x04003e69"
+                  },
+                  {
+                    "offset": 84,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::minimumModelSyncImpact",
+                    "token": "0x04003e66"
+                  },
+                  {
+                    "offset": 92,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::<>1__state",
+                    "token": "0x04003e5e"
+                  },
+                  {
+                    "offset": 99,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::<>t__builder",
+                    "token": "0x04003e5f"
+                  },
+                  {
+                    "offset": 113,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38::<>t__builder",
+                    "token": "0x04003e5f"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "e3102af180a59175193a5d2a8cc21d97ed42e15c5f332105237e0c87d1eb8885",
+                "il_shape_hash": "b92fd1db6344d2d8d825c41d9de0c25eea536047d44135928b7a8d40f91f11aa",
+                "init_locals": true,
+                "instruction_count": 41,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<RouteToLocalModel>d__38"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::RouteToLocalModel(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Contracts.ISchemaChangeRoutingHost, Microsoft.PowerBI.Modeling.Contracts.ModelChange, System.Threading.CancellationToken, bool, bool, string, Microsoft.PowerBI.Modeling.Contracts.ModelSyncImpact):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "RouteToLocalModel",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "schemaChangeRoutingHost",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.ISchemaChangeRoutingHost"
+                },
+                {
+                  "name": "change",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.ModelChange"
+                },
+                {
+                  "name": "cancellationToken",
+                  "type": "System.Threading.CancellationToken"
+                },
+                {
+                  "name": "blockUI",
+                  "type": "bool"
+                },
+                {
+                  "name": "rollBackChanges",
+                  "type": "bool"
+                },
+                {
+                  "name": "rootActivityId",
+                  "type": "string"
+                },
+                {
+                  "name": "minimumModelSyncImpact",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.ModelSyncImpact"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "rva": 533728,
+              "signature": "public virtual sealed System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult> RouteToLocalModel(Microsoft.PowerBI.Client.Windows.Report report, Microsoft.PowerBI.Modeling.Contracts.ISchemaChangeRoutingHost schemaChangeRoutingHost, Microsoft.PowerBI.Modeling.Contracts.ModelChange change, System.Threading.CancellationToken cancellationToken, bool blockUI, bool rollBackChanges, string rootActivityId, Microsoft.PowerBI.Modeling.Contracts.ModelSyncImpact minimumModelSyncImpact)",
+              "token": "0x060036f4",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::Create()",
+                    "token": "0x0a0005e1"
+                  },
+                  {
+                    "offset": 88,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::Start(ref !!0)<Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39>",
+                    "token": "0x2b000605"
+                  },
+                  {
+                    "offset": 100,
+                    "opcode": "call",
+                    "target": "System.Runtime.CompilerServices.AsyncTaskMethodBuilder<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>::get_Task()",
+                    "token": "0x0a0005e3"
+                  }
+                ],
+                "code_size": 106,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 7,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::<>t__builder",
+                    "token": "0x04003e49"
+                  },
+                  {
+                    "offset": 15,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::<>4__this",
+                    "token": "0x04003e4a"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::report",
+                    "token": "0x04003e4b"
+                  },
+                  {
+                    "offset": 31,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::modelingSession",
+                    "token": "0x04003e4c"
+                  },
+                  {
+                    "offset": 39,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::currentModelVersion",
+                    "token": "0x04003e4d"
+                  },
+                  {
+                    "offset": 48,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::mashupDocument",
+                    "token": "0x04003e4e"
+                  },
+                  {
+                    "offset": 57,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::authoringChangeScopeProvider",
+                    "token": "0x04003e4f"
+                  },
+                  {
+                    "offset": 66,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::telemetryService",
+                    "token": "0x04003e50"
+                  },
+                  {
+                    "offset": 74,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::<>1__state",
+                    "token": "0x04003e48"
+                  },
+                  {
+                    "offset": 81,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::<>t__builder",
+                    "token": "0x04003e49"
+                  },
+                  {
+                    "offset": 95,
+                    "opcode": "ldflda",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39::<>t__builder",
+                    "token": "0x04003e49"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "e2f04b38923610c849af3fedfd82a79e3041e8d194c3245ec3e46d057d58b215",
+                "il_shape_hash": "fcd5c3c5ea9cc91d632174e65247a0ad804fd315951312882bcc51a99cbe4252",
+                "init_locals": true,
+                "instruction_count": 35,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<AddRemoteModelingFeatureTagIfApplicable>d__39"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::AddRemoteModelingFeatureTagIfApplicable(Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Contracts.IModelingSession, string, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument, Microsoft.PowerBI.Modeling.Contracts.IModelAuthoringChangeScopeProvider, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService):System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "modifiers": [],
+              "name": "AddRemoteModelingFeatureTagIfApplicable",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "modelingSession",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                },
+                {
+                  "name": "currentModelVersion",
+                  "type": "string"
+                },
+                {
+                  "name": "mashupDocument",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument"
+                },
+                {
+                  "name": "authoringChangeScopeProvider",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.IModelAuthoringChangeScopeProvider"
+                },
+                {
+                  "name": "telemetryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult>",
+              "rva": 533864,
+              "signature": "private System.Threading.Tasks.Task<Microsoft.PowerBI.Modeling.Contracts.ModelChangeResult> AddRemoteModelingFeatureTagIfApplicable(Microsoft.PowerBI.Client.Windows.Report report, Microsoft.PowerBI.Modeling.Contracts.IModelingSession modelingSession, string currentModelVersion, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingMashupDocument mashupDocument, Microsoft.PowerBI.Modeling.Contracts.IModelAuthoringChangeScopeProvider authoringChangeScopeProvider, Microsoft.PowerBI.Modeling.Contracts.Hosting.ITelemetryService telemetryService)",
+              "token": "0x060036f5",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 4,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 9,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::get_ServerName()",
+                    "token": "0x060053bc"
+                  },
+                  {
+                    "offset": 14,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Utilities.ConnectionStringExtensions::IsPowerBIAS(string)",
+                    "token": "0x06004e5b"
+                  },
+                  {
+                    "offset": 22,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 27,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::get_DataModel()",
+                    "token": "0x060053cc"
+                  },
+                  {
+                    "offset": 32,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.DataModel.IDataModel::get_FeatureTags()",
+                    "token": "0x0a00177d"
+                  },
+                  {
+                    "offset": 51,
+                    "opcode": "ldftn",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c::<GenerateRemoteModelingFeatureTagSchemaChangeIfApplicable>b__40_0(Microsoft.PowerBI.Modeling.Contracts.FeatureTag)",
+                    "token": "0x060063b6"
+                  },
+                  {
+                    "offset": 57,
+                    "opcode": "newobj",
+                    "target": "System.Func<Microsoft.PowerBI.Modeling.Contracts.FeatureTag, bool>::.ctor(object, nint)",
+                    "token": "0x0a00177e"
+                  },
+                  {
+                    "offset": 68,
+                    "opcode": "call",
+                    "target": "System.Linq.Enumerable::Any(System.Collections.Generic.IEnumerable<!!0>, System.Func<!!0, bool>)<Microsoft.PowerBI.Modeling.Contracts.FeatureTag>",
+                    "token": "0x2b000606"
+                  },
+                  {
+                    "offset": 76,
+                    "opcode": "newobj",
+                    "target": "System.Collections.Generic.List<Microsoft.PowerBI.Modeling.Contracts.FeatureTag>::.ctor()",
+                    "token": "0x0a00177f"
+                  },
+                  {
+                    "offset": 83,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Generic.List<Microsoft.PowerBI.Modeling.Contracts.FeatureTag>::Add(!0)",
+                    "token": "0x0a001780"
+                  },
+                  {
+                    "offset": 88,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Modeling.Contracts.SchemaChangeBuilder::AddFeatureTagsUsedForModelTraits(System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.FeatureTag>)",
+                    "token": "0x0a001781"
+                  }
+                ],
+                "code_size": 98,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 37,
+                    "opcode": "ldsfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c::<>9__40_0",
+                    "token": "0x04003e21"
+                  },
+                  {
+                    "offset": 46,
+                    "opcode": "ldsfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c::<>9",
+                    "token": "0x04003e1b"
+                  },
+                  {
+                    "offset": 63,
+                    "opcode": "stsfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost/<>c::<>9__40_0",
+                    "token": "0x04003e21"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "2c8f4e78f434e52f4310fc511d5b651579c84481816a480d65e0e5f204d4eda9",
+                "il_shape_hash": "0a9517309baaa5edaf1186f6e3581400feafb6e89a9861f9732bc4e0f154ffa6",
+                "init_locals": true,
+                "instruction_count": 34,
+                "locals": [],
+                "max_stack": 4,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GenerateRemoteModelingFeatureTagSchemaChangeIfApplicable(Microsoft.PowerBI.Client.Windows.Report, ref Microsoft.PowerBI.Modeling.Contracts.ISchemaChange):bool",
+              "modifiers": [],
+              "name": "GenerateRemoteModelingFeatureTagSchemaChangeIfApplicable",
+              "params": [
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "remoteModelingFeatureTag",
+                  "type": "ref Microsoft.PowerBI.Modeling.Contracts.ISchemaChange"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "bool",
+              "rva": 533984,
+              "signature": "private bool GenerateRemoteModelingFeatureTagSchemaChangeIfApplicable(Microsoft.PowerBI.Client.Windows.Report report, ref Microsoft.PowerBI.Modeling.Contracts.ISchemaChange remoteModelingFeatureTag)",
+              "token": "0x060036f6",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Report::get_AnalysisServicesDatabase()",
+                    "token": "0x060013c5"
+                  },
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::GetCurrentCapabilities()",
+                    "token": "0x060053e0"
+                  },
+                  {
+                    "offset": 11,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IModelCapabilities::get_CanRecoverFromConnectionLoss()",
+                    "token": "0x06005452"
+                  },
+                  {
+                    "offset": 25,
+                    "opcode": "newobj",
+                    "target": "Microsoft.PowerBI.Client.Windows.PowerBIService.RemoteModelingConnectionException::.ctor(string, System.Exception, Microsoft.PowerBI.Query.Contracts.ErrorSource)",
+                    "token": "0x06002942"
+                  }
+                ],
+                "code_size": 32,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "tiny",
+                "il_hash": "705160d34c9f8a213ff4292a84f15b02f57cee1dc767bf78177f6a25698929d9",
+                "il_shape_hash": "b33623516ac692fa89f001a2afe90b42455951f34b27ed04a06c73272ed328a0",
+                "init_locals": false,
+                "instruction_count": 11,
+                "locals": [],
+                "max_stack": 8,
+                "strings": [
+                  "Loss of connection to remote model"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::ThrowRemoteModelingConnectionExceptionIfApplicable(Microsoft.AnalysisServices.ConnectionException, Microsoft.PowerBI.Client.Windows.Report):void",
+              "modifiers": [],
+              "name": "ThrowRemoteModelingConnectionExceptionIfApplicable",
+              "params": [
+                {
+                  "name": "ex",
+                  "type": "Microsoft.AnalysisServices.ConnectionException"
+                },
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 534094,
+              "signature": "private void ThrowRemoteModelingConnectionExceptionIfApplicable(Microsoft.AnalysisServices.ConnectionException ex, Microsoft.PowerBI.Client.Windows.Report report)",
+              "token": "0x060036f7",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 24,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::DiscardAllSessions(System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>)",
+                    "token": "0x060036fb"
+                  }
+                ],
+                "code_size": 30,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  },
+                  {
+                    "offset": 9,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  },
+                  {
+                    "offset": 17,
+                    "opcode": "stfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "604d19f19a552112827ffed87477639a9261b0f2999d5f7086f83d5f72935872",
+                "il_shape_hash": "149416c065860ee5f0069affb2c7443d4a8bf2bb3a46fc43c24ea30338f32eca",
+                "init_locals": true,
+                "instruction_count": 13,
+                "locals": [
+                  "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>"
+                ],
+                "max_stack": 2,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::Dispose():void",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "Dispose",
+              "params": [],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 534128,
+              "signature": "public virtual sealed void Dispose()",
+              "token": "0x060036f8",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase)",
+                    "token": "0x060036fa"
+                  }
+                ],
+                "code_size": 8,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "tiny",
+                "il_hash": "e4daebfaa70df06c748e7f6feca4bede88d32e373d464470d71c8eef1d799341",
+                "il_shape_hash": "a1f964a6ab701763fdb634caa4ff8ccde85c659fb16cd74ede2bb398cbd6c7f8",
+                "init_locals": false,
+                "instruction_count": 4,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+              "modifiers": [
+                "virtual",
+                "sealed",
+                "newslot"
+              ],
+              "name": "GetSession",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+              "rva": 534170,
+              "signature": "public virtual sealed Microsoft.PowerBI.Modeling.Contracts.IModelingSession GetSession(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036f9",
+              "visibility": "public"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 9,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::TryGetValue(!0, ref !1)",
+                    "token": "0x0a00176d"
+                  },
+                  {
+                    "offset": 19,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::Assert(bool, string)",
+                    "token": "0x0a00098c"
+                  }
+                ],
+                "code_size": 26,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::dbToSessionMap",
+                    "token": "0x04001b96"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "7587afcfb1e2b535e94680a808801c7a7d81461d2eb474a4bfa064511e182857",
+                "il_shape_hash": "84fadaf60fbb466272a774a935f47906413cd2831f582d40f384137acf17a553",
+                "init_locals": true,
+                "instruction_count": 9,
+                "locals": [
+                  "Microsoft.PowerBI.Modeling.Contracts.IModelingSession"
+                ],
+                "max_stack": 3,
+                "strings": [
+                  "A modeling session should exist to be used."
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+              "modifiers": [],
+              "name": "GetSessionInternal",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "Microsoft.PowerBI.Modeling.Contracts.IModelingSession",
+              "rva": 534180,
+              "signature": "private Microsoft.PowerBI.Modeling.Contracts.IModelingSession GetSessionInternal(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036fa",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 1,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::GetEnumerator()",
+                    "token": "0x0a001782"
+                  },
+                  {
+                    "offset": 10,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>>::get_Current()",
+                    "token": "0x0a001783"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "call",
+                    "target": "System.Collections.Generic.KeyValuePair<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::get_Value()",
+                    "token": "0x0a001784"
+                  },
+                  {
+                    "offset": 23,
+                    "opcode": "callvirt",
+                    "target": "System.IDisposable::Dispose()",
+                    "token": "0x0a000028"
+                  },
+                  {
+                    "offset": 29,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.IEnumerator::MoveNext()",
+                    "token": "0x0a00002c"
+                  },
+                  {
+                    "offset": 42,
+                    "opcode": "callvirt",
+                    "target": "System.IDisposable::Dispose()",
+                    "token": "0x0a000028"
+                  },
+                  {
+                    "offset": 49,
+                    "opcode": "callvirt",
+                    "target": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>::Clear()",
+                    "token": "0x0a001785"
+                  }
+                ],
+                "code_size": 55,
+                "exception_clauses": [
+                  {
+                    "class_token_or_filter": 0,
+                    "handler_length": 10,
+                    "handler_offset": 38,
+                    "kind": "finally",
+                    "try_length": 31,
+                    "try_offset": 7
+                  }
+                ],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "8f4846c889381785b9c0a5cd0591ebbc3991b694e9dec7a396986f6ce7d0de2f",
+                "il_shape_hash": "62be2768e20b2934689fd3dbb0791b34170717d57ba6c22dad207b73cd499a73",
+                "init_locals": true,
+                "instruction_count": 22,
+                "locals": [
+                  "System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>>",
+                  "System.Collections.Generic.KeyValuePair<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>"
+                ],
+                "max_stack": 1,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::DiscardAllSessions(System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>):void",
+              "modifiers": [],
+              "name": "DiscardAllSessions",
+              "params": [
+                {
+                  "name": "sessionMap",
+                  "type": "System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession>"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 534220,
+              "signature": "private void DiscardAllSessions(System.Collections.Concurrent.ConcurrentDictionary<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase, Microsoft.PowerBI.Modeling.Contracts.IModelingSession> sessionMap)",
+              "token": "0x060036fb",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Shared.Contracts::AssertValue(!!0, string)<Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase>",
+                    "token": "0x2b000603"
+                  },
+                  {
+                    "offset": 12,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase::GetCurrentCapabilities()",
+                    "token": "0x060053e0"
+                  },
+                  {
+                    "offset": 19,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IModelCapabilities::get_SupportsQueryLoad()",
+                    "token": "0x06005442"
+                  },
+                  {
+                    "offset": 27,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IModelCapabilities::get_SupportsModelChanges()",
+                    "token": "0x06005443"
+                  }
+                ],
+                "code_size": 35,
+                "exception_clauses": [],
+                "field_accesses": [],
+                "header": "fat",
+                "il_hash": "08ed4e223a4a0c91dccec1d41b15416d3a129cf4a44b612ee9ea46a66c3d4199",
+                "il_shape_hash": "b56437a0153e84a816ac91d947aa4972692fb50d7ebb1a5c103d5db5e5f337b3",
+                "init_locals": true,
+                "instruction_count": 14,
+                "locals": [
+                  "Microsoft.PowerBI.Client.Windows.AnalysisServices.IModelCapabilities"
+                ],
+                "max_stack": 2,
+                "strings": [
+                  "analysisServicesDatabase"
+                ]
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::SupportsModelingChanges(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase):bool",
+              "modifiers": [],
+              "name": "SupportsModelingChanges",
+              "params": [
+                {
+                  "name": "analysisServicesDatabase",
+                  "type": "Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "bool",
+              "rva": 534304,
+              "signature": "private bool SupportsModelingChanges(Microsoft.PowerBI.Client.Windows.AnalysisServices.IAnalysisServicesDatabase analysisServicesDatabase)",
+              "token": "0x060036fc",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 6,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Shared.IPowerBISettings::get_IsCompositeModelsEnabled()",
+                    "token": "0x0a000812"
+                  },
+                  {
+                    "offset": 18,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.StorageModeHelpers::CheckCompositeModelsSecurityFlag(Microsoft.PowerBI.Client.Windows.Report, bool, bool, Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.PowerBI.Client.Windows.Services.IUIBlockingService)",
+                    "token": "0x060036a2"
+                  },
+                  {
+                    "offset": 26,
+                    "opcode": "newobj",
+                    "target": "System.OperationCanceledException::.ctor()",
+                    "token": "0x0a001786"
+                  }
+                ],
+                "code_size": 33,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 1,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::powerBISettings",
+                    "token": "0x04001b8b"
+                  }
+                ],
+                "header": "tiny",
+                "il_hash": "c73bf26ec819cfd8ddf503742c07e63b5458b2b994c03110cdd00a50790f52f7",
+                "il_shape_hash": "ba61f75563a6c78f8c6eb49214c792760698ca1cef439dc6dd99ddbc4e30231f",
+                "init_locals": false,
+                "instruction_count": 15,
+                "locals": [],
+                "max_stack": 8,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::VerifyUserConsentsToCompositeModels(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.PowerBI.Client.Windows.Report, bool):void",
+              "modifiers": [],
+              "name": "VerifyUserConsentsToCompositeModels",
+              "params": [
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                },
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "hasQueriesToLoad",
+                  "type": "bool"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 534351,
+              "signature": "private void VerifyUserConsentsToCompositeModels(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, Microsoft.PowerBI.Client.Windows.Report report, bool hasQueriesToLoad)",
+              "token": "0x060036fd",
+              "visibility": "private"
+            },
+            {
+              "body": {
+                "calls": [
+                  {
+                    "offset": 2,
+                    "opcode": "call",
+                    "target": "System.Linq.Enumerable::Any(System.Collections.Generic.IEnumerable<!!0>)<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery>",
+                    "token": "0x2b000607"
+                  },
+                  {
+                    "offset": 12,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.ModelingQueryConversions::ToMashupQueries(System.Collections.Generic.IEnumerable<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery>)",
+                    "token": "0x060037c2"
+                  },
+                  {
+                    "offset": 17,
+                    "opcode": "call",
+                    "target": "Microsoft.PowerBI.Client.Windows.PowerBIQueryExtensions::WithStorageModeUndefined(System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>)",
+                    "token": "0x0600138d"
+                  },
+                  {
+                    "offset": 29,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Shared.IPowerBISettings::get_IsCompositeModelsEnabled()",
+                    "token": "0x0a000812"
+                  },
+                  {
+                    "offset": 37,
+                    "opcode": "call",
+                    "target": "System.Linq.Enumerable::Any(System.Collections.Generic.IEnumerable<!!0>)<Microsoft.Mashup.Host.Document.Model.Query>",
+                    "token": "0x2b0001bd"
+                  },
+                  {
+                    "offset": 52,
+                    "opcode": "callvirt",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.IQueryStorageModeResolver::TrySetStorageMode(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>, Microsoft.PowerBI.Client.Windows.Report, Microsoft.PowerBI.Modeling.Contracts.Evaluation.ILoadToModelQueryEvaluationService, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService)",
+                    "token": "0x0600355d"
+                  },
+                  {
+                    "offset": 60,
+                    "opcode": "newobj",
+                    "target": "System.OperationCanceledException::.ctor()",
+                    "token": "0x0a001786"
+                  }
+                ],
+                "code_size": 67,
+                "exception_clauses": [],
+                "field_accesses": [
+                  {
+                    "offset": 24,
+                    "opcode": "ldfld",
+                    "target": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::powerBISettings",
+                    "token": "0x04001b8b"
+                  }
+                ],
+                "header": "fat",
+                "il_hash": "fa7163a9963ab569a876689c3d8854bcd8bba7c8d4c80a5f7a9d57a9bbef7e2f",
+                "il_shape_hash": "f991b9c11167e40a21ecb34c891415a628895510222e5f56e6270a78c292b906",
+                "init_locals": true,
+                "instruction_count": 27,
+                "locals": [
+                  "System.Collections.Generic.IEnumerable<Microsoft.Mashup.Host.Document.Model.Query>"
+                ],
+                "max_stack": 6,
+                "strings": []
+              },
+              "code_type": "il",
+              "generic_params": [],
+              "internal_call": false,
+              "key": "Microsoft.PowerBI.Client.Windows.Modeling.Hosting.DesktopModelingHost::EnsureQueriesHaveExplicitStorageMode(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.PowerBI.Modeling.Contracts.Evaluation.ILoadToModelQueryEvaluationService, Microsoft.PowerBI.Client.Windows.Modeling.IQueryStorageModeResolver, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService, Microsoft.PowerBI.Client.Windows.Report, System.Collections.Generic.IReadOnlyList<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery>):void",
+              "modifiers": [],
+              "name": "EnsureQueriesHaveExplicitStorageMode",
+              "params": [
+                {
+                  "name": "windowService",
+                  "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+                },
+                {
+                  "name": "queryEvaluationService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.Evaluation.ILoadToModelQueryEvaluationService"
+                },
+                {
+                  "name": "storageModeResolver",
+                  "type": "Microsoft.PowerBI.Client.Windows.Modeling.IQueryStorageModeResolver"
+                },
+                {
+                  "name": "mashupDiscoveryService",
+                  "type": "Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService"
+                },
+                {
+                  "name": "report",
+                  "type": "Microsoft.PowerBI.Client.Windows.Report"
+                },
+                {
+                  "name": "queriesRequiringStorageMode",
+                  "type": "System.Collections.Generic.IReadOnlyList<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery>"
+                }
+              ],
+              "pinvoke": false,
+              "return_type": "void",
+              "rva": 534388,
+              "signature": "private void EnsureQueriesHaveExplicitStorageMode(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, Microsoft.PowerBI.Modeling.Contracts.Evaluation.ILoadToModelQueryEvaluationService queryEvaluationService, Microsoft.PowerBI.Client.Windows.Modeling.IQueryStorageModeResolver storageModeResolver, Microsoft.PowerBI.Modeling.Contracts.MashupQuery.IMashupDiscoveryService mashupDiscoveryService, Microsoft.PowerBI.Client.Windows.Report report, System.Collections.Generic.IReadOnlyList<Microsoft.PowerBI.Modeling.Contracts.MashupQuery.ModelingQuery> queriesRequiringStorageMode)",
+              "token": "0x060036fe",
+              "visibility": "private"
+            }
+          ],
+          "name": "DesktopModelingHost",
+          "token": "0x020005ac"
+        }
+      ],
+      "list": "types",
+      "offset": 0,
+      "total": 1
+    }
+  },
+  "summary": "Part of managed_members_list evidence (page).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": [
+    "ev_68aa9de107bb8116c69e63719b5ba5cf5ef5aba1e8426a9a85786223598dc599"
+  ]
+}

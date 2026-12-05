@@ -1,0 +1,10 @@
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\arboard/4d6f7bf60c6373c4\out\arboard-4d6f7bf60c6373c4.d: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\arboard/4d6f7bf60c6373c4\out\libarboard-4d6f7bf60c6373c4.rlib: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\arboard/4d6f7bf60c6373c4\out\libarboard-4d6f7bf60c6373c4.rmeta: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs:

@@ -1,0 +1,3 @@
+# Handoff
+
+Deep pass for files is done. PBIDesktop.exe has 0 native functions. msasxpress.dll exports were read: it is a 64 KB Xpress codec with magic 0x53E7C0DE. msmdsrv.exe FUN_100681260 and FUN_100714750 give the XPress9 ABF layout: a 0x66-byte header, then blocks of {u32 orig ≤ 2 MB, u32 compr in 1..=4 MB} followed by the data. app/src/pbix.rs abf_blocks walks the blocks and checks them (test plus a real pbix: 2 blocks, 4.0 MB). MECHANICS.md and mechanics.json (65 values) are updated. Next possible step: rebuild the XPress9 decoder itself (FUN_100649330 inside msmdsrv) to read the real tables. It is large. Batches 2-4 still wait for the person's OK. Unknowns unk_7df5… and unk_88de… are still open.

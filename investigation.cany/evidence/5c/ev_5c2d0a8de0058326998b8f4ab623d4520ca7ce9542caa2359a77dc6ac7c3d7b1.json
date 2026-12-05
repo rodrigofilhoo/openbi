@@ -1,0 +1,45 @@
+{
+  "id": "ev_5c2d0a8de0058326998b8f4ab623d4520ca7ce9542caa2359a77dc6ac7c3d7b1",
+  "subject": {
+    "kind": "pe",
+    "sha256": "f71b381764721eed28bd731240ea22528f922f01efc23f11744b26cad23fd3c7",
+    "name": "msmdsrv.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x100714750"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x100714750",
+    "function": "FUN_100714750",
+    "pseudo_code": "\r\nvoid FUN_100714750(longlong param_1,int *param_2,undefined8 param_3,longlong param_4,\r\n                  undefined8 *param_5,undefined8 *param_6,longlong *param_7)\r\n\r\n{\r\n  int iVar1;\r\n  undefined8 uVar2;\r\n  undefined1 auStack_c8 [32];\r\n  char *local_a8;\r\n  char *local_a0;\r\n  undefined4 local_98;\r\n  int *local_88;\r\n  int *local_80;\r\n  undefined8 *local_78;\r\n  uint *local_70;\r\n  undefined8 *local_68;\r\n  int local_60;\r\n  uint local_5c;\r\n  uint local_58;\r\n  uint local_54;\r\n  uint local_50 [2];\r\n  ulonglong local_48;\r\n  \r\n  local_48 = DAT_10419e640 ^ (ulonglong)auStack_c8;\r\n  local_60 = 0;\r\n  *param_7 = 0;\r\n  local_88 = param_2;\r\n  local_60 = FUN_100a784e0(param_1 + 0x20,&local_58,8,&local_5c);\r\n  if (local_60 < 0) {\r\n    local_88 = &local_60;\r\n    FUN_100632980(&local_88);\r\n  }\r\n  else {\r\n    if (local_60 == 1) {\r\n      FUN_1023d2080(&local_80,8,local_5c);\r\n                    /* WARNING: Subroutine does not return */\r\n      _CxxThrowException(&local_80,(ThrowInfo *)&DAT_102e513b8);\r\n    }\r\n    *param_7 = *param_7 + (ulonglong)local_5c;\r\n    if (((local_54 == 0) || ((ulonglong)param_5[1] < (ulonglong)local_54)) ||\r\n       ((ulonglong)param_6[1] < (ulonglong)local_58)) {\r\n      local_98 = 0x3f80;\r\n      local_a0 = \"\\\\Sql\\\\Picasso\\\\Engine\\\\src\\\\px\\\\srv\\\\pxdispatch.cpp\";\r\n      local_a8 = \"PCASTDDLRootImageLoad::ReadDecompressWritePage\";\r\n      FUN_100407b70(0xc1000000,2,L\"%S in %S [%S @ %d]\",\r\n                    \"Condition failed: comprInfo.uiComprSize > 0 && comprInfo.uiComprSize <= static_cast<uint64_t>(in_rCompressedPage.size()) && comprInfo.uiOrigSize <= static_cast<uint64_t>(in_rDecompressedPage.size())\"\r\n                   );\r\n                    /* WARNING: Subroutine does not return */\r\n      FUN_1023d2a90(L\"\\\\Sql\\\\Picasso\\\\Engine\\\\src\\\\px\\\\srv\\\\pxdispatch.cpp\",0x3f80,\r\n                    L\"PCASTDDLRootImageLoad::ReadDecompressWritePage\");\r\n    }\r\n    local_60 = FUN_100a784e0(param_1 + 0x20,*param_5,(ulonglong)local_54,&local_5c);\r\n    if (local_60 < 0) {\r\n      local_88 = &local_60;\r\n      FUN_100632980(&local_88);\r\n    }\r\n    else {\r\n      if (local_60 == 1) {\r\n        FUN_1023d1fa0(&local_80,local_54,local_5c);\r\n                    /* WARNING: Subroutine does not return */\r\n        _CxxThrowException(&local_80,(ThrowInfo *)&DAT_102e513b8);\r\n      }\r\n      *param_7 = *param_7 + (ulonglong)local_5c;\r\n      local_80 = local_88;\r\n      local_70 = &local_58;\r\n      local_78 = param_5;\r\n      local_68 = param_6;\r\n      iVar1 = FUN_100649330(&local_80);\r\n      if (iVar1 < 0) {\r\n        uVar2 = FUN_100579a00(param_3);\r\n        FUN_1023d2200(&local_80,uVar2);\r\n                    /* WARNING: Subroutine does not return */\r\n        _CxxThrowException(&local_80,(ThrowInfo *)&DAT_102e513b8);\r\n      }\r\n      local_60 = FUN_100a78760(param_4 + 0x20,*param_6,local_58,local_50);\r\n      if (local_60 < 0) {\r\n        local_88 = &local_60;\r\n        FUN_100632980(&local_88);\r\n      }\r\n      else if (local_50[0] != local_58) {\r\n        local_98 = 0x3f8f;\r\n        local_a0 = \"\\\\Sql\\\\Picasso\\\\Engine\\\\src\\\\px\\\\srv\\\\pxdispatch.cpp\";\r\n        local_a8 = \"PCASTDDLRootImageLoad::ReadDecompressWritePage\";\r\n        FUN_100407b70(0xc1000000,2,L\"%S in %S [%S @ %d]\",\r\n                      \"Condition failed: cbWritten == comprInfo.uiOrigSize\");\r\n                    /* WARNING: Subroutine does not return */\r\n        FUN_1023d2a90(L\"\\\\Sql\\\\Picasso\\\\Engine\\\\src\\\\px\\\\srv\\\\pxdispatch.cpp\",0x3f8f,\r\n                      L\"PCASTDDLRootImageLoad::ReadDecompressWritePage\");\r\n      }\r\n    }\r\n  }\r\n  FUN_100401000(local_48 ^ (ulonglong)auStack_c8);\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_100714750(longlong param_1,int *param_2,undefined8 param_3,longlong param_4,undefined8 *param_5,undefined8 *param_6,longlong *param_7);"
+  },
+  "summary": "Pseudo-C for FUN_100714750 from the Deep engine (95 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x100714750"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

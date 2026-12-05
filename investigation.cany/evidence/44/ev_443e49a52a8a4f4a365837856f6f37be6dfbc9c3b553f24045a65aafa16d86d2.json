@@ -1,0 +1,3621 @@
+{
+  "id": "ev_443e49a52a8a4f4a365837856f6f37be6dfbc9c3b553f24045a65aafa16d86d2",
+  "subject": {
+    "kind": "managed",
+    "sha256": "b54ab4698fda8cb6125c0cf344d020c12fcd37dbbcd7ccfdeb292023f3bf8d5c",
+    "name": "Microsoft.PowerBI.Client.Windows.dll"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "fields": [
+        "name",
+        "size"
+      ],
+      "kind": "rows",
+      "limit": 900,
+      "list": "manifest_resources"
+    },
+    "source": {
+      "evidence_id": "ev_0ade604b2211812c3fdc72ca071fb3b382c3558bc7977c7d545c5a5c69952e9b",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 890,
+      "next_offset": null,
+      "status": "page",
+      "total": 890
+    },
+    "from_evidence": "ev_0ade604b2211812c3fdc72ca071fb3b382c3558bc7977c7d545c5a5c69952e9b",
+    "from_tool": "managed_assembly_show",
+    "shown": {
+      "items": [
+        {
+          "name": "Microsoft.PowerBI.Client.Windows.Diagnostics.HiddenErrors.HiddenErrorDialog.resources",
+          "size": 180
+        },
+        {
+          "name": "Microsoft.PowerBI.Client.Windows.PowerBIDefaultThemeImages.resources",
+          "size": 168418
+        },
+        {
+          "name": "Microsoft.PowerBI.Client.Windows.PowerBIHighContrastImages.resources",
+          "size": 6643
+        },
+        {
+          "name": "Microsoft.PowerBI.Client.Windows.PowerBIStringResources.resources",
+          "size": 191859
+        },
+        {
+          "name": "floatingdialog/kobrowserdialog/kobrowserdialog.htm",
+          "size": 3870
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.htm",
+          "size": 4449
+        },
+        {
+          "name": "web/views/navigator/liveconnectnavigatorfloatingdialog.htm",
+          "size": 9141
+        },
+        {
+          "name": "web/views/navigator/powerbiservicenavigatorfloatingdialog.htm",
+          "size": 9299
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.html",
+          "size": 1004
+        },
+        {
+          "name": "floatingdialog/kobrowserdialog/kobrowserdialogframe.pht",
+          "size": 2145
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialogbodytemplate.pht",
+          "size": 697
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialogbodytemplate.pht",
+          "size": 1653
+        },
+        {
+          "name": "web/views/floatingdialog/analysisserviceslivepropertiesdialog.pht",
+          "size": 1485
+        },
+        {
+          "name": "web/views/floatingdialog/autorecoveredfilesdialog.pht",
+          "size": 831
+        },
+        {
+          "name": "web/views/floatingdialog/autorecoverykeepordeletedialog.pht",
+          "size": 297
+        },
+        {
+          "name": "web/views/floatingdialog/cloudstartdialogleftbartemplate.pht",
+          "size": 2406
+        },
+        {
+          "name": "web/views/floatingdialog/cloudstartdialogrightpanetemplate.pht",
+          "size": 8494
+        },
+        {
+          "name": "web/views/floatingdialog/directqueryconnectionsettingsdialogbodytemplate.pht",
+          "size": 531
+        },
+        {
+          "name": "web/views/floatingdialog/disabledregionalsettingswithreportlocaletemplate.pht",
+          "size": 1404
+        },
+        {
+          "name": "web/views/floatingdialog/disabledtelemetryerrordialog.pht",
+          "size": 749
+        },
+        {
+          "name": "web/views/floatingdialog/enteremaildialog.pht",
+          "size": 3411
+        },
+        {
+          "name": "web/views/floatingdialog/exporttemplatedialogbodytemplate.pht",
+          "size": 163
+        },
+        {
+          "name": "web/views/floatingdialog/feedbackvalueapprovaldialog.pht",
+          "size": 3511
+        },
+        {
+          "name": "web/views/floatingdialog/importcustomvisualsecuritywarningdialogbodytemplate.pht",
+          "size": 363
+        },
+        {
+          "name": "web/views/floatingdialog/kochoosegatewaydialogbodytemplate.pht",
+          "size": 276
+        },
+        {
+          "name": "web/views/floatingdialog/koemulateroledialogbodytemplate.pht",
+          "size": 1339
+        },
+        {
+          "name": "web/views/floatingdialog/koinstallpythondependenciesdialog.pht",
+          "size": 1272
+        },
+        {
+          "name": "web/views/floatingdialog/koinstallrdependenciesdialog.pht",
+          "size": 1380
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogauthenticationbrowsertemplate.pht",
+          "size": 787
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogautorecoverygrouptemplate.pht",
+          "size": 2190
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcachemanagementtemplate.pht",
+          "size": 2163
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcopilotsettingstemplate.pht",
+          "size": 1727
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcurrentfileautorecoverygrouptemplate.pht",
+          "size": 226
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcurrentfiledataloadgrouptemplate.pht",
+          "size": 4004
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcurrentfiledataloadliveconnectgrouptemplate.pht",
+          "size": 919
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcurrentfiledirectquerytemplate.pht",
+          "size": 1026
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogcurrentfilepublisheddatasettemplate.pht",
+          "size": 1791
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogdirectquerytemplate.pht",
+          "size": 358
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogdisabledtemplate.pht",
+          "size": 186
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogglobaldataloadgrouptemplate.pht",
+          "size": 6171
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogglobalreportsettingstemplate.pht",
+          "size": 3934
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogpreviewfeaturesgrouptemplate.pht",
+          "size": 3735
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogpythonconfiggrouptemplate.pht",
+          "size": 4572
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogqnacachemanagementtemplate.pht",
+          "size": 2499
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogqueryreductiontemplate.pht",
+          "size": 1291
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogrconfiggrouptemplate.pht",
+          "size": 4566
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogreportsettingstemplate.pht",
+          "size": 8588
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogsavesettingstemplate.pht",
+          "size": 3884
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogsecuritygrouptemplate.pht",
+          "size": 2219
+        },
+        {
+          "name": "web/views/floatingdialog/kooptionsdialogupdatewithexpirationgrouptemplate.pht",
+          "size": 482
+        },
+        {
+          "name": "web/views/floatingdialog/kopublishdialogbodytemplate.pht",
+          "size": 3568
+        },
+        {
+          "name": "web/views/floatingdialog/kopublishtogroupdialogbodytemplate.pht",
+          "size": 2785
+        },
+        {
+          "name": "web/views/floatingdialog/kopublishtopowerbiservicefilenamedialogbodytemplate.pht",
+          "size": 377
+        },
+        {
+          "name": "web/views/floatingdialog/kopublishtossrsdialogbodytemplate.pht",
+          "size": 433
+        },
+        {
+          "name": "web/views/floatingdialog/kopublishwithimpactviewdialog.pht",
+          "size": 1380
+        },
+        {
+          "name": "web/views/floatingdialog/korelationshiptabletemplate.pht",
+          "size": 1404
+        },
+        {
+          "name": "web/views/floatingdialog/kosetstoragemodedialog.pht",
+          "size": 1297
+        },
+        {
+          "name": "web/views/floatingdialog/kossrsopensavedialog.pht",
+          "size": 2473
+        },
+        {
+          "name": "web/views/floatingdialog/kossrsselectreportserverdialogbodytemplate.pht",
+          "size": 1623
+        },
+        {
+          "name": "web/views/floatingdialog/messagewithinfodialog.pht",
+          "size": 276
+        },
+        {
+          "name": "web/views/floatingdialog/onpremstartdialogleftbartemplate.pht",
+          "size": 2704
+        },
+        {
+          "name": "web/views/floatingdialog/onpremstartdialogrightpanetemplate.pht",
+          "size": 2281
+        },
+        {
+          "name": "web/views/floatingdialog/powerbicurrentfileregionalsettingsgrouptemplate.pht",
+          "size": 1695
+        },
+        {
+          "name": "web/views/floatingdialog/powerbiglobalregionalsettingsgrouptemplate.pht",
+          "size": 2637
+        },
+        {
+          "name": "web/views/floatingdialog/radiobuttonselectdialog.pht",
+          "size": 127
+        },
+        {
+          "name": "web/views/floatingdialog/reportableerrordialog.pht",
+          "size": 588
+        },
+        {
+          "name": "web/views/floatingdialog/signupdialog.pht",
+          "size": 116
+        },
+        {
+          "name": "web/views/floatingdialog/startdialogrecentfiletemplate.pht",
+          "size": 1249
+        },
+        {
+          "name": "web/views/floatingdialog/startdialogvideolinktemplate.pht",
+          "size": 420
+        },
+        {
+          "name": "web/views/floatingdialog/templategallerydialogbodytemplate.pht",
+          "size": 470
+        },
+        {
+          "name": "web/views/htmlcontrols/importfromexcel/importprogresscontrol.pht",
+          "size": 234
+        },
+        {
+          "name": "web/views/htmlcontrols/importfromexcel/importresultcontrol.pht",
+          "size": 1136
+        },
+        {
+          "name": "web/views/htmlcontrols/importfromexcel/intromessagecontrol.pht",
+          "size": 362
+        },
+        {
+          "name": "web/views/htmlcontrols/importfromexcel/multipleliveconnectionsdialogcontrol.pht",
+          "size": 307
+        },
+        {
+          "name": "web/views/htmlcontrols/queriesview/ribboncontrol.pht",
+          "size": 100111
+        },
+        {
+          "name": "images/default/actualsize_16x16.png",
+          "size": 1164
+        },
+        {
+          "name": "images/default/actualsize_20x20.png",
+          "size": 1195
+        },
+        {
+          "name": "images/default/actualsize_24x24.png",
+          "size": 1219
+        },
+        {
+          "name": "images/default/actualsize_32x32.png",
+          "size": 1478
+        },
+        {
+          "name": "images/default/actualsize_40x40.png",
+          "size": 1475
+        },
+        {
+          "name": "images/default/actualsize_48x48.png",
+          "size": 1684
+        },
+        {
+          "name": "images/default/actualsize_64x64.png",
+          "size": 1902
+        },
+        {
+          "name": "images/default/arrowdownpressed_16x16.png",
+          "size": 15165
+        },
+        {
+          "name": "images/default/arrowdownpressed_20x20.png",
+          "size": 15202
+        },
+        {
+          "name": "images/default/arrowdownpressed_24x24.png",
+          "size": 15142
+        },
+        {
+          "name": "images/default/arrowdownpressed_32x32.png",
+          "size": 15132
+        },
+        {
+          "name": "images/default/arrowdown_16x16.png",
+          "size": 15102
+        },
+        {
+          "name": "images/default/arrowdown_20x20.png",
+          "size": 15110
+        },
+        {
+          "name": "images/default/arrowdown_24x24.png",
+          "size": 15085
+        },
+        {
+          "name": "images/default/arrowdown_32x32.png",
+          "size": 15100
+        },
+        {
+          "name": "images/default/arrowuppressed_16x16.png",
+          "size": 15171
+        },
+        {
+          "name": "images/default/arrowuppressed_20x20.png",
+          "size": 15199
+        },
+        {
+          "name": "images/default/arrowuppressed_24x24.png",
+          "size": 15149
+        },
+        {
+          "name": "images/default/arrowuppressed_32x32.png",
+          "size": 15134
+        },
+        {
+          "name": "images/default/arrowup_16x16.png",
+          "size": 196
+        },
+        {
+          "name": "images/default/arrowup_20x20.png",
+          "size": 201
+        },
+        {
+          "name": "images/default/arrowup_24x24.png",
+          "size": 203
+        },
+        {
+          "name": "images/default/arrowup_32x32.png",
+          "size": 213
+        },
+        {
+          "name": "images/default/checkmark_16x16.png",
+          "size": 250
+        },
+        {
+          "name": "images/default/checkmark_20x20.png",
+          "size": 290
+        },
+        {
+          "name": "images/default/checkmark_24x24.png",
+          "size": 351
+        },
+        {
+          "name": "images/default/checkmark_32x32.png",
+          "size": 381
+        },
+        {
+          "name": "images/default/checkmark_40x40.png",
+          "size": 510
+        },
+        {
+          "name": "images/default/checkmark_48x48.png",
+          "size": 619
+        },
+        {
+          "name": "images/default/closeandload_16x16.png",
+          "size": 1337
+        },
+        {
+          "name": "images/default/closeandload_20x20.png",
+          "size": 1513
+        },
+        {
+          "name": "images/default/closeandload_24x24.png",
+          "size": 1669
+        },
+        {
+          "name": "images/default/closeandload_32x32.png",
+          "size": 1737
+        },
+        {
+          "name": "images/default/closeandload_40x40.png",
+          "size": 1774
+        },
+        {
+          "name": "images/default/closeandload_48x48.png",
+          "size": 2037
+        },
+        {
+          "name": "images/default/closeandload_64x64.png",
+          "size": 2512
+        },
+        {
+          "name": "images/default/close_16x16.png",
+          "size": 1234
+        },
+        {
+          "name": "images/default/close_20x20.png",
+          "size": 1343
+        },
+        {
+          "name": "images/default/close_24x24.png",
+          "size": 1457
+        },
+        {
+          "name": "images/default/close_32x32.png",
+          "size": 1454
+        },
+        {
+          "name": "images/default/close_40x40.png",
+          "size": 1448
+        },
+        {
+          "name": "images/default/close_48x48.png",
+          "size": 1628
+        },
+        {
+          "name": "images/default/close_64x64.png",
+          "size": 2016
+        },
+        {
+          "name": "images/default/community_16x16.png",
+          "size": 413
+        },
+        {
+          "name": "images/default/community_20x20.png",
+          "size": 526
+        },
+        {
+          "name": "images/default/community_24x24.png",
+          "size": 625
+        },
+        {
+          "name": "images/default/community_32x32.png",
+          "size": 831
+        },
+        {
+          "name": "images/default/community_40x40.png",
+          "size": 1090
+        },
+        {
+          "name": "images/default/community_48x48.png",
+          "size": 1286
+        },
+        {
+          "name": "images/default/community_64x64.png",
+          "size": 1833
+        },
+        {
+          "name": "images/default/community_80x80.png",
+          "size": 2888
+        },
+        {
+          "name": "images/default/community_96x96.png",
+          "size": 3376
+        },
+        {
+          "name": "images/default/documentation_16x16.png",
+          "size": 410
+        },
+        {
+          "name": "images/default/documentation_20x20.png",
+          "size": 489
+        },
+        {
+          "name": "images/default/documentation_24x24.png",
+          "size": 548
+        },
+        {
+          "name": "images/default/documentation_32x32.png",
+          "size": 614
+        },
+        {
+          "name": "images/default/documentation_40x40.png",
+          "size": 814
+        },
+        {
+          "name": "images/default/documentation_48x48.png",
+          "size": 1771
+        },
+        {
+          "name": "images/default/documentation_64x64.png",
+          "size": 1994
+        },
+        {
+          "name": "images/default/documentation_80x80.png",
+          "size": 2271
+        },
+        {
+          "name": "images/default/documentation_96x96.png",
+          "size": 2900
+        },
+        {
+          "name": "images/default/enumeration_16x16.png",
+          "size": 1132
+        },
+        {
+          "name": "images/default/enumeration_20x20.png",
+          "size": 1224
+        },
+        {
+          "name": "images/default/enumeration_24x24.png",
+          "size": 1246
+        },
+        {
+          "name": "images/default/enumeration_32x32.png",
+          "size": 1143
+        },
+        {
+          "name": "images/default/function_16x16.png",
+          "size": 1577
+        },
+        {
+          "name": "images/default/function_20x20.png",
+          "size": 1736
+        },
+        {
+          "name": "images/default/function_24x24.png",
+          "size": 1822
+        },
+        {
+          "name": "images/default/function_32x32.png",
+          "size": 2117
+        },
+        {
+          "name": "images/default/gallery_16x16.png",
+          "size": 282
+        },
+        {
+          "name": "images/default/gallery_20x20.png",
+          "size": 1153
+        },
+        {
+          "name": "images/default/gallery_24x24.png",
+          "size": 1225
+        },
+        {
+          "name": "images/default/gallery_32x32.png",
+          "size": 452
+        },
+        {
+          "name": "images/default/gallery_40x40.png",
+          "size": 1453
+        },
+        {
+          "name": "images/default/gallery_48x48.png",
+          "size": 1536
+        },
+        {
+          "name": "images/default/gallery_64x64.png",
+          "size": 1756
+        },
+        {
+          "name": "images/default/gallery_80x80.png",
+          "size": 1902
+        },
+        {
+          "name": "images/default/gallery_96x96.png",
+          "size": 1825
+        },
+        {
+          "name": "images/default/googleanalytics_16x16.png",
+          "size": 1579
+        },
+        {
+          "name": "images/default/googleanalytics_20x20.png",
+          "size": 1677
+        },
+        {
+          "name": "images/default/googleanalytics_24x24.png",
+          "size": 1688
+        },
+        {
+          "name": "images/default/googleanalytics_32x32.png",
+          "size": 1835
+        },
+        {
+          "name": "images/default/googleanalytics_40x40.png",
+          "size": 2119
+        },
+        {
+          "name": "images/default/googleanalytics_48x48.png",
+          "size": 2505
+        },
+        {
+          "name": "images/default/googleanalytics_64x64.png",
+          "size": 3349
+        },
+        {
+          "name": "images/default/guidedlearning_16x16.png",
+          "size": 257
+        },
+        {
+          "name": "images/default/guidedlearning_20x20.png",
+          "size": 327
+        },
+        {
+          "name": "images/default/guidedlearning_24x24.png",
+          "size": 327
+        },
+        {
+          "name": "images/default/guidedlearning_32x32.png",
+          "size": 406
+        },
+        {
+          "name": "images/default/guidedlearning_40x40.png",
+          "size": 446
+        },
+        {
+          "name": "images/default/guidedlearning_48x48.png",
+          "size": 493
+        },
+        {
+          "name": "images/default/guidedlearning_64x64.png",
+          "size": 625
+        },
+        {
+          "name": "images/default/guidedlearning_80x80.png",
+          "size": 755
+        },
+        {
+          "name": "images/default/guidedlearning_96x96.png",
+          "size": 909
+        },
+        {
+          "name": "images/default/load_16x16.png",
+          "size": 1271
+        },
+        {
+          "name": "images/default/load_20x20.png",
+          "size": 1371
+        },
+        {
+          "name": "images/default/load_24x24.png",
+          "size": 1425
+        },
+        {
+          "name": "images/default/load_32x32.png",
+          "size": 1521
+        },
+        {
+          "name": "images/default/load_40x40.png",
+          "size": 1593
+        },
+        {
+          "name": "images/default/load_48x48.png",
+          "size": 1709
+        },
+        {
+          "name": "images/default/load_64x64.png",
+          "size": 1880
+        },
+        {
+          "name": "images/default/measure_16x16.png",
+          "size": 1077
+        },
+        {
+          "name": "images/default/measure_20x20.png",
+          "size": 1084
+        },
+        {
+          "name": "images/default/measure_24x24.png",
+          "size": 1113
+        },
+        {
+          "name": "images/default/measure_32x32.png",
+          "size": 1164
+        },
+        {
+          "name": "images/default/powerbiblog_16x16.png",
+          "size": 246
+        },
+        {
+          "name": "images/default/powerbiblog_20x20.png",
+          "size": 278
+        },
+        {
+          "name": "images/default/powerbiblog_24x24.png",
+          "size": 345
+        },
+        {
+          "name": "images/default/powerbiblog_32x32.png",
+          "size": 470
+        },
+        {
+          "name": "images/default/powerbiblog_40x40.png",
+          "size": 530
+        },
+        {
+          "name": "images/default/powerbiblog_48x48.png",
+          "size": 606
+        },
+        {
+          "name": "images/default/powerbiblog_64x64.png",
+          "size": 754
+        },
+        {
+          "name": "images/default/powerbiblog_80x80.png",
+          "size": 990
+        },
+        {
+          "name": "images/default/powerbiblog_96x96.png",
+          "size": 1167
+        },
+        {
+          "name": "images/default/powerbidevelopers_16x16.png",
+          "size": 397
+        },
+        {
+          "name": "images/default/powerbidevelopers_20x20.png",
+          "size": 482
+        },
+        {
+          "name": "images/default/powerbidevelopers_24x24.png",
+          "size": 565
+        },
+        {
+          "name": "images/default/powerbidevelopers_32x32.png",
+          "size": 745
+        },
+        {
+          "name": "images/default/powerbidevelopers_40x40.png",
+          "size": 827
+        },
+        {
+          "name": "images/default/powerbidevelopers_48x48.png",
+          "size": 946
+        },
+        {
+          "name": "images/default/powerbidevelopers_64x64.png",
+          "size": 1402
+        },
+        {
+          "name": "images/default/powerbidevelopers_80x80.png",
+          "size": 1705
+        },
+        {
+          "name": "images/default/powerbidevelopers_96x96.png",
+          "size": 3076
+        },
+        {
+          "name": "images/default/samples_16x16.png",
+          "size": 1136
+        },
+        {
+          "name": "images/default/samples_20x20.png",
+          "size": 1166
+        },
+        {
+          "name": "images/default/samples_24x24.png",
+          "size": 1268
+        },
+        {
+          "name": "images/default/samples_32x32.png",
+          "size": 1389
+        },
+        {
+          "name": "images/default/samples_40x40.png",
+          "size": 1694
+        },
+        {
+          "name": "images/default/samples_48x48.png",
+          "size": 1565
+        },
+        {
+          "name": "images/default/samples_64x64.png",
+          "size": 1761
+        },
+        {
+          "name": "images/default/samples_80x80.png",
+          "size": 1890
+        },
+        {
+          "name": "images/default/samples_96x96.png",
+          "size": 1923
+        },
+        {
+          "name": "images/default/savedocumentas_16x16.png",
+          "size": 369
+        },
+        {
+          "name": "images/default/savedocumentas_20x20.png",
+          "size": 430
+        },
+        {
+          "name": "images/default/savedocumentas_24x24.png",
+          "size": 500
+        },
+        {
+          "name": "images/default/savedocumentas_32x32.png",
+          "size": 524
+        },
+        {
+          "name": "images/default/savedocumentas_40x40.png",
+          "size": 679
+        },
+        {
+          "name": "images/default/savedocumentas_48x48.png",
+          "size": 996
+        },
+        {
+          "name": "images/default/savedocumentas_64x64.png",
+          "size": 1499
+        },
+        {
+          "name": "images/default/savedocument_16x16.png",
+          "size": 1008
+        },
+        {
+          "name": "images/default/savedocument_20x20.png",
+          "size": 253
+        },
+        {
+          "name": "images/default/savedocument_24x24.png",
+          "size": 1106
+        },
+        {
+          "name": "images/default/savedocument_32x32.png",
+          "size": 1101
+        },
+        {
+          "name": "images/default/savedocument_40x40.png",
+          "size": 468
+        },
+        {
+          "name": "images/default/savedocument_48x48.png",
+          "size": 1221
+        },
+        {
+          "name": "images/default/savedocument_64x64.png",
+          "size": 743
+        },
+        {
+          "name": "images/default/submitidea_16x16.png",
+          "size": 499
+        },
+        {
+          "name": "images/default/submitidea_20x20.png",
+          "size": 527
+        },
+        {
+          "name": "images/default/submitidea_24x24.png",
+          "size": 657
+        },
+        {
+          "name": "images/default/submitidea_32x32.png",
+          "size": 862
+        },
+        {
+          "name": "images/default/submitidea_40x40.png",
+          "size": 1018
+        },
+        {
+          "name": "images/default/submitidea_48x48.png",
+          "size": 1258
+        },
+        {
+          "name": "images/default/submitidea_64x64.png",
+          "size": 1422
+        },
+        {
+          "name": "images/default/submitidea_80x80.png",
+          "size": 1437
+        },
+        {
+          "name": "images/default/submitidea_96x96.png",
+          "size": 2476
+        },
+        {
+          "name": "images/default/support_16x16.png",
+          "size": 442
+        },
+        {
+          "name": "images/default/support_20x20.png",
+          "size": 1449
+        },
+        {
+          "name": "images/default/support_24x24.png",
+          "size": 662
+        },
+        {
+          "name": "images/default/support_32x32.png",
+          "size": 743
+        },
+        {
+          "name": "images/default/support_40x40.png",
+          "size": 1893
+        },
+        {
+          "name": "images/default/support_48x48.png",
+          "size": 1120
+        },
+        {
+          "name": "images/default/support_64x64.png",
+          "size": 1361
+        },
+        {
+          "name": "images/default/support_80x80.png",
+          "size": 2829
+        },
+        {
+          "name": "images/default/support_96x96.png",
+          "size": 2105
+        },
+        {
+          "name": "images/default/tablegrey_16x16.png",
+          "size": 1073
+        },
+        {
+          "name": "images/default/tablegrey_20x20.png",
+          "size": 1082
+        },
+        {
+          "name": "images/default/tablegrey_24x24.png",
+          "size": 1083
+        },
+        {
+          "name": "images/default/tablegrey_32x32.png",
+          "size": 1097
+        },
+        {
+          "name": "images/default/trainingvideos_16x16.png",
+          "size": 516
+        },
+        {
+          "name": "images/default/trainingvideos_20x20.png",
+          "size": 699
+        },
+        {
+          "name": "images/default/trainingvideos_24x24.png",
+          "size": 789
+        },
+        {
+          "name": "images/default/trainingvideos_32x32.png",
+          "size": 1046
+        },
+        {
+          "name": "images/default/trainingvideos_40x40.png",
+          "size": 1527
+        },
+        {
+          "name": "images/default/trainingvideos_48x48.png",
+          "size": 1587
+        },
+        {
+          "name": "images/default/trainingvideos_64x64.png",
+          "size": 2391
+        },
+        {
+          "name": "images/default/trainingvideos_80x80.png",
+          "size": 3096
+        },
+        {
+          "name": "images/default/trainingvideos_96x96.png",
+          "size": 5069
+        },
+        {
+          "name": "images/default/variable_16x16.png",
+          "size": 1280
+        },
+        {
+          "name": "images/default/variable_20x20.png",
+          "size": 1343
+        },
+        {
+          "name": "images/default/variable_24x24.png",
+          "size": 1422
+        },
+        {
+          "name": "images/default/variable_32x32.png",
+          "size": 1617
+        },
+        {
+          "name": "images/highcontrast/measure_16x16.png",
+          "size": 1099
+        },
+        {
+          "name": "images/highcontrast/measure_20x20.png",
+          "size": 1107
+        },
+        {
+          "name": "images/highcontrast/measure_24x24.png",
+          "size": 1138
+        },
+        {
+          "name": "images/highcontrast/measure_32x32.png",
+          "size": 1153
+        },
+        {
+          "name": "images/highcontrast/tablegrey_16x16.png",
+          "size": 1057
+        },
+        {
+          "name": "images/highcontrast/tablegrey_20x20.png",
+          "size": 1065
+        },
+        {
+          "name": "images/highcontrast/tablegrey_24x24.png",
+          "size": 1066
+        },
+        {
+          "name": "images/highcontrast/tablegrey_32x32.png",
+          "size": 17357
+        },
+        {
+          "name": "web/css/images/action-search-light.png",
+          "size": 1284
+        },
+        {
+          "name": "web/css/images/action-search-light_20.png",
+          "size": 1298
+        },
+        {
+          "name": "web/css/images/action-search-light_24.png",
+          "size": 1382
+        },
+        {
+          "name": "web/css/images/action-search-light_32.png",
+          "size": 1465
+        },
+        {
+          "name": "web/css/images/aggregatedcalcolumn.png",
+          "size": 1188
+        },
+        {
+          "name": "web/css/images/aggregatedcalcolumn_20.png",
+          "size": 1229
+        },
+        {
+          "name": "web/css/images/aggregatedcalcolumn_24.png",
+          "size": 1241
+        },
+        {
+          "name": "web/css/images/aggregatedcalcolumn_32.png",
+          "size": 1349
+        },
+        {
+          "name": "web/css/images/alertpbi-large.png",
+          "size": 444
+        },
+        {
+          "name": "web/css/images/alertpbi-large_20.png",
+          "size": 558
+        },
+        {
+          "name": "web/css/images/alertpbi-large_24.png",
+          "size": 649
+        },
+        {
+          "name": "web/css/images/alertpbi-large_32.png",
+          "size": 863
+        },
+        {
+          "name": "web/css/images/bizappslauncheventbanner.png",
+          "size": 28499
+        },
+        {
+          "name": "web/css/images/blank_avatar.png",
+          "size": 660
+        },
+        {
+          "name": "web/css/images/buildingreports.png",
+          "size": 10333
+        },
+        {
+          "name": "web/css/images/calculatedcolumn.png",
+          "size": 1317
+        },
+        {
+          "name": "web/css/images/calculatedcolumn_20.png",
+          "size": 1400
+        },
+        {
+          "name": "web/css/images/calculatedcolumn_24.png",
+          "size": 1403
+        },
+        {
+          "name": "web/css/images/calculatedcolumn_32.png",
+          "size": 1509
+        },
+        {
+          "name": "web/css/images/calculatedtable.png",
+          "size": 14983
+        },
+        {
+          "name": "web/css/images/calculatedtable_20.png",
+          "size": 14990
+        },
+        {
+          "name": "web/css/images/calculatedtable_24.png",
+          "size": 14991
+        },
+        {
+          "name": "web/css/images/calculatedtable_32.png",
+          "size": 15007
+        },
+        {
+          "name": "web/css/images/calculatedtable_40.png",
+          "size": 15028
+        },
+        {
+          "name": "web/css/images/checkmark-large.png",
+          "size": 512
+        },
+        {
+          "name": "web/css/images/checkmark-large_20.png",
+          "size": 548
+        },
+        {
+          "name": "web/css/images/checkmark-large_24.png",
+          "size": 617
+        },
+        {
+          "name": "web/css/images/checkmark-large_32.png",
+          "size": 823
+        },
+        {
+          "name": "web/css/images/datainsightssummitbanner-white.png",
+          "size": 12731
+        },
+        {
+          "name": "web/css/images/datainsightssummitbanner.png",
+          "size": 12731
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-black.png",
+          "size": 230
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-black_25.png",
+          "size": 242
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-black_30.png",
+          "size": 265
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-black_40.png",
+          "size": 273
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-white.png",
+          "size": 129
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-white_25.png",
+          "size": 149
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-white_30.png",
+          "size": 161
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active-hc-white_40.png",
+          "size": 180
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active.png",
+          "size": 1070
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active_25.png",
+          "size": 1071
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active_30.png",
+          "size": 1088
+        },
+        {
+          "name": "web/css/images/dataviewbutton-active_40.png",
+          "size": 1115
+        },
+        {
+          "name": "web/css/images/dataviewbutton.png",
+          "size": 1070
+        },
+        {
+          "name": "web/css/images/dataviewbutton_25.png",
+          "size": 1084
+        },
+        {
+          "name": "web/css/images/dataviewbutton_30.png",
+          "size": 1099
+        },
+        {
+          "name": "web/css/images/dataviewbutton_40.png",
+          "size": 1121
+        },
+        {
+          "name": "web/css/images/dataviewforgettingstarted.png",
+          "size": 16361
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc-white.png",
+          "size": 1473
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc-white_45.png",
+          "size": 1560
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc-white_54.png",
+          "size": 1771
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc-white_72.png",
+          "size": 1968
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc.png",
+          "size": 1476
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc_45.png",
+          "size": 1632
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc_54.png",
+          "size": 1775
+        },
+        {
+          "name": "web/css/images/feedback-star-active-hc_72.png",
+          "size": 2048
+        },
+        {
+          "name": "web/css/images/feedback-star-active.png",
+          "size": 1507
+        },
+        {
+          "name": "web/css/images/feedback-star-active_45.png",
+          "size": 1643
+        },
+        {
+          "name": "web/css/images/feedback-star-active_54.png",
+          "size": 1781
+        },
+        {
+          "name": "web/css/images/feedback-star-active_72.png",
+          "size": 2047
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc-white.png",
+          "size": 1658
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc-white_45.png",
+          "size": 1832
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc-white_54.png",
+          "size": 2054
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc-white_72.png",
+          "size": 2398
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc.png",
+          "size": 1652
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc_45.png",
+          "size": 1835
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc_54.png",
+          "size": 2088
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive-hc_72.png",
+          "size": 2411
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive.png",
+          "size": 1711
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive_45.png",
+          "size": 1921
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive_54.png",
+          "size": 2187
+        },
+        {
+          "name": "web/css/images/feedback-star-inactive_72.png",
+          "size": 2621
+        },
+        {
+          "name": "web/css/images/geofields.png",
+          "size": 1392
+        },
+        {
+          "name": "web/css/images/geofields_20.png",
+          "size": 1518
+        },
+        {
+          "name": "web/css/images/geofields_24.png",
+          "size": 1708
+        },
+        {
+          "name": "web/css/images/geofields_32.png",
+          "size": 1960
+        },
+        {
+          "name": "web/css/images/gettingstarted.png",
+          "size": 71324
+        },
+        {
+          "name": "web/css/images/microsoft_logo_135x28.png",
+          "size": 1812
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-black.png",
+          "size": 193
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-black_25.png",
+          "size": 358
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-black_30.png",
+          "size": 345
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-black_40.png",
+          "size": 258
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-white.png",
+          "size": 213
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-white_25.png",
+          "size": 360
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-white_30.png",
+          "size": 349
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active-hc-white_40.png",
+          "size": 401
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active.png",
+          "size": 218
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active_25.png",
+          "size": 410
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active_30.png",
+          "size": 379
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton-active_40.png",
+          "size": 365
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton.png",
+          "size": 217
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton_25.png",
+          "size": 400
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton_30.png",
+          "size": 371
+        },
+        {
+          "name": "web/css/images/pbilight/dataviewbutton_40.png",
+          "size": 366
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-black.png",
+          "size": 234
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-black_25.png",
+          "size": 397
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-black_30.png",
+          "size": 438
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-black_40.png",
+          "size": 321
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-white.png",
+          "size": 310
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-white_25.png",
+          "size": 387
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-white_30.png",
+          "size": 418
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active-hc-white_40.png",
+          "size": 495
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active.png",
+          "size": 274
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active_25.png",
+          "size": 526
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active_30.png",
+          "size": 596
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton-active_40.png",
+          "size": 371
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton.png",
+          "size": 274
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton_25.png",
+          "size": 434
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton_30.png",
+          "size": 452
+        },
+        {
+          "name": "web/css/images/pbilight/previewrelationshipviewbutton_40.png",
+          "size": 403
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-black.png",
+          "size": 231
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-black_25.png",
+          "size": 366
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-black_30.png",
+          "size": 385
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-black_40.png",
+          "size": 339
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-white.png",
+          "size": 264
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-white_25.png",
+          "size": 341
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-white_30.png",
+          "size": 363
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active-hc-white_40.png",
+          "size": 338
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active.png",
+          "size": 265
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active_25.png",
+          "size": 392
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active_30.png",
+          "size": 407
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton-active_40.png",
+          "size": 587
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton.png",
+          "size": 267
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton_25.png",
+          "size": 380
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton_30.png",
+          "size": 398
+        },
+        {
+          "name": "web/css/images/pbilight/reportviewbutton_40.png",
+          "size": 327
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout-hover.png",
+          "size": 474
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout-hover_20.png",
+          "size": 617
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout-hover_24.png",
+          "size": 733
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout-hover_32.png",
+          "size": 925
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout.png",
+          "size": 385
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout_20.png",
+          "size": 471
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout_24.png",
+          "size": 506
+        },
+        {
+          "name": "web/css/images/pbilight/resetlayout_32.png",
+          "size": 639
+        },
+        {
+          "name": "web/css/images/pbitemplate.png",
+          "size": 354
+        },
+        {
+          "name": "web/css/images/pbitemplate_40.png",
+          "size": 638
+        },
+        {
+          "name": "web/css/images/pbitemplate_48.png",
+          "size": 742
+        },
+        {
+          "name": "web/css/images/pbitemplate_64.png",
+          "size": 1784
+        },
+        {
+          "name": "web/css/images/phonereport_icon.png",
+          "size": 742
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-black.png",
+          "size": 364
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-black_25.png",
+          "size": 469
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-black_30.png",
+          "size": 509
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-black_40.png",
+          "size": 606
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-white.png",
+          "size": 352
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-white_25.png",
+          "size": 429
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-white_30.png",
+          "size": 503
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active-hc-white_40.png",
+          "size": 601
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active.png",
+          "size": 373
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active_25.png",
+          "size": 438
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active_30.png",
+          "size": 527
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton-active_40.png",
+          "size": 675
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton.png",
+          "size": 374
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton_25.png",
+          "size": 448
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton_30.png",
+          "size": 523
+        },
+        {
+          "name": "web/css/images/previewrelationshipviewbutton_40.png",
+          "size": 682
+        },
+        {
+          "name": "web/css/images/publish-info-icon.png",
+          "size": 363
+        },
+        {
+          "name": "web/css/images/publish-info-icon_32.png",
+          "size": 443
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active-hc.png",
+          "size": 173
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active-hc_25.png",
+          "size": 177
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active-hc_30.png",
+          "size": 212
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active-hc_40.png",
+          "size": 238
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active.png",
+          "size": 1152
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active_25.png",
+          "size": 1147
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active_30.png",
+          "size": 1189
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton-active_40.png",
+          "size": 1236
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton.png",
+          "size": 1156
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton_25.png",
+          "size": 1184
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton_30.png",
+          "size": 1214
+        },
+        {
+          "name": "web/css/images/relationshipsviewbutton_40.png",
+          "size": 1228
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-black.png",
+          "size": 218
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-black_25.png",
+          "size": 220
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-black_30.png",
+          "size": 376
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-black_40.png",
+          "size": 309
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-white.png",
+          "size": 164
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-white_25.png",
+          "size": 161
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-white_30.png",
+          "size": 170
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active-hc-white_40.png",
+          "size": 196
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active.png",
+          "size": 1084
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active_25.png",
+          "size": 1082
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active_30.png",
+          "size": 1098
+        },
+        {
+          "name": "web/css/images/reportviewbutton-active_40.png",
+          "size": 1127
+        },
+        {
+          "name": "web/css/images/reportviewbutton.png",
+          "size": 1088
+        },
+        {
+          "name": "web/css/images/reportviewbutton_25.png",
+          "size": 1081
+        },
+        {
+          "name": "web/css/images/reportviewbutton_30.png",
+          "size": 1097
+        },
+        {
+          "name": "web/css/images/reportviewbutton_40.png",
+          "size": 1125
+        },
+        {
+          "name": "web/css/images/resetlayout-hover.png",
+          "size": 1213
+        },
+        {
+          "name": "web/css/images/resetlayout-hover_20.png",
+          "size": 1216
+        },
+        {
+          "name": "web/css/images/resetlayout-hover_24.png",
+          "size": 1344
+        },
+        {
+          "name": "web/css/images/resetlayout-hover_32.png",
+          "size": 1375
+        },
+        {
+          "name": "web/css/images/resetlayout.png",
+          "size": 1213
+        },
+        {
+          "name": "web/css/images/resetlayout_20.png",
+          "size": 1216
+        },
+        {
+          "name": "web/css/images/resetlayout_24.png",
+          "size": 1344
+        },
+        {
+          "name": "web/css/images/resetlayout_32.png",
+          "size": 1375
+        },
+        {
+          "name": "web/css/images/sort-asc.png",
+          "size": 213
+        },
+        {
+          "name": "web/css/images/sort-asc_20.png",
+          "size": 240
+        },
+        {
+          "name": "web/css/images/sort-asc_24.png",
+          "size": 265
+        },
+        {
+          "name": "web/css/images/sort-asc_32.png",
+          "size": 290
+        },
+        {
+          "name": "web/css/images/sort-desc.png",
+          "size": 201
+        },
+        {
+          "name": "web/css/images/sort-desc_20.png",
+          "size": 225
+        },
+        {
+          "name": "web/css/images/sort-desc_24.png",
+          "size": 260
+        },
+        {
+          "name": "web/css/images/sort-desc_32.png",
+          "size": 287
+        },
+        {
+          "name": "web/css/images/statusinfoclear.png",
+          "size": 401
+        },
+        {
+          "name": "web/css/images/uploadingreports.png",
+          "size": 9894
+        },
+        {
+          "name": "web/css/images/warningpbi-large.png",
+          "size": 536
+        },
+        {
+          "name": "web/css/images/warningpbi-large_20.png",
+          "size": 531
+        },
+        {
+          "name": "web/css/images/warningpbi-large_24.png",
+          "size": 653
+        },
+        {
+          "name": "web/css/images/warningpbi-large_32.png",
+          "size": 776
+        },
+        {
+          "name": "web/css/images/warningpbi.png",
+          "size": 328
+        },
+        {
+          "name": "web/css/images/warningpbi_20.png",
+          "size": 435
+        },
+        {
+          "name": "web/css/images/warningpbi_24.png",
+          "size": 526
+        },
+        {
+          "name": "web/css/images/warningpbi_32.png",
+          "size": 624
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active-hc.png",
+          "size": 173
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active-hc_25.png",
+          "size": 177
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active-hc_30.png",
+          "size": 212
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active-hc_40.png",
+          "size": 238
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active.png",
+          "size": 1152
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active_25.png",
+          "size": 1147
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active_30.png",
+          "size": 1189
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton-active_40.png",
+          "size": 1236
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton.png",
+          "size": 1156
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton_25.png",
+          "size": 1184
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton_30.png",
+          "size": 1214
+        },
+        {
+          "name": "web/css/images/webrelationshipsviewbutton_40.png",
+          "size": 1228
+        },
+        {
+          "name": "web/fonts/standardfont.eot",
+          "size": 13191
+        },
+        {
+          "name": "web/fonts/standardfont.ttf",
+          "size": 26284
+        },
+        {
+          "name": "web/fonts/standardfont.woff",
+          "size": 15812
+        },
+        {
+          "name": "analysisservices/flightrecordertracedef.xml",
+          "size": 13973
+        },
+        {
+          "name": "analysisservices/xeventtracedeftemplate.xml",
+          "size": 2441
+        },
+        {
+          "name": "web/css/images/phonereports.jpg",
+          "size": 7766
+        },
+        {
+          "name": "runtimes/win-x64/native/webview2loader.dll",
+          "size": 162392
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.js",
+          "size": 13113
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.js",
+          "size": 2209
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.js",
+          "size": 2709
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.js",
+          "size": 2261
+        },
+        {
+          "name": "web/ts/browserinteropsetup.js",
+          "size": 24288
+        },
+        {
+          "name": "web/ts/controls/builders/asdatabasebuilder.js",
+          "size": 2404
+        },
+        {
+          "name": "web/ts/controls/importfromexcel/importfromexceldialogcontrol.js",
+          "size": 1537
+        },
+        {
+          "name": "web/ts/controls/importfromexcel/importprogresscontrol.js",
+          "size": 2744
+        },
+        {
+          "name": "web/ts/controls/importfromexcel/importresultcontrol.js",
+          "size": 3392
+        },
+        {
+          "name": "web/ts/controls/importfromexcel/intromessagecontrol.js",
+          "size": 2173
+        },
+        {
+          "name": "web/ts/controls/importfromexcel/multipleliveconnectionsdialogcontrol.js",
+          "size": 3443
+        },
+        {
+          "name": "web/ts/controls/queriesview/ribboncontrol.js",
+          "size": 45280
+        },
+        {
+          "name": "web/ts/errorhandler.js",
+          "size": 8349
+        },
+        {
+          "name": "web/ts/filters/filter.js",
+          "size": 1523
+        },
+        {
+          "name": "web/ts/filters/filterviewmodel.js",
+          "size": 1255
+        },
+        {
+          "name": "web/ts/floatingdialog/analysisserviceslivepropertiesdialog.js",
+          "size": 4522
+        },
+        {
+          "name": "web/ts/floatingdialog/autorecoveredfilesdialog.js",
+          "size": 6209
+        },
+        {
+          "name": "web/ts/floatingdialog/autorecoverykeepordeletedialog.js",
+          "size": 2290
+        },
+        {
+          "name": "web/ts/floatingdialog/autorecoverypanecontrol.js",
+          "size": 2792
+        },
+        {
+          "name": "web/ts/floatingdialog/basefeaturespanecontrol.js",
+          "size": 3915
+        },
+        {
+          "name": "web/ts/floatingdialog/baseupdatepaneviewmodel.js",
+          "size": 578
+        },
+        {
+          "name": "web/ts/floatingdialog/copilotsettingscontrol.js",
+          "size": 3891
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfileautorecoverypanecontrol.js",
+          "size": 2353
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfiledataloadliveconnectpanecontrol.js",
+          "size": 3215
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfiledataloadpanecontrol.js",
+          "size": 5545
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfiledirectquerypanecontrol.js",
+          "size": 2489
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfilepublisheddatasetpanecontrol.js",
+          "size": 3105
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfileregionalsettingspanecontrol.js",
+          "size": 2128
+        },
+        {
+          "name": "web/ts/floatingdialog/currentfileregionalsettingspaneviewmodel.js",
+          "size": 1752
+        },
+        {
+          "name": "web/ts/floatingdialog/dataloadpanecontrol.js",
+          "size": 2239
+        },
+        {
+          "name": "web/ts/floatingdialog/dataloadpaneviewmodel.js",
+          "size": 6915
+        },
+        {
+          "name": "web/ts/floatingdialog/diagnosticspanecontrol.js",
+          "size": 2780
+        },
+        {
+          "name": "web/ts/floatingdialog/directqueryconnectionsettingsdialog.js",
+          "size": 2052
+        },
+        {
+          "name": "web/ts/floatingdialog/directquerypanecontrol.js",
+          "size": 1160
+        },
+        {
+          "name": "web/ts/floatingdialog/disabledregionalsettingswithreportlocalecontrol.js",
+          "size": 2825
+        },
+        {
+          "name": "web/ts/floatingdialog/disabledtabcontrol.js",
+          "size": 1994
+        },
+        {
+          "name": "web/ts/floatingdialog/disabledtelemetryerrordialog.js",
+          "size": 2250
+        },
+        {
+          "name": "web/ts/floatingdialog/enteremaildialog.js",
+          "size": 3577
+        },
+        {
+          "name": "web/ts/floatingdialog/exporttemplatedialog.js",
+          "size": 1717
+        },
+        {
+          "name": "web/ts/floatingdialog/feedbackvalueapprovaldialog.js",
+          "size": 7277
+        },
+        {
+          "name": "web/ts/floatingdialog/globalreportsettingstabpanecontrol.js",
+          "size": 3840
+        },
+        {
+          "name": "web/ts/floatingdialog/importcustomvisualsecuritywarningdialog.js",
+          "size": 2112
+        },
+        {
+          "name": "web/ts/floatingdialog/importfromexceldialog.js",
+          "size": 1847
+        },
+        {
+          "name": "web/ts/floatingdialog/kochoosegatewaydialog.js",
+          "size": 2219
+        },
+        {
+          "name": "web/ts/floatingdialog/koemulateroledialog.js",
+          "size": 7156
+        },
+        {
+          "name": "web/ts/floatingdialog/koinstallpythondependenciesdialog.js",
+          "size": 4766
+        },
+        {
+          "name": "web/ts/floatingdialog/koinstallrdependenciesdialog.js",
+          "size": 4671
+        },
+        {
+          "name": "web/ts/floatingdialog/kopublishdialog.js",
+          "size": 8689
+        },
+        {
+          "name": "web/ts/floatingdialog/kopublishtogroupdialog.js",
+          "size": 11364
+        },
+        {
+          "name": "web/ts/floatingdialog/kopublishtopowerbiservicefilenamedialog.js",
+          "size": 3604
+        },
+        {
+          "name": "web/ts/floatingdialog/kopublishtossrsdialog.js",
+          "size": 3561
+        },
+        {
+          "name": "web/ts/floatingdialog/kopublishwithimpactviewdialog.js",
+          "size": 3165
+        },
+        {
+          "name": "web/ts/floatingdialog/kosetstoragemodedialog.js",
+          "size": 2249
+        },
+        {
+          "name": "web/ts/floatingdialog/kossrsopensavedialog.js",
+          "size": 12978
+        },
+        {
+          "name": "web/ts/floatingdialog/kossrsselectreportserverdialog.js",
+          "size": 9575
+        },
+        {
+          "name": "web/ts/floatingdialog/kouserinfodialog.js",
+          "size": 3133
+        },
+        {
+          "name": "web/ts/floatingdialog/messagewithinfodialog.js",
+          "size": 1729
+        },
+        {
+          "name": "web/ts/floatingdialog/multipleliveconnectionsdialog.js",
+          "size": 1911
+        },
+        {
+          "name": "web/ts/floatingdialog/powerbiglobalregionalsettingspanecontrol.js",
+          "size": 3142
+        },
+        {
+          "name": "web/ts/floatingdialog/previewfeaturespanecontrol.js",
+          "size": 2193
+        },
+        {
+          "name": "web/ts/floatingdialog/pythonconfigpanecontrol.js",
+          "size": 4798
+        },
+        {
+          "name": "web/ts/floatingdialog/queryreductionpanecontrol.js",
+          "size": 2782
+        },
+        {
+          "name": "web/ts/floatingdialog/radiobuttonselectdialog.js",
+          "size": 1805
+        },
+        {
+          "name": "web/ts/floatingdialog/rconfigpanecontrol.js",
+          "size": 4693
+        },
+        {
+          "name": "web/ts/floatingdialog/reportableerrordialog.js",
+          "size": 2463
+        },
+        {
+          "name": "web/ts/floatingdialog/reportsettingstabpanecontrol.js",
+          "size": 5697
+        },
+        {
+          "name": "web/ts/floatingdialog/savesettingspanecontrol.js",
+          "size": 3462
+        },
+        {
+          "name": "web/ts/floatingdialog/securitypanecontrol.js",
+          "size": 2666
+        },
+        {
+          "name": "web/ts/floatingdialog/signupdialog.js",
+          "size": 1845
+        },
+        {
+          "name": "web/ts/floatingdialog/startdialog.js",
+          "size": 23067
+        },
+        {
+          "name": "web/ts/floatingdialog/templategallerydialog.js",
+          "size": 2921
+        },
+        {
+          "name": "web/ts/floatingdialog/updatenotificationsviewmodel.js",
+          "size": 805
+        },
+        {
+          "name": "web/ts/floatingdialog/updatewithexpirationpanecontrol.js",
+          "size": 3012
+        },
+        {
+          "name": "web/ts/hostresolver.js",
+          "size": 629
+        },
+        {
+          "name": "web/ts/interopobjectrepository.js",
+          "size": 3006
+        },
+        {
+          "name": "web/ts/knockoutbindings/accessibleclick.js",
+          "size": 1237
+        },
+        {
+          "name": "web/ts/navigator/liveconnectnavigatorfloatingdialog.js",
+          "size": 15790
+        },
+        {
+          "name": "web/ts/navigator/liveconnectnavigatorfloatingdialogviewhost.js",
+          "size": 1855
+        },
+        {
+          "name": "web/ts/navigator/powerbiservicenavigatorfloatingdialog.js",
+          "size": 16683
+        },
+        {
+          "name": "web/ts/navigator/powerbiservicenavigatorfloatingdialogviewhost.js",
+          "size": 1873
+        },
+        {
+          "name": "web/ts/relationships/datamodel.js",
+          "size": 2125
+        },
+        {
+          "name": "web/ts/viewmodels/tableviewmodel.js",
+          "size": 7642
+        },
+        {
+          "name": "web/ts/visualsandboxerrorhandler.js",
+          "size": 6757
+        },
+        {
+          "name": "floatingdialog/kobrowserdialog/kobrowserdialog.js",
+          "size": 9621
+        },
+        {
+          "name": "powerbistringresources.js",
+          "size": 598033
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.pbidark.css",
+          "size": 639479
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.pbidark.css",
+          "size": 10810
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.pbidark.css",
+          "size": 145936
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.pbidark.css",
+          "size": 70239
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.pbidark.css",
+          "size": 69974
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.pbidark.css",
+          "size": 73977
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.pbidark.css",
+          "size": 110139
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.pbidark.css",
+          "size": 396
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.pbidark.css",
+          "size": 2195
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.pbidark.css",
+          "size": 145787
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.pbidark.css",
+          "size": 108733
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.pbidark.css",
+          "size": 70236
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.pbidark.css",
+          "size": 74652
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.pbidark.css",
+          "size": 69811
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.pbidark.css",
+          "size": 1531
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.pbidark.css",
+          "size": 105019
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.pbidark.css",
+          "size": 85402
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.pbidark.css",
+          "size": 70952
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.pbidark.css",
+          "size": 108033
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.pbidark.css",
+          "size": 76391
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.pbidark.css",
+          "size": 76391
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.pbidark.css",
+          "size": 62702
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.pbidark.css",
+          "size": 505
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.pbidark.css",
+          "size": 1912
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.pbidark.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.pbidark.css",
+          "size": 1420
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.pbidark.css",
+          "size": 109
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.pbidark.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.pbidark.css",
+          "size": 619
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.pbidark.css",
+          "size": 4513
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.pbidark.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.pbidark.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.pbidark.css",
+          "size": 76492
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.pbidark.css",
+          "size": 112308
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.pbidark.css",
+          "size": 106889
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.pbidark.css",
+          "size": 75480
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.pbidark.css",
+          "size": 108817
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.pbidark.css",
+          "size": 192261
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.pbidark.css",
+          "size": 209914
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.pbidark.css",
+          "size": 112905
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.pbidark.css",
+          "size": 70453
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.pbidark.css",
+          "size": 78515
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.pbidark.css",
+          "size": 69724
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.pbidark.css",
+          "size": 144849
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.pbidark.css",
+          "size": 932
+        },
+        {
+          "name": "web/css/shared/buttontheme.pbidark.css",
+          "size": 1463
+        },
+        {
+          "name": "web/css/shared/datasourceicons.pbidark.css",
+          "size": 1095
+        },
+        {
+          "name": "web/css/shared/fontoverrides.pbidark.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.pbidark.css",
+          "size": 83104
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.pbidark.css",
+          "size": 70196
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.pbidark.css",
+          "size": 71760
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.pbidark.css",
+          "size": 70363
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.pbilight.css",
+          "size": 641000
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.pbilight.css",
+          "size": 10681
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.pbilight.css",
+          "size": 146128
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.pbilight.css",
+          "size": 70263
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.pbilight.css",
+          "size": 69998
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.pbilight.css",
+          "size": 74007
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.pbilight.css",
+          "size": 110286
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.pbilight.css",
+          "size": 396
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.pbilight.css",
+          "size": 2054
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.pbilight.css",
+          "size": 145979
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.pbilight.css",
+          "size": 108880
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.pbilight.css",
+          "size": 70260
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.pbilight.css",
+          "size": 74685
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.pbilight.css",
+          "size": 69835
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.pbilight.css",
+          "size": 1396
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.pbilight.css",
+          "size": 105145
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.pbilight.css",
+          "size": 85483
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.pbilight.css",
+          "size": 70982
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.pbilight.css",
+          "size": 108145
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.pbilight.css",
+          "size": 76430
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.pbilight.css",
+          "size": 76430
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.pbilight.css",
+          "size": 62588
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.pbilight.css",
+          "size": 505
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.pbilight.css",
+          "size": 1676
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.pbilight.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.pbilight.css",
+          "size": 1279
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.pbilight.css",
+          "size": 109
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.pbilight.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.pbilight.css",
+          "size": 478
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.pbilight.css",
+          "size": 4311
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.pbilight.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.pbilight.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.pbilight.css",
+          "size": 76534
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.pbilight.css",
+          "size": 112432
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.pbilight.css",
+          "size": 107001
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.pbilight.css",
+          "size": 75528
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.pbilight.css",
+          "size": 108932
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.pbilight.css",
+          "size": 192801
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.pbilight.css",
+          "size": 210490
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.pbilight.css",
+          "size": 113026
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.pbilight.css",
+          "size": 70480
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.pbilight.css",
+          "size": 78566
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.pbilight.css",
+          "size": 69748
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.pbilight.css",
+          "size": 145041
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.pbilight.css",
+          "size": 791
+        },
+        {
+          "name": "web/css/shared/buttontheme.pbilight.css",
+          "size": 1322
+        },
+        {
+          "name": "web/css/shared/datasourceicons.pbilight.css",
+          "size": 1101
+        },
+        {
+          "name": "web/css/shared/fontoverrides.pbilight.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.pbilight.css",
+          "size": 83164
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.pbilight.css",
+          "size": 70220
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.pbilight.css",
+          "size": 71745
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.pbilight.css",
+          "size": 70387
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.pbiteal.css",
+          "size": 671443
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.pbiteal.css",
+          "size": 10669
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.pbiteal.css",
+          "size": 145816
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.pbiteal.css",
+          "size": 70119
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.pbiteal.css",
+          "size": 69854
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.pbiteal.css",
+          "size": 73857
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.pbiteal.css",
+          "size": 110028
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.pbiteal.css",
+          "size": 396
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.pbiteal.css",
+          "size": 2054
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.pbiteal.css",
+          "size": 145667
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.pbiteal.css",
+          "size": 108622
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.pbiteal.css",
+          "size": 70116
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.pbiteal.css",
+          "size": 74535
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.pbiteal.css",
+          "size": 69691
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.pbiteal.css",
+          "size": 1390
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.pbiteal.css",
+          "size": 104899
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.pbiteal.css",
+          "size": 85285
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.pbiteal.css",
+          "size": 70832
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.pbiteal.css",
+          "size": 107893
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.pbiteal.css",
+          "size": 76268
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.pbiteal.css",
+          "size": 76268
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.pbiteal.css",
+          "size": 62498
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.pbiteal.css",
+          "size": 505
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.pbiteal.css",
+          "size": 1676
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.pbiteal.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.pbiteal.css",
+          "size": 1279
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.pbiteal.css",
+          "size": 109
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.pbiteal.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.pbiteal.css",
+          "size": 478
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.pbiteal.css",
+          "size": 4311
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.pbiteal.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.pbiteal.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.pbiteal.css",
+          "size": 76372
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.pbiteal.css",
+          "size": 112174
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.pbiteal.css",
+          "size": 106749
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.pbiteal.css",
+          "size": 75360
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.pbiteal.css",
+          "size": 108680
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.pbiteal.css",
+          "size": 192141
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.pbiteal.css",
+          "size": 209800
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.pbiteal.css",
+          "size": 112768
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.pbiteal.css",
+          "size": 70336
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.pbiteal.css",
+          "size": 78404
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.pbiteal.css",
+          "size": 69604
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.pbiteal.css",
+          "size": 144729
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.pbiteal.css",
+          "size": 791
+        },
+        {
+          "name": "web/css/shared/buttontheme.pbiteal.css",
+          "size": 1322
+        },
+        {
+          "name": "web/css/shared/datasourceicons.pbiteal.css",
+          "size": 1095
+        },
+        {
+          "name": "web/css/shared/fontoverrides.pbiteal.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.pbiteal.css",
+          "size": 82984
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.pbiteal.css",
+          "size": 70076
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.pbiteal.css",
+          "size": 71601
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.pbiteal.css",
+          "size": 70243
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.rtl.pbidark.css",
+          "size": 639549
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.rtl.pbidark.css",
+          "size": 10818
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.rtl.pbidark.css",
+          "size": 146027
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.rtl.pbidark.css",
+          "size": 70327
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.rtl.pbidark.css",
+          "size": 70062
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.rtl.pbidark.css",
+          "size": 74069
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.rtl.pbidark.css",
+          "size": 110229
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.rtl.pbidark.css",
+          "size": 395
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.rtl.pbidark.css",
+          "size": 2190
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.rtl.pbidark.css",
+          "size": 145880
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.rtl.pbidark.css",
+          "size": 108821
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.rtl.pbidark.css",
+          "size": 70324
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.rtl.pbidark.css",
+          "size": 74742
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.rtl.pbidark.css",
+          "size": 69899
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.rtl.pbidark.css",
+          "size": 1531
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.rtl.pbidark.css",
+          "size": 105109
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.rtl.pbidark.css",
+          "size": 85492
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.rtl.pbidark.css",
+          "size": 71042
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.rtl.pbidark.css",
+          "size": 108126
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.rtl.pbidark.css",
+          "size": 76479
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.rtl.pbidark.css",
+          "size": 76479
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.rtl.pbidark.css",
+          "size": 62722
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.rtl.pbidark.css",
+          "size": 503
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.rtl.pbidark.css",
+          "size": 1912
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.rtl.pbidark.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.rtl.pbidark.css",
+          "size": 1420
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.rtl.pbidark.css",
+          "size": 108
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.rtl.pbidark.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.rtl.pbidark.css",
+          "size": 618
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.rtl.pbidark.css",
+          "size": 4512
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.rtl.pbidark.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.rtl.pbidark.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.rtl.pbidark.css",
+          "size": 76583
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.rtl.pbidark.css",
+          "size": 112400
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.rtl.pbidark.css",
+          "size": 106981
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.rtl.pbidark.css",
+          "size": 75570
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.rtl.pbidark.css",
+          "size": 108907
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.rtl.pbidark.css",
+          "size": 192349
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.rtl.pbidark.css",
+          "size": 210010
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.rtl.pbidark.css",
+          "size": 112999
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.rtl.pbidark.css",
+          "size": 70541
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.rtl.pbidark.css",
+          "size": 78603
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.rtl.pbidark.css",
+          "size": 69812
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.rtl.pbidark.css",
+          "size": 144940
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.rtl.pbidark.css",
+          "size": 936
+        },
+        {
+          "name": "web/css/shared/buttontheme.rtl.pbidark.css",
+          "size": 1463
+        },
+        {
+          "name": "web/css/shared/datasourceicons.rtl.pbidark.css",
+          "size": 1095
+        },
+        {
+          "name": "web/css/shared/fontoverrides.rtl.pbidark.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.rtl.pbidark.css",
+          "size": 83195
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.rtl.pbidark.css",
+          "size": 70285
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.rtl.pbidark.css",
+          "size": 71849
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.rtl.pbidark.css",
+          "size": 70451
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.rtl.pbilight.css",
+          "size": 641070
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.rtl.pbilight.css",
+          "size": 10689
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.rtl.pbilight.css",
+          "size": 146219
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.rtl.pbilight.css",
+          "size": 70351
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.rtl.pbilight.css",
+          "size": 70086
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.rtl.pbilight.css",
+          "size": 74099
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.rtl.pbilight.css",
+          "size": 110376
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.rtl.pbilight.css",
+          "size": 395
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.rtl.pbilight.css",
+          "size": 2049
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.rtl.pbilight.css",
+          "size": 146072
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.rtl.pbilight.css",
+          "size": 108968
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.rtl.pbilight.css",
+          "size": 70348
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.rtl.pbilight.css",
+          "size": 74775
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.rtl.pbilight.css",
+          "size": 69923
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.rtl.pbilight.css",
+          "size": 1396
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.rtl.pbilight.css",
+          "size": 105235
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.rtl.pbilight.css",
+          "size": 85573
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.rtl.pbilight.css",
+          "size": 71072
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.rtl.pbilight.css",
+          "size": 108238
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.rtl.pbilight.css",
+          "size": 76518
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.rtl.pbilight.css",
+          "size": 76518
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.rtl.pbilight.css",
+          "size": 62608
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.rtl.pbilight.css",
+          "size": 503
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.rtl.pbilight.css",
+          "size": 1676
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.rtl.pbilight.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.rtl.pbilight.css",
+          "size": 1279
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.rtl.pbilight.css",
+          "size": 108
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.rtl.pbilight.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.rtl.pbilight.css",
+          "size": 477
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.rtl.pbilight.css",
+          "size": 4310
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.rtl.pbilight.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.rtl.pbilight.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.rtl.pbilight.css",
+          "size": 76625
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.rtl.pbilight.css",
+          "size": 112524
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.rtl.pbilight.css",
+          "size": 107093
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.rtl.pbilight.css",
+          "size": 75618
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.rtl.pbilight.css",
+          "size": 109022
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.rtl.pbilight.css",
+          "size": 192889
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.rtl.pbilight.css",
+          "size": 210586
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.rtl.pbilight.css",
+          "size": 113120
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.rtl.pbilight.css",
+          "size": 70568
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.rtl.pbilight.css",
+          "size": 78654
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.rtl.pbilight.css",
+          "size": 69836
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.rtl.pbilight.css",
+          "size": 145132
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.rtl.pbilight.css",
+          "size": 795
+        },
+        {
+          "name": "web/css/shared/buttontheme.rtl.pbilight.css",
+          "size": 1322
+        },
+        {
+          "name": "web/css/shared/datasourceicons.rtl.pbilight.css",
+          "size": 1101
+        },
+        {
+          "name": "web/css/shared/fontoverrides.rtl.pbilight.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.rtl.pbilight.css",
+          "size": 83255
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.rtl.pbilight.css",
+          "size": 70309
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.rtl.pbilight.css",
+          "size": 71834
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.rtl.pbilight.css",
+          "size": 70475
+        },
+        {
+          "name": "web/css/controls/queriesview/queryeditorcontrol.rtl.pbiteal.css",
+          "size": 671513
+        },
+        {
+          "name": "web/css/controls/queriesview/ribboncontrol.rtl.pbiteal.css",
+          "size": 10677
+        },
+        {
+          "name": "web/css/floatingdialog/cloudstartdialog.rtl.pbiteal.css",
+          "size": 145907
+        },
+        {
+          "name": "web/css/floatingdialog/directqueryconnectionsettingsdialog.rtl.pbiteal.css",
+          "size": 70207
+        },
+        {
+          "name": "web/css/floatingdialog/disabledtelemetryerrordialog.rtl.pbiteal.css",
+          "size": 69942
+        },
+        {
+          "name": "web/css/floatingdialog/enteremaildialog.rtl.pbiteal.css",
+          "size": 73949
+        },
+        {
+          "name": "web/css/floatingdialog/feedbackvalueapprovaldialog.rtl.pbiteal.css",
+          "size": 110118
+        },
+        {
+          "name": "web/css/floatingdialog/kopowerbimanagedatasourcesdialog.rtl.pbiteal.css",
+          "size": 395
+        },
+        {
+          "name": "web/css/floatingdialog/navigator/powerbiservicenavigatorfloatingdialog.rtl.pbiteal.css",
+          "size": 2049
+        },
+        {
+          "name": "web/css/floatingdialog/onpremstartdialog.rtl.pbiteal.css",
+          "size": 145760
+        },
+        {
+          "name": "web/css/floatingdialog/radiobuttonselectdialog.rtl.pbiteal.css",
+          "size": 108710
+        },
+        {
+          "name": "web/css/floatingdialog/reportableerrordialog.rtl.pbiteal.css",
+          "size": 70204
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoveredfilesdialog.rtl.pbiteal.css",
+          "size": 74625
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/autorecoverykeepordeletedialog.rtl.pbiteal.css",
+          "size": 69779
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/disabledtabcontrol.rtl.pbiteal.css",
+          "size": 1390
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importcustomvisualsecuritywarningdialog.rtl.pbiteal.css",
+          "size": 104989
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/importfromexceldialog.rtl.pbiteal.css",
+          "size": 85375
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kochoosegatewaydialog.rtl.pbiteal.css",
+          "size": 70922
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koemulateroledialog.rtl.pbiteal.css",
+          "size": 107986
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallpythondependenciesdialog.rtl.pbiteal.css",
+          "size": 76356
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/koinstallrdependenciesdialog.rtl.pbiteal.css",
+          "size": 76356
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialog.rtl.pbiteal.css",
+          "size": 62518
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogautorecoverypane.rtl.pbiteal.css",
+          "size": 503
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcopilotsettings.rtl.pbiteal.css",
+          "size": 1676
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogcurrentfiledataloadpane.rtl.pbiteal.css",
+          "size": 213
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdataloadpane.rtl.pbiteal.css",
+          "size": 1279
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogdirectquerypane.rtl.pbiteal.css",
+          "size": 108
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogglobalreportsettingspane.rtl.pbiteal.css",
+          "size": 173
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogpreviewfeaturespane.rtl.pbiteal.css",
+          "size": 477
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogreportsettingspane.rtl.pbiteal.css",
+          "size": 4310
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogsavesettingspane.rtl.pbiteal.css",
+          "size": 192
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kooptionsdialogscriptconfigpane.rtl.pbiteal.css",
+          "size": 1211
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishdialog.rtl.pbiteal.css",
+          "size": 76463
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtogroupdialog.rtl.pbiteal.css",
+          "size": 112266
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtopowerbiservicefilenamedialog.rtl.pbiteal.css",
+          "size": 106841
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishtossrsdialog.rtl.pbiteal.css",
+          "size": 75450
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kopublishwithimpactviewdialog.rtl.pbiteal.css",
+          "size": 108770
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kosetstoragemodedialog.rtl.pbiteal.css",
+          "size": 192229
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsopensavedialog.rtl.pbiteal.css",
+          "size": 209896
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/kossrsselectreportserverdialog.rtl.pbiteal.css",
+          "size": 112862
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/messagewithinfodialog.rtl.pbiteal.css",
+          "size": 70424
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/multipleliveconnectionsdialog.rtl.pbiteal.css",
+          "size": 78492
+        },
+        {
+          "name": "web/css/floatingdialog/simpledialog/signupdialog.rtl.pbiteal.css",
+          "size": 69692
+        },
+        {
+          "name": "web/css/floatingdialog/startdialog.rtl.pbiteal.css",
+          "size": 144820
+        },
+        {
+          "name": "web/css/preview/liveaspreviewtheme.rtl.pbiteal.css",
+          "size": 795
+        },
+        {
+          "name": "web/css/shared/buttontheme.rtl.pbiteal.css",
+          "size": 1322
+        },
+        {
+          "name": "web/css/shared/datasourceicons.rtl.pbiteal.css",
+          "size": 1095
+        },
+        {
+          "name": "web/css/shared/fontoverrides.rtl.pbiteal.css",
+          "size": 458
+        },
+        {
+          "name": "web/dialogs/loadtoreportdialog/koloadtoreportdialog.rtl.pbiteal.css",
+          "size": 83075
+        },
+        {
+          "name": "web/dialogs/powerbidesktopeuladialog/powerbidesktopeuladialog.rtl.pbiteal.css",
+          "size": 70165
+        },
+        {
+          "name": "web/dialogs/webview2installfaildialog/kowebview2installfaildialog.rtl.pbiteal.css",
+          "size": 71690
+        },
+        {
+          "name": "web/dialogs/webview2installingdialog/kowebview2installingdialog.rtl.pbiteal.css",
+          "size": 70331
+        }
+      ],
+      "list": "manifest_resources",
+      "offset": 0,
+      "total": 890
+    }
+  },
+  "summary": "Part of managed_assembly_show evidence (page).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 890,
+    "total": 890
+  },
+  "locations": [],
+  "links": [
+    "ev_0ade604b2211812c3fdc72ca071fb3b382c3558bc7977c7d545c5a5c69952e9b"
+  ]
+}

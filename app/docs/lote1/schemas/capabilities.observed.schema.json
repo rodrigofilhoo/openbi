@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Built-in visual capabilities (observed in desktop.min.js capability factories)",
+  "type": "object",
+  "properties": {
+    "dataRoles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "displayName"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "Grouping",
+              "Measure",
+              "GroupingOrMeasure"
+            ]
+          },
+          "displayName": {
+            "type": "string",
+            "description": "localized key, e.g. Role_DisplayName_Axis"
+          },
+          "displayOrder": {
+            "type": "number"
+          },
+          "description": {
+            "type": "string"
+          },
+          "requiredTypes": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "preferredTypes": {
+            "type": "array"
+          },
+          "cartesianKind": {
+            "enum": [
+              "X",
+              "Y"
+            ]
+          },
+          "joinPredicate": {
+            "enum": [
+              "None"
+            ]
+          },
+          "disallowedWithVisualCalculations": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "dataViewMappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "properties": {
+                  "min": {
+                    "type": "integer"
+                  },
+                  "max": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          },
+          "categorical": {
+            "type": "object"
+          },
+          "table": {
+            "type": "object"
+          },
+          "matrix": {
+            "type": "object"
+          },
+          "single": {
+            "type": "object"
+          },
+          "tree": {
+            "type": "object"
+          },
+          "scriptResult": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "objects": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "displayName": {
+            "type": "string"
+          },
+          "properties": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "displayName": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "object",
+                  "description": "bool | numeric | integer | text | fill.solid.color | fillRule | enumeration | formatting.* | queryTransform | scripting"
+                },
+                "suppressFormatPainterCopy": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sorting": {
+      "type": "object"
+    },
+    "drilldown": {
+      "type": "object"
+    },
+    "supportsHighlight": {
+      "type": "boolean"
+    },
+    "supportsSelection": {
+      "type": "boolean"
+    },
+    "supportsMultiVisualSelection": {
+      "type": "boolean"
+    },
+    "suppressDefaultTitle": {
+      "type": "boolean"
+    },
+    "suppressVisualCalc": {
+      "type": "boolean"
+    },
+    "grouping": {
+      "type": "object"
+    }
+  }
+}

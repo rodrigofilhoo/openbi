@@ -1,0 +1,45 @@
+{
+  "id": "ev_6372ca1f93b7a0fe72c58ec97eb527b068c712b80cbe958ee289fbe72f7ad660",
+  "subject": {
+    "kind": "pe",
+    "sha256": "f71b381764721eed28bd731240ea22528f922f01efc23f11744b26cad23fd3c7",
+    "name": "msmdsrv.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x100681260"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x100681260",
+    "function": "FUN_100681260",
+    "pseudo_code": "\r\nvoid FUN_100681260(longlong param_1,longlong *param_2,undefined8 param_3,longlong param_4,\r\n                  undefined8 param_5)\r\n\r\n{\r\n  _FILETIME _Var1;\r\n  _FILETIME _Var2;\r\n  int iVar3;\r\n  undefined8 uVar4;\r\n  longlong lVar5;\r\n  longlong lVar6;\r\n  ULONGLONG UVar7;\r\n  longlong lVar8;\r\n  undefined1 auStack_598 [32];\r\n  longlong *local_578;\r\n  longlong *local_570;\r\n  _FILETIME *local_568;\r\n  _FILETIME local_558;\r\n  undefined4 local_550;\r\n  LPVOID local_548;\r\n  longlong lStack_540;\r\n  undefined8 local_538;\r\n  undefined8 local_530;\r\n  LARGE_INTEGER local_528;\r\n  LARGE_INTEGER local_520 [2];\r\n  undefined4 local_510;\r\n  char local_50c;\r\n  undefined8 local_508;\r\n  longlong local_500;\r\n  undefined8 local_4f8;\r\n  longlong local_4f0;\r\n  undefined8 local_4e8;\r\n  undefined1 local_4d8 [16];\r\n  longlong local_4c8;\r\n  undefined1 local_488 [1048];\r\n  undefined8 local_70;\r\n  undefined8 local_68;\r\n  undefined8 local_60;\r\n  ulonglong local_58;\r\n  \r\n  local_530 = 0xfffffffffffffffe;\r\n  local_58 = DAT_10419e640 ^ (ulonglong)auStack_598;\r\n  local_550 = 0;\r\n  local_548 = (LPVOID)0x0;\r\n  local_538 = 0;\r\n  lStack_540 = 0;\r\n  local_548 = TlsGetValue(*(DWORD *)(DAT_10419f600 + 8));\r\n  lVar8 = (longlong)local_548 + 0x20;\r\n  if (local_548 == (LPVOID)0x0) {\r\n    lVar8 = 0;\r\n  }\r\n  lStack_540 = lVar8;\r\n  uVar4 = (**(code **)(**(longlong **)(lVar8 + 0x28) + 0x80))();\r\n  local_570 = (longlong *)CONCAT44(local_570._4_4_,0x3ee1);\r\n  local_578 = (longlong *)0x102e6b050;\r\n  local_538 = uVar4;\r\n  FUN_100407b70(0,3,\r\n                L\"Decompression of sequentially compressed ABF (Xpress9) started. in %S [%S @ %d]\",\r\n                \"PCASTDDLRootImageLoad::DecompressSequentiallyCompressedXPress9Stream\");\r\n  GetSystemTimeAsFileTime((LPFILETIME)&local_528.s);\r\n  FUN_100408910(0x345,local_528.QuadPart);\r\n  lVar5 = FUN_100409310();\r\n  if (lVar5 == 0) {\r\n    local_50c = '\\0';\r\n  }\r\n  else {\r\n    local_50c = '\\x01';\r\n    local_510 = 0x346;\r\n    QueryPerformanceCounter(local_520);\r\n  }\r\n  FUN_100408910(0x349,0);\r\n  iVar3 = FUN_100a78730(*(longlong *)(param_4 + 0x10) + 0x20,local_4d8,0);\r\n  if (iVar3 < 0) {\r\n                    /* WARNING: Subroutine does not return */\r\n    FUN_1023d2a70(iVar3);\r\n  }\r\n  lVar5 = local_4c8 + -0x66;\r\n  local_528.QuadPart = 0;\r\n  local_558.dwLowDateTime = 0;\r\n  local_558.dwHighDateTime = 0;\r\n  local_550 = 1;\r\n  local_578 = (longlong *)0x0;\r\n  local_570 = param_2;\r\n  iVar3 = FUN_10065f800(&local_558,0,0,0);\r\n  _Var1 = local_558;\r\n  if (iVar3 < 0) {\r\n                    /* WARNING: Subroutine does not return */\r\n    FUN_1023d2a60(iVar3);\r\n  }\r\n  local_558.dwLowDateTime = 0;\r\n  local_558.dwHighDateTime = 0;\r\n  _Var2 = local_558;\r\n  local_558.dwLowDateTime = _Var1.dwLowDateTime;\r\n  local_558.dwHighDateTime = _Var1.dwHighDateTime;\r\n  local_528.s.LowPart = local_558.dwLowDateTime;\r\n  local_528.s.HighPart = local_558.dwHighDateTime;\r\n  local_550 = 0;\r\n  local_558 = _Var2;\r\n  iVar3 = FUN_100424590((longlong)_Var1 + 0x28,0,0,0);\r\n  if (iVar3 < 0) {\r\n                    /* WARNING: Subroutine does not return */\r\n    FUN_1023d2a60(iVar3);\r\n  }\r\n  iVar3 = FUN_100a77f30(_Var1);\r\n  if (iVar3 < 0) {\r\n                    /* WARNING: Subroutine does not return */\r\n    FUN_1023d2a60(iVar3);\r\n  }\r\n  memset(local_488,0,0x430);\r\n  local_70 = 0;\r\n  local_68 = 0;\r\n  local_60 = param_5;\r\n  iVar3 = FUN_102576140(local_488,1);\r\n  if (-1 < iVar3) {\r\n    local_558.dwLowDateTime = 0xffffffff;\r\n    lVar6 = (**(code **)(**(longlong **)(lVar8 + 0x28) + 0x48))\r\n                      (*(longlong **)(lVar8 + 0x28),0x200000,&local_558);\r\n    if (lVar6 != 0) {\r\n      local_4f8 = 0x200000;\r\n      local_558.dwLowDateTime = 0xffffffff;\r\n      local_500 = lVar6;\r\n      local_4f0 = (**(code **)(**(longlong **)(lVar8 + 0x28) + 0x48))\r\n                            (*(longlong **)(lVar8 + 0x28),0x400000,&local_558);\r\n      if (local_4f0 != 0) {\r\n        local_4e8 = 0x400000;\r\n        local_508 = *(undefined8 *)(param_4 + 0x10);\r\n        while( true ) {\r\n          if (lVar5 == 0) {\r\n            local_528.QuadPart = 0;\r\n            if (*(longlong **)(param_4 + 0x10) != (longlong *)0x0) {\r\n              (**(code **)(**(longlong **)(param_4 + 0x10) + 0x10))();\r\n            }\r\n            *(_FILETIME *)(param_4 + 0x10) = _Var1;\r\n            local_570 = (longlong *)CONCAT44(local_570._4_4_,0x3f14);\r\n            local_578 = (longlong *)0x102e6b050;\r\n            FUN_100407b70(0,3,\r\n                          L\"Decompression of sequentially compressed ABF (Xpress9) finished. in %S [%S @ %d]\"\r\n                          ,\"PCASTDDLRootImageLoad::DecompressSequentiallyCompressedXPress9Stream\");\r\n            FUN_102575b60(local_488);\r\n            if (local_50c != '\\0') {\r\n              QueryPerformanceCounter(&local_528);\r\n              FUN_100408910(local_510,local_528.QuadPart - (longlong)local_520[0]);\r\n              local_50c = '\\0';\r\n            }\r\n            (**(code **)(**(longlong **)(lVar8 + 0x28) + 0x88))(*(longlong **)(lVar8 + 0x28),uVar4);\r\n            FUN_100401000(local_58 ^ (ulonglong)auStack_598);\r\n            return;\r\n          }\r\n          UVar7 = GetTickCount64();\r\n          if ((0xf9 < UVar7 - *(longlong *)(param_1 + 0x3c0)) &&\r\n             (iVar3 = FUN_100408b60(param_1), iVar3 < 0)) break;\r\n          local_568 = &local_558;\r\n          local_570 = &local_500;\r\n          local_578 = &local_4f0;\r\n          iVar3 = FUN_100714750(*(undefined8 *)(param_4 + 0x10),local_488,param_3,_Var1);\r\n          if (iVar3 < 0) {\r\n                    /* WARNING: Subroutine does not return */\r\n            FUN_1023d2a60(iVar3);\r\n          }\r\n          lVar5 = lVar5 - (longlong)local_558;\r\n          if (0x200000 < *(ulonglong *)(*(longlong *)(param_4 + 0x10) + 0x80)) {\r\n            FUN_100a77a90(&local_508,1);\r\n          }\r\n        }\r\n                    /* WARNING: Subroutine does not return */\r\n        FUN_1023d2a60(iVar3);\r\n      }\r\n    }\r\n                    /* WARNING: Subroutine does not return */\r\n    FUN_100918500();\r\n  }\r\n                    /* WARNING: Subroutine does not return */\r\n  FUN_1023d2a60(iVar3);\r\n}\r\n\r\n",
+    "signature": "void FUN_100681260(longlong param_1,longlong *param_2,undefined8 param_3,longlong param_4,undefined8 param_5);"
+  },
+  "summary": "Pseudo-C for FUN_100681260 from the Deep engine (175 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x100681260"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

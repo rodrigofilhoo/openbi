@@ -1,0 +1,9 @@
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\ab_glyph_rasterizer/e52b9fcbf6308720\out\ab_glyph_rasterizer-e52b9fcbf6308720.d: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\ab_glyph_rasterizer/e52b9fcbf6308720\out\libab_glyph_rasterizer-e52b9fcbf6308720.rlib: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\ab_glyph_rasterizer/e52b9fcbf6308720\out\libab_glyph_rasterizer-e52b9fcbf6308720.rmeta: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
+
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs:

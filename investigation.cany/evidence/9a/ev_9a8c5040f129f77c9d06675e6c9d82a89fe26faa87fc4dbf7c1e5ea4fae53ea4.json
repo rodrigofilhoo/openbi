@@ -1,0 +1,567 @@
+{
+  "id": "ev_9a8c5040f129f77c9d06675e6c9d82a89fe26faa87fc4dbf7c1e5ea4fae53ea4",
+  "subject": {
+    "kind": "managed",
+    "sha256": "61ae4ec6e63d0c5db1d8be6f9ea3ffe9daa753fb04119f5f41a87939017a3c01",
+    "name": "PBIDesktop.exe"
+  },
+  "operation": "managed_assembly_show",
+  "params": {
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe"
+  },
+  "result": {
+    "assembly": {
+      "culture": "",
+      "flags": 1,
+      "hash_algorithm": 32772,
+      "name": "PBIDesktop",
+      "public_key_bytes": 160,
+      "version": "1.0.0.0"
+    },
+    "assembly_attributes": [
+      {
+        "attribute_type": "System.Runtime.CompilerServices.ExtensionAttribute",
+        "complete": true,
+        "fixed_args": [],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Runtime.CompilerServices.CompilationRelaxationsAttribute",
+        "complete": true,
+        "fixed_args": [
+          8
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Runtime.CompilerServices.RuntimeCompatibilityAttribute",
+        "complete": true,
+        "fixed_args": [],
+        "named_args": {
+          "WrapNonExceptionThrows": true
+        },
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Diagnostics.DebuggableAttribute",
+        "complete": true,
+        "fixed_args": [
+          2
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Runtime.CompilerServices.InternalsVisibleToAttribute",
+        "complete": true,
+        "fixed_args": [
+          "Microsoft.PowerBIMercury, PublicKey=0024000004800000940000000602000000240000525341310004000001000100197c25d0a04f73cb271e8181dba1c0c713df8deebb25864541a66670500f34896d280484b45fe1ff6c29f2ee7aa175d8bcbd0c83cc23901a894a86996030f6292ce6eda6e6f3e6c74b3c5a3ded4903c951e6747e6102969503360f7781bf8bf015058eb89b7621798ccc85aaca036ff1bc1556bb7f62de15908484886aa8bbae"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Runtime.Versioning.TargetFrameworkAttribute",
+        "complete": true,
+        "fixed_args": [
+          ".NETFramework,Version=v4.7.2"
+        ],
+        "named_args": {
+          "FrameworkDisplayName": ".NET Framework 4.7.2"
+        },
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyCompanyAttribute",
+        "complete": true,
+        "fixed_args": [
+          "Microsoft Corporation"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyConfigurationAttribute",
+        "complete": true,
+        "fixed_args": [
+          "Release-NetFx"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyCopyrightAttribute",
+        "complete": true,
+        "fixed_args": [
+          "© Microsoft Corporation. All rights reserved."
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyFileVersionAttribute",
+        "complete": true,
+        "fixed_args": [
+          "2.157.1354.0"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyInformationalVersionAttribute",
+        "complete": true,
+        "fixed_args": [
+          "2.157.1354.0 (26.08)+5a2f7db5652924fcce34d099cc00430d07c84ca3"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyProductAttribute",
+        "complete": true,
+        "fixed_args": [
+          "Microsoft Power BI Desktop"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Reflection.AssemblyTitleAttribute",
+        "complete": true,
+        "fixed_args": [
+          "Microsoft Power BI Desktop"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      },
+      {
+        "attribute_type": "System.Resources.NeutralResourcesLanguageAttribute",
+        "complete": true,
+        "fixed_args": [
+          "en-US"
+        ],
+        "named_args": {},
+        "owner": "assembly"
+      }
+    ],
+    "assembly_refs": [
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "mscorlib",
+        "public_key_or_token": "b77a5c561934e089",
+        "token": "0x23000001",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Telemetry",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x23000002",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.DocumentServices",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000003",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Client.Shared",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000004",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Client.Windows",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000005",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Document",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000006",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System.Windows.Forms",
+        "public_key_or_token": "b77a5c561934e089",
+        "token": "0x23000007",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System",
+        "public_key_or_token": "b77a5c561934e089",
+        "token": "0x23000008",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Newtonsoft.Json",
+        "public_key_or_token": "30ad4fe6b2a6aeed",
+        "token": "0x23000009",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Modeling.Contracts",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300000a",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.ReportingServicesHost",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x2300000b",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.ExploreHost",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x2300000c",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Client.UI",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300000d",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.PowerQueryUI",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300000e",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.WebViews",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300000f",
+        "version": "1.1.251.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System.Management",
+        "public_key_or_token": "b03f5f7f11d50a3a",
+        "token": "0x23000010",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System.Drawing",
+        "public_key_or_token": "b03f5f7f11d50a3a",
+        "token": "0x23000011",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.MashupEngine",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000012",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Skype.ECS.Client.InternalizedDependencies",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000013",
+        "version": "21.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System.Core",
+        "public_key_or_token": "b77a5c561934e089",
+        "token": "0x23000014",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.DAXParser",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000015",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Modeling.Engine",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000016",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.DiagramView",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000017",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Lucia.Contracts",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x23000018",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Diagnostics",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x23000019",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.ExploreServiceCommon",
+        "public_key_or_token": "89845dcd8080cc91",
+        "token": "0x2300001a",
+        "version": "13.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Client.UI.Extension",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300001b",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Web.Diagnostics",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300001c",
+        "version": "1.0.415.31207"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Client.Desktop.UI",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300001d",
+        "version": "1.0.415.31207"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Client.Models",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300001e",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.Mashup.Client.Packaging",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x2300001f",
+        "version": "1.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Newtonsoft.Json.Schema",
+        "public_key_or_token": "30ad4fe6b2a6aeed",
+        "token": "0x23000020",
+        "version": "3.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "System.Web",
+        "public_key_or_token": "b03f5f7f11d50a3a",
+        "token": "0x23000021",
+        "version": "4.0.0.0"
+      },
+      {
+        "culture": "",
+        "flags": 0,
+        "name": "Microsoft.PowerBI.Packaging",
+        "public_key_or_token": "31bf3856ad364e35",
+        "token": "0x23000022",
+        "version": "1.0.0.0"
+      }
+    ],
+    "classification": {
+      "dotnet_arch": "x64",
+      "dotnet_family": "dotnet-framework",
+      "implementation": "il-only",
+      "reasons": [
+        "TargetFramework .NETFramework,Version=v4.7.2"
+      ]
+    },
+    "cli_flags": [
+      "il-only",
+      "strong-name-signed"
+    ],
+    "entry_point": {
+      "method": "Microsoft.PowerBI.Client.Program::Main(string[])",
+      "token": "0x0600048a"
+    },
+    "exported_types": [],
+    "has_vtable_fixups": false,
+    "is_dll": false,
+    "machine": "x64",
+    "manifest_resources": [],
+    "metadata_version": "v4.0.30319",
+    "module": {
+      "mvid": "c8acd768-eead-43ce-828e-7adae81b4aa8",
+      "name": "PBIDesktop.exe"
+    },
+    "module_refs": [
+      "user32.dll",
+      "kernel32.dll"
+    ],
+    "pe_kind": "PE32+",
+    "ready_to_run": false,
+    "ready_to_run_version": null,
+    "resources_bytes": 0,
+    "row_counts": {
+      "Assembly": 1,
+      "AssemblyRef": 34,
+      "ClassLayout": 2,
+      "Constant": 88,
+      "CustomAttribute": 1325,
+      "Field": 742,
+      "FieldRVA": 2,
+      "GenericParam": 5,
+      "GenericParamConstraint": 5,
+      "ImplMap": 3,
+      "InterfaceImpl": 29,
+      "MemberRef": 858,
+      "MethodDef": 1423,
+      "MethodImpl": 28,
+      "MethodSemantics": 915,
+      "MethodSpec": 454,
+      "Module": 1,
+      "ModuleRef": 2,
+      "NestedClass": 43,
+      "Param": 1170,
+      "Property": 515,
+      "PropertyMap": 88,
+      "StandAloneSig": 116,
+      "TypeDef": 170,
+      "TypeRef": 853,
+      "TypeSpec": 78
+    },
+    "runtime_version": "2.5",
+    "sections": [
+      {
+        "characteristics": 1610612768,
+        "name": ".text",
+        "raw_offset": 512,
+        "raw_size": 226816,
+        "virtual_address": 8192,
+        "virtual_size": 226512
+      },
+      {
+        "characteristics": 1073741888,
+        "name": ".rsrc",
+        "raw_offset": 227328,
+        "raw_size": 543744,
+        "virtual_address": 237568,
+        "virtual_size": 543392
+      }
+    ],
+    "streams": [
+      {
+        "name": "#~",
+        "offset": 108,
+        "size": 65068
+      },
+      {
+        "name": "#Strings",
+        "offset": 65176,
+        "size": 48068
+      },
+      {
+        "name": "#US",
+        "offset": 113244,
+        "size": 19996
+      },
+      {
+        "name": "#GUID",
+        "offset": 133240,
+        "size": 16
+      },
+      {
+        "name": "#Blob",
+        "offset": 133256,
+        "size": 16076
+      }
+    ],
+    "strong_name_signature_bytes": 128,
+    "subsystem": 2,
+    "table_schema_version": "2.0",
+    "tables_stream": "#~",
+    "target_frameworks": [
+      ".NETFramework,Version=v4.7.2"
+    ],
+    "warnings": []
+  },
+  "summary": "PBIDesktop 1.0.0.0: program (dotnet-framework, il-only, x64), 170 types, 1423 methods, 34 assembly references, 2 module references, targets .NETFramework,Version=v4.7.2.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_only",
+      "message": "Read from the file only; nothing was loaded or run, so reflection and runtime-generated code are not seen."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe"
+    }
+  ],
+  "links": []
+}

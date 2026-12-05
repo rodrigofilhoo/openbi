@@ -1,0 +1,16 @@
+{
+  "id": "unk_ff36f35245fc34da",
+  "revision": 2,
+  "question": "Exact path from Microsoft.PowerBI.Modeling.Engine to the local msmdsrv.exe (TOM over XMLA/AMO?) for ModelAuthoringApply changes",
+  "severity": "medium",
+  "domain": "tabular",
+  "status": "resolved",
+  "probes": [
+    "Decompile DesktopModelingHost.RouteToLocalModel and Modeling.Engine apply path with ILSpy"
+  ],
+  "evidence_for": [
+    "ev_68aa9de107bb8116c69e63719b5ba5cf5ef5aba1e8426a9a85786223598dc599"
+  ],
+  "evidence_against": [],
+  "resolution": "DesktopModelingHost.RouteToLocalModel (IL RVA 0x824e0) gets model version, picks change-scope provider (out-of-band on rollback), then calls IModelingEngine.RouteModelChangeAsync on the modeling session whose TomDatabase.Server is an ITomServer (TOM to local msmdsrv). Engine internals not decompiled."
+}

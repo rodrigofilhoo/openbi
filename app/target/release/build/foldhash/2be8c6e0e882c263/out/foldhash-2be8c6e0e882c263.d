@@ -1,0 +1,10 @@
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\foldhash/2be8c6e0e882c263\out\foldhash-2be8c6e0e882c263.d: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\fast.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\quality.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\seed.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\foldhash/2be8c6e0e882c263\out\libfoldhash-2be8c6e0e882c263.rlib: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\fast.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\quality.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\seed.rs
+
+C:\Users\Rodrigo Filho\Desktop\projetos\Open BI\app\target\release\build\foldhash/2be8c6e0e882c263\out\libfoldhash-2be8c6e0e882c263.rmeta: C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\lib.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\fast.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\quality.rs C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\seed.rs
+
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\lib.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\fast.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\quality.rs:
+C:\Users\Rodrigo\ Filho\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\foldhash-0.1.5\src\seed.rs:

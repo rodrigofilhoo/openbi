@@ -1,0 +1,968 @@
+{
+  "id": "ev_95ebc2c33f02514a7a99cb151e330981917a17c9eb4609b9fb47269310028455",
+  "subject": {
+    "kind": "pe",
+    "sha256": "5c9f92b0de4d4b095588c2e4962d772bebb9e44f9b153f3c693f51ddb15d1d4c",
+    "name": "msasxpress.dll"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 200,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0x100401010",
+        "blocks": 1,
+        "found_by": "code_pointer",
+        "instructions": 2,
+        "name": "sub_100401010",
+        "name_source": "generated",
+        "size": 10,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401020",
+        "blocks": 1,
+        "found_by": "code_pointer",
+        "instructions": 2,
+        "name": "sub_100401020",
+        "name_source": "generated",
+        "size": 10,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401030",
+        "blocks": 4,
+        "found_by": "export",
+        "instructions": 23,
+        "name": "Compress",
+        "name_source": "export",
+        "size": 82,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401090",
+        "blocks": 6,
+        "found_by": "export",
+        "instructions": 15,
+        "name": "CompressClose",
+        "name_source": "export",
+        "size": 52,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004010b0",
+        "blocks": 1,
+        "found_by": "export",
+        "instructions": 4,
+        "name": "CompressInit",
+        "name_source": "export",
+        "size": 17,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004010d0",
+        "blocks": 1,
+        "found_by": "export",
+        "instructions": 10,
+        "name": "Decompress",
+        "name_source": "export",
+        "size": 40,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401100",
+        "blocks": 2,
+        "found_by": "export",
+        "instructions": 4,
+        "name": "DecompressClose",
+        "name_source": "export",
+        "size": 17,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401120",
+        "blocks": 1,
+        "found_by": "export",
+        "instructions": 3,
+        "name": "DecompressInit",
+        "name_source": "export",
+        "size": 14,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401140",
+        "blocks": 3,
+        "found_by": "function_starts",
+        "instructions": 15,
+        "name": "sub_100401140",
+        "name_source": "generated",
+        "size": 71,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401187",
+        "blocks": 3,
+        "found_by": "function_starts",
+        "instructions": 11,
+        "name": "sub_100401187",
+        "name_source": "generated",
+        "size": 42,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004011b1",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 3,
+        "name": "sub_1004011b1",
+        "name_source": "generated",
+        "size": 7,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004011f0",
+        "blocks": 10,
+        "found_by": "function_starts",
+        "instructions": 61,
+        "name": "sub_1004011f0",
+        "name_source": "generated",
+        "size": 249,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401272",
+        "blocks": 4,
+        "found_by": "function_starts",
+        "instructions": 28,
+        "name": "sub_100401272",
+        "name_source": "generated",
+        "size": 119,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004012d3",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 7,
+        "name": "sub_1004012d3",
+        "name_source": "generated",
+        "size": 24,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401300",
+        "blocks": 8,
+        "found_by": "function_starts",
+        "instructions": 26,
+        "name": "sub_100401300",
+        "name_source": "generated",
+        "size": 114,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401324",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 17,
+        "name": "sub_100401324",
+        "name_source": "generated",
+        "size": 78,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401372",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 2,
+        "name": "sub_100401372",
+        "name_source": "generated",
+        "size": 9,
+        "thunk_of": null
+      },
+      {
+        "address": "0x10040137b",
+        "blocks": 55,
+        "found_by": "function_starts",
+        "instructions": 274,
+        "name": "sub_10040137b",
+        "name_source": "generated",
+        "size": 972,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004016bc",
+        "blocks": 10,
+        "found_by": "function_starts",
+        "instructions": 42,
+        "name": "sub_1004016bc",
+        "name_source": "generated",
+        "size": 142,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401724",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 11,
+        "name": "sub_100401724",
+        "name_source": "generated",
+        "size": 38,
+        "thunk_of": null
+      },
+      {
+        "address": "0x10040174a",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 5,
+        "name": "sub_10040174a",
+        "name_source": "generated",
+        "size": 15,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401759",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 4,
+        "name": "sub_100401759",
+        "name_source": "generated",
+        "size": 9,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401770",
+        "blocks": 69,
+        "found_by": "function_starts",
+        "instructions": 283,
+        "name": "sub_100401770",
+        "name_source": "generated",
+        "size": 1056,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004017e7",
+        "blocks": 64,
+        "found_by": "function_starts",
+        "instructions": 248,
+        "name": "sub_1004017e7",
+        "name_source": "generated",
+        "size": 937,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401b98",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 7,
+        "name": "sub_100401b98",
+        "name_source": "generated",
+        "size": 14,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401bb0",
+        "blocks": 71,
+        "found_by": "function_starts",
+        "instructions": 304,
+        "name": "sub_100401bb0",
+        "name_source": "generated",
+        "size": 1161,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100401c30",
+        "blocks": 65,
+        "found_by": "function_starts",
+        "instructions": 265,
+        "name": "sub_100401c30",
+        "name_source": "generated",
+        "size": 1033,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402039",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 9,
+        "name": "sub_100402039",
+        "name_source": "generated",
+        "size": 20,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402060",
+        "blocks": 81,
+        "found_by": "function_starts",
+        "instructions": 332,
+        "name": "sub_100402060",
+        "name_source": "generated",
+        "size": 1237,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402540",
+        "blocks": 90,
+        "found_by": "function_starts",
+        "instructions": 300,
+        "name": "sub_100402540",
+        "name_source": "generated",
+        "size": 1086,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402990",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 389,
+        "name": "sub_100402990",
+        "name_source": "generated",
+        "size": 1431,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004029a1",
+        "blocks": 5,
+        "found_by": "function_starts",
+        "instructions": 386,
+        "name": "sub_1004029a1",
+        "name_source": "generated",
+        "size": 1414,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402f27",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 2,
+        "name": "sub_100402f27",
+        "name_source": "generated",
+        "size": 5,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402f40",
+        "blocks": 12,
+        "found_by": "function_starts",
+        "instructions": 52,
+        "name": "sub_100402f40",
+        "name_source": "generated",
+        "size": 232,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100402ffa",
+        "blocks": 12,
+        "found_by": "function_starts",
+        "instructions": 54,
+        "name": "sub_100402ffa",
+        "name_source": "generated",
+        "size": 218,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403064",
+        "blocks": 8,
+        "found_by": "function_starts",
+        "instructions": 31,
+        "name": "sub_100403064",
+        "name_source": "generated",
+        "size": 112,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004030f0",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_1004030f0",
+        "name_source": "generated",
+        "size": 6,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403100",
+        "blocks": 77,
+        "found_by": "function_starts",
+        "instructions": 310,
+        "name": "sub_100403100",
+        "name_source": "generated",
+        "size": 1161,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403590",
+        "blocks": 10,
+        "found_by": "function_starts",
+        "instructions": 25,
+        "name": "sub_100403590",
+        "name_source": "generated",
+        "size": 80,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004035e8",
+        "blocks": 14,
+        "found_by": "function_starts",
+        "instructions": 69,
+        "name": "sub_1004035e8",
+        "name_source": "generated",
+        "size": 278,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403704",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 37,
+        "name": "sub_100403704",
+        "name_source": "generated",
+        "size": 131,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403790",
+        "blocks": 23,
+        "found_by": "function_starts",
+        "instructions": 94,
+        "name": "sub_100403790",
+        "name_source": "generated",
+        "size": 290,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004038c0",
+        "blocks": 3,
+        "found_by": "entry_point",
+        "instructions": 18,
+        "name": "entry",
+        "name_source": "entry_point",
+        "size": 61,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403904",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 8,
+        "name": "sub_100403904",
+        "name_source": "generated",
+        "size": 29,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403928",
+        "blocks": 5,
+        "found_by": "function_starts",
+        "instructions": 29,
+        "name": "sub_100403928",
+        "name_source": "generated",
+        "size": 96,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004039a0",
+        "blocks": 5,
+        "found_by": "function_starts",
+        "instructions": 8,
+        "name": "sub_1004039a0",
+        "name_source": "generated",
+        "size": 30,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004039c4",
+        "blocks": 3,
+        "found_by": "function_starts",
+        "instructions": 39,
+        "name": "sub_1004039c4",
+        "name_source": "generated",
+        "size": 175,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403a7c",
+        "blocks": 4,
+        "found_by": "function_starts",
+        "instructions": 9,
+        "name": "sub_100403a7c",
+        "name_source": "generated",
+        "size": 35,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403aa8",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100403aa8",
+        "name_source": "generated",
+        "size": 14,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403abc",
+        "blocks": 2,
+        "found_by": "call",
+        "instructions": 3,
+        "name": "sub_100403abc",
+        "name_source": "generated",
+        "size": 18,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403ad0",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100403ad0",
+        "name_source": "generated",
+        "size": 8,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403ae0",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100403ae0",
+        "name_source": "generated",
+        "size": 8,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403af0",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 7,
+        "name": "sub_100403af0",
+        "name_source": "generated",
+        "size": 27,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403b14",
+        "blocks": 7,
+        "found_by": "function_starts",
+        "instructions": 17,
+        "name": "sub_100403b14",
+        "name_source": "generated",
+        "size": 57,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403b54",
+        "blocks": 7,
+        "found_by": "function_starts",
+        "instructions": 17,
+        "name": "sub_100403b54",
+        "name_source": "generated",
+        "size": 52,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403b90",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 7,
+        "name": "sub_100403b90",
+        "name_source": "generated",
+        "size": 21,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403bac",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 14,
+        "name": "sub_100403bac",
+        "name_source": "generated",
+        "size": 40,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403bdc",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 6,
+        "name": "sub_100403bdc",
+        "name_source": "generated",
+        "size": 21,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403bf8",
+        "blocks": 5,
+        "found_by": "function_starts",
+        "instructions": 28,
+        "name": "sub_100403bf8",
+        "name_source": "generated",
+        "size": 102,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403c60",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 14,
+        "name": "sub_100403c60",
+        "name_source": "generated",
+        "size": 54,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403c98",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 5,
+        "name": "sub_100403c98",
+        "name_source": "generated",
+        "size": 20,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403cb4",
+        "blocks": 8,
+        "found_by": "function_starts",
+        "instructions": 19,
+        "name": "sub_100403cb4",
+        "name_source": "generated",
+        "size": 58,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403cf4",
+        "blocks": 12,
+        "found_by": "function_starts",
+        "instructions": 36,
+        "name": "sub_100403cf4",
+        "name_source": "generated",
+        "size": 139,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403d88",
+        "blocks": 16,
+        "found_by": "function_starts",
+        "instructions": 47,
+        "name": "sub_100403d88",
+        "name_source": "generated",
+        "size": 150,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403e28",
+        "blocks": 4,
+        "found_by": "function_starts",
+        "instructions": 13,
+        "name": "sub_100403e28",
+        "name_source": "generated",
+        "size": 36,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403e54",
+        "blocks": 4,
+        "found_by": "function_starts",
+        "instructions": 14,
+        "name": "sub_100403e54",
+        "name_source": "generated",
+        "size": 41,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403e84",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100403e84",
+        "name_source": "generated",
+        "size": 8,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403e94",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100403e94",
+        "name_source": "generated",
+        "size": 11,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403ea8",
+        "blocks": 8,
+        "found_by": "function_starts",
+        "instructions": 71,
+        "name": "sub_100403ea8",
+        "name_source": "generated",
+        "size": 331,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100403ffc",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 17,
+        "name": "sub_100403ffc",
+        "name_source": "generated",
+        "size": 60,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404040",
+        "blocks": 6,
+        "found_by": "function_starts",
+        "instructions": 17,
+        "name": "sub_100404040",
+        "name_source": "generated",
+        "size": 60,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404084",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 13,
+        "name": "sub_100404084",
+        "name_source": "generated",
+        "size": 52,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004040c0",
+        "blocks": 3,
+        "found_by": "function_starts",
+        "instructions": 39,
+        "name": "sub_1004040c0",
+        "name_source": "generated",
+        "size": 211,
+        "thunk_of": null
+      },
+      {
+        "address": "0x10040419c",
+        "blocks": 4,
+        "found_by": "function_starts",
+        "instructions": 33,
+        "name": "sub_10040419c",
+        "name_source": "generated",
+        "size": 116,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404218",
+        "blocks": 35,
+        "found_by": "function_starts",
+        "instructions": 155,
+        "name": "sub_100404218",
+        "name_source": "generated",
+        "size": 661,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004044b4",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 4,
+        "name": "sub_1004044b4",
+        "name_source": "generated",
+        "size": 12,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004044d0",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "memset@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "memset"
+      },
+      {
+        "address": "0x1004044f4",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_initterm@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_initterm"
+      },
+      {
+        "address": "0x100404500",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_initterm_e@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_initterm_e"
+      },
+      {
+        "address": "0x100404518",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_configure_narrow_argv@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_configure_narrow_argv"
+      },
+      {
+        "address": "0x100404524",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_initialize_narrow_environment@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_initialize_narrow_environment"
+      },
+      {
+        "address": "0x100404530",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_initialize_onexit_table@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_initialize_onexit_table"
+      },
+      {
+        "address": "0x100404548",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 1,
+        "name": "_cexit@thunk",
+        "name_source": "import_thunk",
+        "size": 6,
+        "thunk_of": "_cexit"
+      },
+      {
+        "address": "0x100404554",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100404554",
+        "name_source": "generated",
+        "size": 3,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404560",
+        "blocks": 1,
+        "found_by": "call",
+        "instructions": 2,
+        "name": "sub_100404560",
+        "name_source": "generated",
+        "size": 3,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404590",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 1,
+        "name": "sub_100404590",
+        "name_source": "generated",
+        "size": 2,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004045b0",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 1,
+        "name": "sub_1004045b0",
+        "name_source": "generated",
+        "size": 6,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004045bc",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 7,
+        "name": "sub_1004045bc",
+        "name_source": "generated",
+        "size": 22,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004045d9",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 9,
+        "name": "sub_1004045d9",
+        "name_source": "generated",
+        "size": 24,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1004045f2",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 6,
+        "name": "sub_1004045f2",
+        "name_source": "generated",
+        "size": 19,
+        "thunk_of": null
+      },
+      {
+        "address": "0x10040460c",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 16,
+        "name": "sub_10040460c",
+        "name_source": "generated",
+        "size": 53,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100404648",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 9,
+        "name": "sub_100404648",
+        "name_source": "generated",
+        "size": 23,
+        "thunk_of": null
+      }
+    ],
+    "total": 92
+  },
+  "summary": "92 functions (showing 92).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "3 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 92,
+    "total": 92
+  },
+  "locations": [],
+  "links": []
+}

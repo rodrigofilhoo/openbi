@@ -1,0 +1,285 @@
+{
+  "id": "ev_a5b6baec876796e5b72090a3aa575eb92bff7618cc65c7d594179b791b05e560",
+  "subject": {
+    "kind": "pe",
+    "sha256": "5c9f92b0de4d4b095588c2e4962d772bebb9e44f9b153f3c693f51ddb15d1d4c",
+    "name": "msasxpress.dll"
+  },
+  "operation": "native_library_calls_list",
+  "params": {
+    "contains": null,
+    "kind": null,
+    "limit": 200,
+    "offset": 0,
+    "path": null
+  },
+  "result": {
+    "bound_modules": [],
+    "format": "pe",
+    "imports": [
+      {
+        "hint": 308,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "DisableThreadLibraryCalls",
+        "slot": "0x100405020"
+      },
+      {
+        "hint": 562,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetCurrentProcess",
+        "slot": "0x100405038"
+      },
+      {
+        "hint": 563,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetCurrentProcessId",
+        "slot": "0x100405050"
+      },
+      {
+        "hint": 567,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetCurrentThreadId",
+        "slot": "0x100405010"
+      },
+      {
+        "hint": 778,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetSystemTimeAsFileTime",
+        "slot": "0x100405018"
+      },
+      {
+        "hint": 906,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "InitializeSListHead",
+        "slot": "0x100405028"
+      },
+      {
+        "hint": 928,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "IsDebuggerPresent",
+        "slot": "0x100405058"
+      },
+      {
+        "hint": 936,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "IsProcessorFeaturePresent",
+        "slot": "0x100405040"
+      },
+      {
+        "hint": 1136,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "QueryPerformanceCounter",
+        "slot": "0x100405008"
+      },
+      {
+        "hint": 1269,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "RtlCaptureContext",
+        "slot": "0x100405070"
+      },
+      {
+        "hint": 1277,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "RtlLookupFunctionEntry",
+        "slot": "0x100405068"
+      },
+      {
+        "hint": 1284,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "RtlVirtualUnwind",
+        "slot": "0x100405060"
+      },
+      {
+        "hint": 1444,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "SetUnhandledExceptionFilter",
+        "slot": "0x100405048"
+      },
+      {
+        "hint": 1476,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "TerminateProcess",
+        "slot": "0x100405030"
+      },
+      {
+        "hint": 1510,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "UnhandledExceptionFilter",
+        "slot": "0x100405000"
+      },
+      {
+        "hint": 8,
+        "kind": "normal",
+        "library": "VCRUNTIME140.dll",
+        "name": "__C_specific_handler",
+        "slot": "0x100405090"
+      },
+      {
+        "hint": 37,
+        "kind": "normal",
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_type_info_destroy_list",
+        "slot": "0x100405088"
+      },
+      {
+        "hint": 60,
+        "kind": "normal",
+        "library": "VCRUNTIME140.dll",
+        "name": "memcpy",
+        "slot": "0x100405080"
+      },
+      {
+        "hint": 62,
+        "kind": "normal",
+        "library": "VCRUNTIME140.dll",
+        "name": "memset",
+        "slot": "0x100405098"
+      },
+      {
+        "hint": 24,
+        "kind": "normal",
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "free",
+        "slot": "0x1004050b0"
+      },
+      {
+        "hint": 25,
+        "kind": "normal",
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "malloc",
+        "slot": "0x1004050a8"
+      },
+      {
+        "hint": 22,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_cexit",
+        "slot": "0x1004050f0"
+      },
+      {
+        "hint": 24,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_configure_narrow_argv",
+        "slot": "0x1004050d0"
+      },
+      {
+        "hint": 34,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_execute_onexit_table",
+        "slot": "0x1004050c0"
+      },
+      {
+        "hint": 51,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initialize_narrow_environment",
+        "slot": "0x1004050f8"
+      },
+      {
+        "hint": 52,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initialize_onexit_table",
+        "slot": "0x1004050c8"
+      },
+      {
+        "hint": 54,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initterm",
+        "slot": "0x1004050e8"
+      },
+      {
+        "hint": 55,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initterm_e",
+        "slot": "0x1004050e0"
+      },
+      {
+        "hint": 63,
+        "kind": "normal",
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_seh_filter_dll",
+        "slot": "0x1004050d8"
+      }
+    ],
+    "libraries": [
+      {
+        "by_ordinal_only": 0,
+        "imports": 15,
+        "kinds": [
+          "normal"
+        ],
+        "name": "KERNEL32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 4,
+        "kinds": [
+          "normal"
+        ],
+        "name": "VCRUNTIME140.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 2,
+        "kinds": [
+          "normal"
+        ],
+        "name": "api-ms-win-crt-heap-l1-1-0.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 8,
+        "kinds": [
+          "normal"
+        ],
+        "name": "api-ms-win-crt-runtime-l1-1-0.dll"
+      }
+    ],
+    "matching": 29,
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\msasxpress.dll",
+    "total": 29
+  },
+  "summary": "29 imported function(s) from 4 libraries.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 29,
+    "total": 29
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\msasxpress.dll"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

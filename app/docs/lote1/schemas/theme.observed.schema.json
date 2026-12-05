@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Report theme (keys observed in BaseThemes/CY26SU08.json)",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "dataColors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+    },
+    "foreground": {
+      "type": "string"
+    },
+    "foregroundNeutralSecondary": {
+      "type": "string"
+    },
+    "foregroundNeutralTertiary": {
+      "type": "string"
+    },
+    "background": {
+      "type": "string"
+    },
+    "backgroundLight": {
+      "type": "string"
+    },
+    "backgroundNeutral": {
+      "type": "string"
+    },
+    "tableAccent": {
+      "type": "string"
+    },
+    "good": {
+      "type": "string"
+    },
+    "neutral": {
+      "type": "string"
+    },
+    "bad": {
+      "type": "string"
+    },
+    "maximum": {
+      "type": "string"
+    },
+    "center": {
+      "type": "string"
+    },
+    "minimum": {
+      "type": "string"
+    },
+    "null": {
+      "type": "string"
+    },
+    "hyperlink": {
+      "type": "string"
+    },
+    "visitedHyperlink": {
+      "type": "string"
+    },
+    "textClasses": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "fontSize": {
+            "type": "number"
+          },
+          "fontFace": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "visualStyles": {
+      "type": "object",
+      "description": "visualType -> styleName -> card -> [ {property: value, $id?} ]",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

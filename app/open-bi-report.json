@@ -1,0 +1,144 @@
+{
+  "sections": [
+    {
+      "displayName": "Página 1",
+      "height": 720.0,
+      "name": "ReportSection",
+      "visualContainers": [
+        {
+          "config": {
+            "layouts": [
+              {
+                "id": 0,
+                "position": {
+                  "height": 302.0,
+                  "tabOrder": 0,
+                  "width": 563.0,
+                  "x": 51.0,
+                  "y": 43.0,
+                  "z": 0
+                }
+              }
+            ],
+            "name": "00000378c13ae5e24240",
+            "singleVisual": {
+              "objects": {},
+              "projections": {},
+              "prototypeQuery": {
+                "From": [],
+                "Select": [],
+                "Version": 2
+              },
+              "visualType": "clusteredColumnChart"
+            }
+          },
+          "height": 302.0,
+          "width": 563.0,
+          "x": 51.0,
+          "y": 43.0,
+          "z": 0
+        },
+        {
+          "config": {
+            "layouts": [
+              {
+                "id": 0,
+                "position": {
+                  "height": 130.0,
+                  "tabOrder": 1,
+                  "width": 256.0,
+                  "x": 666.0,
+                  "y": 43.0,
+                  "z": 1
+                }
+              }
+            ],
+            "name": "00000d5c38d67dd6ea01",
+            "singleVisual": {
+              "objects": {},
+              "projections": {},
+              "prototypeQuery": {
+                "From": [],
+                "Select": [],
+                "Version": 2
+              },
+              "visualType": "card"
+            }
+          },
+          "height": 130.0,
+          "width": 256.0,
+          "x": 666.0,
+          "y": 43.0,
+          "z": 1
+        },
+        {
+          "config": {
+            "layouts": [
+              {
+                "id": 0,
+                "position": {
+                  "height": 432.0,
+                  "tabOrder": 2,
+                  "width": 563.0,
+                  "x": 666.0,
+                  "y": 216.0,
+                  "z": 2
+                }
+              }
+            ],
+            "name": "0000073fb07215cb91c2",
+            "singleVisual": {
+              "objects": {},
+              "projections": {},
+              "prototypeQuery": {
+                "From": [],
+                "Select": [],
+                "Version": 2
+              },
+              "visualType": "tableEx"
+            }
+          },
+          "height": 432.0,
+          "width": 563.0,
+          "x": 666.0,
+          "y": 216.0,
+          "z": 2
+        },
+        {
+          "config": {
+            "layouts": [
+              {
+                "id": 0,
+                "position": {
+                  "height": 280.0,
+                  "tabOrder": 3,
+                  "width": 280.0,
+                  "x": 145.0,
+                  "y": 381.0,
+                  "z": 3
+                }
+              }
+            ],
+            "name": "00000123280dadc03984",
+            "singleVisual": {
+              "objects": {},
+              "projections": {},
+              "prototypeQuery": {
+                "From": [],
+                "Select": [],
+                "Version": 2
+              },
+              "visualType": "columnChart"
+            }
+          },
+          "height": 280.0,
+          "width": 280.0,
+          "x": 145.0,
+          "y": 381.0,
+          "z": 3
+        }
+      ],
+      "width": 1280.0
+    }
+  ]
+}

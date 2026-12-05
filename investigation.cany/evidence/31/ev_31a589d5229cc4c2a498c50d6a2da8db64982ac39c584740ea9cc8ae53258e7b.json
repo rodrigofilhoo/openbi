@@ -1,0 +1,967 @@
+{
+  "id": "ev_31a589d5229cc4c2a498c50d6a2da8db64982ac39c584740ea9cc8ae53258e7b",
+  "subject": {
+    "kind": "managed",
+    "sha256": "b54ab4698fda8cb6125c0cf344d020c12fcd37dbbcd7ccfdeb292023f3bf8d5c",
+    "name": "Microsoft.PowerBI.Client.Windows.dll"
+  },
+  "operation": "managed_members_list",
+  "params": {
+    "include_il": false,
+    "limit": 5,
+    "offset": 0,
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\Microsoft.PowerBI.Client.Windows.dll",
+    "type_names": [
+      "ExplorationThemeRibbonActorHostService",
+      "AppThemeHostService"
+    ]
+  },
+  "result": {
+    "assembly_type_count": 5196,
+    "call_sites": 44,
+    "decode_issues": [],
+    "methods_with_bodies": 11,
+    "total_fields": 6,
+    "total_methods": 11,
+    "total_types": 2,
+    "types": [
+      {
+        "enclosing_type": null,
+        "events": [],
+        "extends": "Microsoft.PowerBI.Client.Windows.HostService",
+        "fields": [
+          {
+            "modifiers": [
+              "static",
+              "readonly"
+            ],
+            "name": "clientToPqThemes",
+            "token": "0x040007ab",
+            "type": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>",
+            "visibility": "private"
+          },
+          {
+            "modifiers": [
+              "static",
+              "readonly"
+            ],
+            "name": "defaultClientTheme",
+            "token": "0x040007ac",
+            "type": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>",
+            "visibility": "private"
+          },
+          {
+            "modifiers": [
+              "readonly"
+            ],
+            "name": "themeServices",
+            "token": "0x040007ad",
+            "type": "Microsoft.Mashup.Client.UI.Shared.IThemeServices",
+            "visibility": "private"
+          },
+          {
+            "modifiers": [
+              "readonly"
+            ],
+            "name": "eventAggregationService",
+            "token": "0x040007ae",
+            "type": "Microsoft.PowerBI.Client.Windows.Services.IEventAggregationService",
+            "visibility": "private"
+          }
+        ],
+        "full_name": "Microsoft.PowerBI.Client.Windows.AppThemeHostService",
+        "generic_params": [],
+        "interfaces": [],
+        "kind": "class",
+        "methods": [
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 1,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.HostService::.ctor()",
+                  "token": "0x0600102e"
+                }
+              ],
+              "code_size": 21,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 8,
+                  "opcode": "stfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                },
+                {
+                  "offset": 15,
+                  "opcode": "stfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::eventAggregationService",
+                  "token": "0x040007ae"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "6d4646c1c17e110e8c15efb7e1e3f4bd438630b0e7a36dbbc97649430d018678",
+              "il_shape_hash": "5d8c674755473ecd2b44920751e9675a5f3876a0fa11dfed6ec71d830d0f594f",
+              "init_locals": false,
+              "instruction_count": 9,
+              "locals": [],
+              "max_stack": 8,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::.ctor(Microsoft.Mashup.Client.UI.Shared.IThemeServices, Microsoft.PowerBI.Client.Windows.Services.IEventAggregationService):void",
+            "modifiers": [],
+            "name": ".ctor",
+            "params": [
+              {
+                "name": "themeServices",
+                "type": "Microsoft.Mashup.Client.UI.Shared.IThemeServices"
+              },
+              {
+                "name": "eventAggregationService",
+                "type": "Microsoft.PowerBI.Client.Windows.Services.IEventAggregationService"
+              }
+            ],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 144412,
+            "signature": "public AppThemeHostService(Microsoft.Mashup.Client.UI.Shared.IThemeServices themeServices, Microsoft.PowerBI.Client.Windows.Services.IEventAggregationService eventAggregationService)",
+            "token": "0x06000ebd",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 6,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.IThemeServices::get_CurrentTheme()",
+                  "token": "0x0a0003fe"
+                },
+                {
+                  "offset": 11,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.Themes.ITheme::get_ID()",
+                  "token": "0x0a0003ff"
+                },
+                {
+                  "offset": 24,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::TryGetValue(!0, ref !1)",
+                  "token": "0x0a000400"
+                },
+                {
+                  "offset": 37,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.IThemeServices::get_CurrentTheme()",
+                  "token": "0x0a0003fe"
+                },
+                {
+                  "offset": 42,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.Themes.ITheme::get_ID()",
+                  "token": "0x0a0003ff"
+                },
+                {
+                  "offset": 62,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.IThemeChanger::SetTheme(int)",
+                  "token": "0x0a000401"
+                }
+              ],
+              "code_size": 68,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                },
+                {
+                  "offset": 16,
+                  "opcode": "ldsfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::clientToPqThemes",
+                  "token": "0x040007ab"
+                },
+                {
+                  "offset": 32,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                },
+                {
+                  "offset": 56,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                }
+              ],
+              "header": "fat",
+              "il_hash": "f8280888238697b39f23a1e87511aff1ac8388adb9cf082c62b7f3c56af5741b",
+              "il_shape_hash": "ecf0fe34fe532ce22a13f52abec403c5145888082d6fa10c24d7cbdf69b8e430",
+              "init_locals": true,
+              "instruction_count": 24,
+              "locals": [
+                "Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme",
+                "int"
+              ],
+              "max_stack": 4,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::SetAppTheme(string):void",
+            "modifiers": [],
+            "name": "SetAppTheme",
+            "params": [
+              {
+                "name": "themeName",
+                "type": "string"
+              }
+            ],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 144436,
+            "signature": "public void SetAppTheme(string themeName)",
+            "token": "0x06000ebe",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 13,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.PowerBI.Client.Windows.Services.ThemeService::SetAppTheme(string, string)",
+                  "token": "0x06004d02"
+                }
+              ],
+              "code_size": 19,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "4b16968e865c2525b451fcd7629f39e20e19aaf40d86c38727ee945852f211c8",
+              "il_shape_hash": "cb60ff8797d2901e0b2f96f273bca7280414c666e25f7e4499a4a7637c784714",
+              "init_locals": false,
+              "instruction_count": 7,
+              "locals": [],
+              "max_stack": 8,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::SetAppThemeByNameWithSource(string, string):void",
+            "modifiers": [],
+            "name": "SetAppThemeByNameWithSource",
+            "params": [
+              {
+                "name": "appTheme",
+                "type": "string"
+              },
+              {
+                "name": "source",
+                "type": "string"
+              }
+            ],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 144516,
+            "signature": "public void SetAppThemeByNameWithSource(string appTheme, string source)",
+            "token": "0x06000ebf",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 11,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.PowerBI.Client.Windows.Services.ThemeService::GetAppTheme()",
+                  "token": "0x06004d03"
+                }
+              ],
+              "code_size": 17,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "14888237588f5d53b0288b93f5d7b36ab39779af0d3cbdaa57080d06c9ad6255",
+              "il_shape_hash": "a923ff74c67403001cc56fa3e19e1badcade9e04d9958283a1a14d59ae78c27b",
+              "init_locals": false,
+              "instruction_count": 5,
+              "locals": [],
+              "max_stack": 8,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::GetUserSettingAppThemeName():string",
+            "modifiers": [],
+            "name": "GetUserSettingAppThemeName",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "string",
+            "rva": 144536,
+            "signature": "public string GetUserSettingAppThemeName()",
+            "token": "0x06000ec0",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 6,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::GetClientAppThemeName(Microsoft.Mashup.Client.UI.Shared.IThemeServices)",
+                  "token": "0x06000ec2"
+                }
+              ],
+              "code_size": 12,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::themeServices",
+                  "token": "0x040007ad"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "2d3b78d3796a531e5e84ee5c6bc0ad8392bffbcb3ef71aa5dfbdfbdf9619b226",
+              "il_shape_hash": "2f3e5bee5ce4571500ee99dc619ade9e7fc9fe7d97cebf430fa78b05a7c7ac5b",
+              "init_locals": false,
+              "instruction_count": 4,
+              "locals": [],
+              "max_stack": 8,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::GetAppTheme():string",
+            "modifiers": [],
+            "name": "GetAppTheme",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "string",
+            "rva": 144554,
+            "signature": "public string GetAppTheme()",
+            "token": "0x06000ec1",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 6,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.IThemeServices::get_CurrentTheme()",
+                  "token": "0x0a0003fe"
+                },
+                {
+                  "offset": 11,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.Themes.ITheme::get_ID()",
+                  "token": "0x0a0003ff"
+                },
+                {
+                  "offset": 18,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::TryGetValue(!0, ref !1)",
+                  "token": "0x0a000402"
+                },
+                {
+                  "offset": 31,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::get_Item(!0)",
+                  "token": "0x0a000403"
+                }
+              ],
+              "code_size": 39,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 0,
+                  "opcode": "ldsfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::defaultClientTheme",
+                  "token": "0x040007ac"
+                },
+                {
+                  "offset": 25,
+                  "opcode": "ldsfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::defaultClientTheme",
+                  "token": "0x040007ac"
+                }
+              ],
+              "header": "fat",
+              "il_hash": "69cd2641acf165ac50247d33e545bb397386caaf46087e29c64134f2380fd6c6",
+              "il_shape_hash": "d43f9fb38463ab030481cc99f8e4842a071223e0ff0772d73c2ab33ead644bfb",
+              "init_locals": true,
+              "instruction_count": 13,
+              "locals": [
+                "string"
+              ],
+              "max_stack": 3,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::GetClientAppThemeName(Microsoft.Mashup.Client.UI.Shared.IThemeServices):string",
+            "modifiers": [
+              "static"
+            ],
+            "name": "GetClientAppThemeName",
+            "params": [
+              {
+                "name": "themeServices",
+                "type": "Microsoft.Mashup.Client.UI.Shared.IThemeServices"
+              }
+            ],
+            "pinvoke": false,
+            "return_type": "string",
+            "rva": 144568,
+            "signature": "public static string GetClientAppThemeName(Microsoft.Mashup.Client.UI.Shared.IThemeServices themeServices)",
+            "token": "0x06000ec2",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 0,
+                  "opcode": "newobj",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::.ctor()",
+                  "token": "0x0a000404"
+                },
+                {
+                  "offset": 12,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::Add(!0, !1)",
+                  "token": "0x0a000405"
+                },
+                {
+                  "offset": 24,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::Add(!0, !1)",
+                  "token": "0x0a000405"
+                },
+                {
+                  "offset": 36,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::Add(!0, !1)",
+                  "token": "0x0a000405"
+                },
+                {
+                  "offset": 48,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::Add(!0, !1)",
+                  "token": "0x0a000405"
+                },
+                {
+                  "offset": 60,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<string, Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme>::Add(!0, !1)",
+                  "token": "0x0a000405"
+                },
+                {
+                  "offset": 70,
+                  "opcode": "newobj",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::.ctor()",
+                  "token": "0x0a000406"
+                },
+                {
+                  "offset": 82,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::Add(!0, !1)",
+                  "token": "0x0a000407"
+                },
+                {
+                  "offset": 94,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::Add(!0, !1)",
+                  "token": "0x0a000407"
+                },
+                {
+                  "offset": 106,
+                  "opcode": "callvirt",
+                  "target": "System.Collections.Generic.Dictionary<Microsoft.PowerBI.Client.Windows.Themes.SupportedTheme, string>::Add(!0, !1)",
+                  "token": "0x0a000407"
+                }
+              ],
+              "code_size": 117,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 65,
+                  "opcode": "stsfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::clientToPqThemes",
+                  "token": "0x040007ab"
+                },
+                {
+                  "offset": 111,
+                  "opcode": "stsfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::defaultClientTheme",
+                  "token": "0x040007ac"
+                }
+              ],
+              "header": "fat",
+              "il_hash": "93730ccaeeb4aa1ba06f87a3edcde037b6de5b7f55037054f8e15436f8844930",
+              "il_shape_hash": "239a53f03b03400d7fd39f22498fd3a153cc5c8b68944d842fb42d1b694eb511",
+              "init_locals": true,
+              "instruction_count": 37,
+              "locals": [],
+              "max_stack": 4,
+              "strings": [
+                "dark",
+                "powerbi-teal",
+                "fluent-teal",
+                "fluent-no-header-teal",
+                "light",
+                "dark",
+                "powerbi-teal",
+                "fluent-no-header-teal"
+              ]
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.AppThemeHostService::.cctor():void",
+            "modifiers": [
+              "static"
+            ],
+            "name": ".cctor",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 144620,
+            "signature": "private static AppThemeHostService()",
+            "token": "0x06000ec3",
+            "visibility": "private"
+          }
+        ],
+        "modifiers": [],
+        "name": "AppThemeHostService",
+        "namespace": "Microsoft.PowerBI.Client.Windows",
+        "properties": [],
+        "token": "0x0200016c",
+        "visibility": "public"
+      },
+      {
+        "enclosing_type": null,
+        "events": [],
+        "extends": "Microsoft.PowerBI.Client.Windows.HostService",
+        "fields": [
+          {
+            "modifiers": [
+              "readonly"
+            ],
+            "name": "windowService",
+            "token": "0x04000870",
+            "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService",
+            "visibility": "private"
+          },
+          {
+            "modifiers": [
+              "readonly"
+            ],
+            "name": "urlOpener",
+            "token": "0x04000871",
+            "type": "Microsoft.PowerBI.Client.Windows.IUrlOpener",
+            "visibility": "private"
+          }
+        ],
+        "full_name": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService",
+        "generic_params": [],
+        "interfaces": [],
+        "kind": "class",
+        "methods": [
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 1,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.HostService::.ctor()",
+                  "token": "0x0600102e"
+                }
+              ],
+              "code_size": 21,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 8,
+                  "opcode": "stfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::windowService",
+                  "token": "0x04000870"
+                },
+                {
+                  "offset": 15,
+                  "opcode": "stfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::urlOpener",
+                  "token": "0x04000871"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "42aaca5b9c14af2dc9580e1a8eb63e567891ff470f366b52f7325d1c1dd67b9d",
+              "il_shape_hash": "9ab9782b4b5c4beb4c15a5966220e8b22dfb240de208ecc2e4881b75296cb12c",
+              "init_locals": false,
+              "instruction_count": 9,
+              "locals": [],
+              "max_stack": 8,
+              "strings": []
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::.ctor(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.PowerBI.Client.Windows.IUrlOpener):void",
+            "modifiers": [],
+            "name": ".ctor",
+            "params": [
+              {
+                "name": "windowService",
+                "type": "Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService"
+              },
+              {
+                "name": "urlOpener",
+                "type": "Microsoft.PowerBI.Client.Windows.IUrlOpener"
+              }
+            ],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 162757,
+            "signature": "public ExplorationThemeRibbonActorHostService(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService windowService, Microsoft.PowerBI.Client.Windows.IUrlOpener urlOpener)",
+            "token": "0x06000fc2",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 18,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.PowerBI.Client.Windows.IUrlOpener::Open(string, Microsoft.Mashup.Client.UI.Shared.Ux.IWindowService, Microsoft.PowerBI.Client.Windows.IBrowserRestrictions)",
+                  "token": "0x06000dc3"
+                }
+              ],
+              "code_size": 25,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::urlOpener",
+                  "token": "0x04000871"
+                },
+                {
+                  "offset": 12,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::windowService",
+                  "token": "0x04000870"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "3312a51b377cf4454793ad4aa88ceb03dd84c092ee3a3aa0aa04f4274dba572e",
+              "il_shape_hash": "acfe9a0e42a7a5b286c2f872e9ac33b9fcebe94503abdd6d74bf1d366ae26e8b",
+              "init_locals": false,
+              "instruction_count": 9,
+              "locals": [],
+              "max_stack": 8,
+              "strings": [
+                "https://go.microsoft.com/fwlink/?linkid=2004219"
+              ]
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::OpenOnlineThemeGallery():void",
+            "modifiers": [],
+            "name": "OpenOnlineThemeGallery",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 162779,
+            "signature": "public void OpenOnlineThemeGallery()",
+            "token": "0x06000fc3",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 0,
+                  "opcode": "newobj",
+                  "target": "Microsoft.Mashup.Host.Document.MutableTupleList<string, string>::.ctor()",
+                  "token": "0x0a000487"
+                },
+                {
+                  "offset": 6,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.PowerBIStringResources::get_ShellCustomReportThemeFilter()",
+                  "token": "0x06001912"
+                },
+                {
+                  "offset": 11,
+                  "opcode": "call",
+                  "target": "Microsoft.Mashup.DocumentServices.Strings.LocalizedString::op_Implicit(Microsoft.Mashup.DocumentServices.Strings.LocalizedString)",
+                  "token": "0x0a000243"
+                },
+                {
+                  "offset": 21,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Host.Document.MutableTupleList<string, string>::Add(!0, !1)",
+                  "token": "0x0a000488"
+                },
+                {
+                  "offset": 28,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.PowerBIStringResources::get_ShellAllFilesFilter()",
+                  "token": "0x06001925"
+                },
+                {
+                  "offset": 33,
+                  "opcode": "call",
+                  "target": "Microsoft.Mashup.DocumentServices.Strings.LocalizedString::op_Implicit(Microsoft.Mashup.DocumentServices.Strings.LocalizedString)",
+                  "token": "0x0a000243"
+                },
+                {
+                  "offset": 43,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Host.Document.MutableTupleList<string, string>::Add(!0, !1)",
+                  "token": "0x0a000488"
+                },
+                {
+                  "offset": 60,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.Utilities.FileDialogUtils::TryShowOpenFileDialog(Microsoft.PowerBI.Client.Windows.Services.IPowerBIWindowService, Microsoft.Mashup.Host.Document.MutableTupleList<string, string>, ref string, string)",
+                  "token": "0x06004e71"
+                },
+                {
+                  "offset": 71,
+                  "opcode": "newobj",
+                  "target": "System.IO.StreamReader::.ctor(string)",
+                  "token": "0x0a000541"
+                },
+                {
+                  "offset": 78,
+                  "opcode": "callvirt",
+                  "target": "System.IO.TextReader::ReadToEnd()",
+                  "token": "0x0a000542"
+                },
+                {
+                  "offset": 90,
+                  "opcode": "callvirt",
+                  "target": "System.IDisposable::Dispose()",
+                  "token": "0x0a000028"
+                },
+                {
+                  "offset": 96,
+                  "opcode": "call",
+                  "target": "Microsoft.Mashup.Host.Document.SafeExceptions::IsSafeException(System.Exception)",
+                  "token": "0x0a0003a6"
+                },
+                {
+                  "offset": 111,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.PowerBIStringResources::get_ImportCustomReportThemeFailureDialogTitle()",
+                  "token": "0x06001913"
+                },
+                {
+                  "offset": 117,
+                  "opcode": "call",
+                  "target": "System.IO.Path::GetFileName(string)",
+                  "token": "0x0a0003b8"
+                },
+                {
+                  "offset": 122,
+                  "opcode": "call",
+                  "target": "Microsoft.PowerBI.Client.Windows.PowerBIStringResources::ImportCustomReportThemeFailureMessage(object)",
+                  "token": "0x06001914"
+                },
+                {
+                  "offset": 127,
+                  "opcode": "call",
+                  "target": "Microsoft.Mashup.Host.Document.UXStrings::get_Dialog_OK()",
+                  "token": "0x0a000253"
+                },
+                {
+                  "offset": 132,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.Mashup.Client.UI.Shared.Ux.IWindowService::ShowOKDialog(Microsoft.Mashup.DocumentServices.Strings.LocalizedString, Microsoft.Mashup.DocumentServices.Strings.LocalizedString, Microsoft.Mashup.DocumentServices.Strings.LocalizedString)",
+                  "token": "0x0a0000f3"
+                }
+              ],
+              "code_size": 144,
+              "exception_clauses": [
+                {
+                  "class_token_or_filter": 0,
+                  "handler_length": 10,
+                  "handler_offset": 86,
+                  "kind": "finally",
+                  "try_length": 9,
+                  "try_offset": 77
+                },
+                {
+                  "class_token_or_filter": 16777260,
+                  "handler_length": 46,
+                  "handler_offset": 96,
+                  "kind": "catch",
+                  "try_length": 26,
+                  "try_offset": 70
+                }
+              ],
+              "field_accesses": [
+                {
+                  "offset": 51,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::windowService",
+                  "token": "0x04000870"
+                },
+                {
+                  "offset": 106,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::windowService",
+                  "token": "0x04000870"
+                }
+              ],
+              "header": "fat",
+              "il_hash": "8a3e24ab3d22cc7a2dde638affe50d21e957d157291464d18e876046492db2df",
+              "il_shape_hash": "15fdef5cef40aeb242a0ade07864e3e64cea9edfee6747a3fbf006d09959a29d",
+              "init_locals": true,
+              "instruction_count": 53,
+              "locals": [
+                "Microsoft.Mashup.Host.Document.MutableTupleList<string, string>",
+                "string",
+                "System.IO.StreamReader",
+                "string"
+              ],
+              "max_stack": 4,
+              "strings": [
+                "*.json",
+                "*.*"
+              ]
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::BrowseForTheme():string",
+            "modifiers": [],
+            "name": "BrowseForTheme",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "string",
+            "rva": 162808,
+            "signature": "public string BrowseForTheme()",
+            "token": "0x06000fc4",
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "calls": [
+                {
+                  "offset": 18,
+                  "opcode": "callvirt",
+                  "target": "Microsoft.PowerBI.Client.Windows.IUrlOpener::Open(string, Microsoft.Mashup.Client.UI.Shared.Ux.IWindowService, Microsoft.PowerBI.Client.Windows.IBrowserRestrictions)",
+                  "token": "0x06000dc3"
+                }
+              ],
+              "code_size": 25,
+              "exception_clauses": [],
+              "field_accesses": [
+                {
+                  "offset": 1,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::urlOpener",
+                  "token": "0x04000871"
+                },
+                {
+                  "offset": 12,
+                  "opcode": "ldfld",
+                  "target": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::windowService",
+                  "token": "0x04000870"
+                }
+              ],
+              "header": "tiny",
+              "il_hash": "711fd5ffd1398460cff74f4dc9e4e636e2349659399f3a7a0cab100dbe5df36f",
+              "il_shape_hash": "514af0549d968cdab44bdbf5112a80c7a16a6faa87e70aad2979ead6404c2ae3",
+              "init_locals": false,
+              "instruction_count": 9,
+              "locals": [],
+              "max_stack": 8,
+              "strings": [
+                "https://go.microsoft.com/fwlink/?linkid=839379"
+              ]
+            },
+            "code_type": "il",
+            "generic_params": [],
+            "internal_call": false,
+            "key": "Microsoft.PowerBI.Client.Windows.ExplorationThemeRibbonActorHostService::LearnMore():void",
+            "modifiers": [],
+            "name": "LearnMore",
+            "params": [],
+            "pinvoke": false,
+            "return_type": "void",
+            "rva": 162992,
+            "signature": "public void LearnMore()",
+            "token": "0x06000fc5",
+            "visibility": "public"
+          }
+        ],
+        "modifiers": [],
+        "name": "ExplorationThemeRibbonActorHostService",
+        "namespace": "Microsoft.PowerBI.Client.Windows",
+        "properties": [],
+        "token": "0x02000199",
+        "visibility": "public"
+      }
+    ],
+    "warnings": []
+  },
+  "summary": "2 types (2 listed from 0), 11 methods (11 with IL bodies, 44 call sites), 6 fields.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_calls",
+      "message": "Call targets are the tokens named by call/callvirt/newobj/ldftn; virtual dispatch, delegates and reflection are not resolved."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\Microsoft.PowerBI.Client.Windows.dll"
+    }
+  ],
+  "links": []
+}

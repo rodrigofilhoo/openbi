@@ -1,0 +1,42 @@
+{
+  "id": "ev_fe2f9c78db8b9970ec8efcd2fb2a7976e2b55ac720931745dd378b1c99398a75",
+  "subject": {
+    "kind": "managed",
+    "sha256": "61ae4ec6e63d0c5db1d8be6f9ea3ffe9daa753fb04119f5f41a87939017a3c01",
+    "name": "PBIDesktop.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "nudge"
+  },
+  "result": {
+    "matches": [],
+    "total": 0
+  },
+  "summary": "0 strings match \"nudge\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

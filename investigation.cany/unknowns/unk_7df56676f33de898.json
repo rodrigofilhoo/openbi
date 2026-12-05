@@ -1,0 +1,17 @@
+{
+  "id": "unk_7df56676f33de898",
+  "revision": 2,
+  "question": "New visual flow: which component subscribes to the wl channel and re-runs the visual's DAX query, how getConversionExprRoleList orders roles, what getAutoLayoutVisualVCHeader returns, and how .NET writes the report layout to the .pbix.",
+  "severity": "medium",
+  "domain": "visual-authoring",
+  "status": "investigating",
+  "probes": [
+    "grep subscribe(...wl in desktop.min.js",
+    "read getConversionExprRoleList in VisualAuthoringCore (~l.59400-59700)",
+    "resolve getAutoLayoutVisualVCHeader",
+    "decompile the .NET save path for Report/Layout"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "Part answered: .NET writes the report through PowerBIPackager.Save in Microsoft.PowerBI.Packaging.dll. Report/Layout is written as UTF-16 JSON in a fixed part order, then Validate(stream) runs. This was read with ILSpy and is now in MECHANICS.md under \"Arquivos\". Still open: who subscribes to the wl channel, how getConversionExprRoleList orders roles, and whether Power BI itself opens a file the app saved."
+}

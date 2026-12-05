@@ -1,0 +1,113 @@
+{
+  "id": "ev_d18d4709922adaeae7938fe1491e9caddfd284ae8246fdd659c8a0c4b831c24f",
+  "subject": {
+    "kind": "javascript",
+    "name": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.conditional-formatting-dialog.min.js"
+  },
+  "operation": "js_sources_restore",
+  "params": {
+    "additional_paths": [
+      "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.explore-formatting.min.js",
+      "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.theme-dialog.min.js",
+      "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.value-formatting.min.js"
+    ],
+    "extraction_mode": "inspection",
+    "output_directory": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_fmt_js",
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.conditional-formatting-dialog.min.js",
+    "rewrite_level": "standard"
+  },
+  "result": {
+    "inputs": [
+      {
+        "bytes": 143542,
+        "input": "desktop.conditional-formatting-dialog.min.js",
+        "input_index": 0,
+        "sha256": "ac038186c300d037e0a6b0eedfcfad51f2a6ce26c0be464868a2ec8d35d8c87f"
+      },
+      {
+        "bytes": 397565,
+        "input": "desktop.explore-formatting.min.js",
+        "input_index": 1,
+        "sha256": "913ede3c10a795d2b817f82116c6280c37d6132f49d16def1cb89e3f0a709a39"
+      },
+      {
+        "bytes": 88999,
+        "input": "desktop.theme-dialog.min.js",
+        "input_index": 2,
+        "sha256": "dd13ab322b706a1b6f5c24a8b3f3c263c877ca3041c79141d485e196d6d24288"
+      },
+      {
+        "bytes": 43866,
+        "input": "desktop.value-formatting.min.js",
+        "input_index": 3,
+        "sha256": "983f6d2eedd7fbb6d3fb2470a31dc59c191c7207fdefb8137c8abee7f96fc53d"
+      }
+    ],
+    "manifest": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_fmt_js\\manifest.json",
+    "notes": [],
+    "originals_truncated": false,
+    "output_directory": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_fmt_js",
+    "outputs": [
+      {
+        "from": "desktop.conditional-formatting-dialog.min.js",
+        "kind": "pretty",
+        "path": "pretty/desktop.conditional-formatting-dialog.min.js",
+        "rewrites": 893,
+        "sha256": "d57f907a840234d0a735fd41dc19c3347867381a8a5402811ef0fb83d0bbcec8"
+      },
+      {
+        "from": "desktop.explore-formatting.min.js",
+        "kind": "pretty",
+        "path": "pretty/desktop.explore-formatting.min.js",
+        "rewrites": 1358,
+        "sha256": "037f496867450e3c784db23c0e9fb2d2030403f7fea6a25de9b2d376663885c3"
+      },
+      {
+        "from": "desktop.theme-dialog.min.js",
+        "kind": "pretty",
+        "path": "pretty/desktop.theme-dialog.min.js",
+        "rewrites": 458,
+        "sha256": "c472ff9e4b2ff3a0bf3a5477f11c9fc3fcb280aab83a971fd537e8e0f0bc7ba8"
+      },
+      {
+        "from": "desktop.value-formatting.min.js",
+        "kind": "pretty",
+        "path": "pretty/desktop.value-formatting.min.js",
+        "rewrites": 1,
+        "sha256": "74947f56155e08f55af057053203c9dbb3b30dabefadf4f1a6de712acfba7a4c"
+      }
+    ],
+    "outputs_total": 4
+  },
+  "summary": "Recovered 4 input(s) into C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_fmt_js: 4 pretty-printed, 0 bundle module file(s), 0 original source(s) from maps.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "rewrites_conservative",
+      "message": "Only rewrites that provably keep meaning are applied; local variable names stay minified."
+    },
+    {
+      "code": "scope_hoisted",
+      "message": "Rollup/Vite production chunks merge modules into one scope; they are pretty-printed but not split."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_fmt_js"
+    }
+  ],
+  "links": []
+}

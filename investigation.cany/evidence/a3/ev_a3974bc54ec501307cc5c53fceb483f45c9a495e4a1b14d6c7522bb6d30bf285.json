@@ -1,0 +1,43 @@
+{
+  "id": "ev_a3974bc54ec501307cc5c53fceb483f45c9a495e4a1b14d6c7522bb6d30bf285",
+  "subject": {
+    "kind": "managed",
+    "sha256": "61ae4ec6e63d0c5db1d8be6f9ea3ffe9daa753fb04119f5f41a87939017a3c01",
+    "name": "PBIDesktop.exe"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 20,
+    "offset": 0
+  },
+  "result": {
+    "functions": [],
+    "total": 0
+  },
+  "summary": "0 functions (showing 0).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

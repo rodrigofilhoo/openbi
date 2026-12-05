@@ -1,0 +1,70 @@
+{
+  "id": "ev_bf04529744a2ece2e41d54d2a707f5171d027c9735a5b6b9ced67cff7f08d923",
+  "subject": {
+    "kind": "javascript",
+    "name": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.min.js"
+  },
+  "operation": "js_sources_restore",
+  "params": {
+    "additional_paths": [],
+    "extraction_mode": "inspection",
+    "output_directory": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_desktop_js",
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\WebView2Resources\\minerva\\scripts\\desktop.min.js",
+    "rewrite_level": "standard"
+  },
+  "result": {
+    "inputs": [
+      {
+        "bytes": 18073573,
+        "input": "desktop.min.js",
+        "input_index": 0,
+        "sha256": "3d44007d6cf4e3536dcc0c856c89fd72ae0c2a428eb2923bda2ac6a79a737a25"
+      }
+    ],
+    "manifest": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_desktop_js\\manifest.json",
+    "notes": [],
+    "originals_truncated": false,
+    "output_directory": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_desktop_js",
+    "outputs": [
+      {
+        "from": "desktop.min.js",
+        "kind": "pretty",
+        "path": "pretty/desktop.min.js",
+        "rewrites": 56151,
+        "sha256": "6aadf84a6c87f5b067050e23f67c4e064acd3639e52731689064deebf2700305"
+      }
+    ],
+    "outputs_total": 1
+  },
+  "summary": "Recovered 1 input(s) into C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_desktop_js: 1 pretty-printed, 0 bundle module file(s), 0 original source(s) from maps.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "rewrites_conservative",
+      "message": "Only rewrites that provably keep meaning are applied; local variable names stay minified."
+    },
+    {
+      "code": "scope_hoisted",
+      "message": "Rollup/Vite production chunks merge modules into one scope; they are pretty-printed but not split."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Rodrigo Filho\\AppData\\Local\\Temp\\pbi_desktop_js"
+    }
+  ],
+  "links": []
+}

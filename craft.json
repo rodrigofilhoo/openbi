@@ -1,0 +1,188 @@
+{
+  "version": 5,
+  "name": "PBIDesktop",
+  "request": "quero mapear e extrair toda a arquitetura, funções e motores por trás da barra superior (ribbon) do power bi desktop — abas home, insert, modeling, view, optimize, help e as abas contextuais (table tools, column tools, measure tools, format).\n\nnão tente recriar o power bi inteiro de uma vez. foque primeiro em inspecionar e documentar o código e os motores de cada ferramenta da ribbon, priorizando as dlls .net (especialmente Microsoft.PowerBI.Client.Windows.dll e Microsoft.Mashup.*) e os bundles js/webview2 da pasta de instalação, evitando perder tempo com análise pesada no ghidra em binários de runtime/casca.\n\npara cada aba e cada botão/ferramenta, extraia:\n\nnome do comando, aba e grupo na ribbon\n\nqual handler/classe/função dispara a ação na ui e na camada .net (com o código ou pseudocódigo relevante)\n\nqual motor real executa o trabalho por trás (ex: power query / mashup, modelo tabular / tom / dax / msmdsrv, camada de visuais/relatório ou sistema de arquivos)\n\nquais dados entram, o que é alterado no estado do relatório/modelo e o que sai\n\norganize a entrega por aba em arquivos separados, começando por home e insert, e só depois passe para modeling, view, optimize, help e contextuais.",
+  "target": {
+    "kind": "local",
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe"
+  },
+  "stack": "Rust + egui (eframe)",
+  "status": "ready",
+  "note": "Ready: 2 of 3 checks pass; 1 comparison remains unverified. 2 questions about the original are still open.",
+  "created_ms": 1796300360682,
+  "updated_ms": 1796420537146,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796302669194
+    },
+    {
+      "round": 1,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1440×860).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1796302672236
+    },
+    {
+      "round": 1,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 21 values (20 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1796302672273,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    },
+    {
+      "round": 2,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796326622091
+    },
+    {
+      "round": 2,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1440×860).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1796326628115
+    },
+    {
+      "round": 2,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 36 values (35 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1796326628156,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    },
+    {
+      "round": 3,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796389512880
+    },
+    {
+      "round": 3,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1440×860).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1796389522365
+    },
+    {
+      "round": 3,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 46 values (45 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1796389522387,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    },
+    {
+      "round": 4,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796390714620
+    },
+    {
+      "round": 4,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1440×860).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1796390725534
+    },
+    {
+      "round": 4,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 52 values (51 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1796390725570,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    },
+    {
+      "round": 5,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1796420517779
+    },
+    {
+      "round": 5,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1800×1075).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1796420525260
+    },
+    {
+      "round": 5,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 65 values (64 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1796420525292,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    }
+  ],
+  "agent_session": "9383d6e6-2e5f-4d51-aa2a-68f0244b1f3e",
+  "agent_session_by": "claude-code",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [
+    "tool:build_command_run"
+  ],
+  "last_reply": "Ghidra respondeu. O cabeçalho tem 0x66 = 102 bytes e os blocos usam buffers de 2 MB e 4 MB. Agora vou ler a função que lê cada bloco.Cada bloco tem um cabeçalho de 8 bytes: o tamanho original (até 2 MB) e o tamanho comprimido (maior que 0 e até 4 MB). Vou fazer o app percorrer esses blocos.Now add the ABF block walker following the real rules.Add a test, then build and try it on the real .pbix.Le texto da assinatura ocupa 100 bytes; os 102 bytes do cabeçalho real incluem mais 2 bytes de preenchimento. Vou corrigir o teste.Funciona com o arquivo real: 2 blocos e um banco ABF de 4 MB, sem nenhum erro de estrutura. Agora vou registrar na documentação as funções lidas e seus endereços.Li o código nativo dos dois programas do Power BI que cuidam dos dados dentro do .pbix: a DLL de compressão e o motor do modelo. Agora o app reconhece a assinatura XPress9, percorre os blocos de dados seguindo as mesmas regras de tamanho e acusa um arquivo danificado. Com o seu \"Relatório CXone.pbix\" ele achou 2 blocos e um banco de 4 MB, sem problemas.\n\nColoquei os valores, os endereços das funções e as regras na documentação do app. Os testes, o build e a verificação passaram, mas os valores anotados ainda não foram medidos com o app rodando.\n\nO app ainda não descompacta o XPress9, então as tabelas de um .pbix sem a descrição do modelo continuam vindo dos campos dos visuais. O próximo passo seria refazer esse descompactador, que é grande.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "builder": "Claude Code",
+  "decompiled": true
+}

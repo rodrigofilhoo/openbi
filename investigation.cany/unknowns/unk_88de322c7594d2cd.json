@@ -1,0 +1,13 @@
+{
+  "id": "unk_88de322c7594d2cd",
+  "revision": 1,
+  "question": "Roles of DataClipboardHostService and ReportViewSettingsHostService for Copy/Paste and View toggles (inferred, not decompiled)",
+  "severity": "low",
+  "domain": "bridge",
+  "status": "open",
+  "probes": [
+    "managed_members_list on those host service types"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

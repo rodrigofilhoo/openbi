@@ -1,0 +1,84 @@
+{
+  "id": "ev_6553714bf4a7a9cebebc69e7be1678dfee9bb9d41c76e396110165dae9937dfd",
+  "subject": {
+    "kind": "pe",
+    "sha256": "5c9f92b0de4d4b095588c2e4962d772bebb9e44f9b153f3c693f51ddb15d1d4c",
+    "name": "msasxpress.dll"
+  },
+  "operation": "native_offered_symbols_list",
+  "params": {
+    "contains": null,
+    "limit": 200,
+    "offset": 0,
+    "path": null
+  },
+  "result": {
+    "details": {
+      "declared_functions": 6,
+      "declared_names": 6,
+      "library_name": "msasxpress.DLL",
+      "ordinal_base": 1
+    },
+    "exports": [
+      {
+        "address": "0x1004010b0",
+        "name": "CompressInit",
+        "ordinal": 1
+      },
+      {
+        "address": "0x100401030",
+        "name": "Compress",
+        "ordinal": 2
+      },
+      {
+        "address": "0x100401090",
+        "name": "CompressClose",
+        "ordinal": 3
+      },
+      {
+        "address": "0x100401120",
+        "name": "DecompressInit",
+        "ordinal": 4
+      },
+      {
+        "address": "0x1004010d0",
+        "name": "Decompress",
+        "ordinal": 5
+      },
+      {
+        "address": "0x100401100",
+        "name": "DecompressClose",
+        "ordinal": 6
+      }
+    ],
+    "format": "pe",
+    "forwarded": 0,
+    "matching": 6,
+    "ordinal_only": 0,
+    "path": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\msasxpress.dll",
+    "total": 6
+  },
+  "summary": "6 export(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 6,
+    "total": 6
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\msasxpress.dll"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}
